@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBA Daily</title>
-<meta name="claude:search" content="A daily study app for the NBA collective bargaining agreement. Each day it teaches one salary-cap rule through a prediction question, a plain-English explanation, an agent's angle, a myth check, a quiz, an explain-it-back exercise and spaced review. It also has a library of all concepts and a payroll ladder tool showing which exceptions and restrictions apply at any payroll. Styled like a navy and hardwood-orange front-office cap sheet.">
+<meta name="claude:search" content="A daily study app for the NBA collective bargaining agreement. Each day it teaches one salary-cap rule through a prediction question, a plain-English explanation, an agent's angle, a myth check, a quiz, an explain-it-back exercise and spaced review, with progress that follows the signed-in viewer across devices. It also has a library of all concepts and a payroll ladder tool showing which exceptions and restrictions apply at any payroll. Styled like a navy and hardwood-orange front-office cap sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -39,7 +39,7 @@ main{max-width:1240px;margin:auto;padding:24px max(5vw,16px) 60px}
 <header class="top">
  <div class="row">
   <div class="brand"><h1>CBA Daily</h1><span id="season"></span></div>
-  <div class="streak"><div><b id="stStreak">0</b>day streak</div><div><b id="stLearned">0</b>learned</div><div><b id="stAcc">–</b>quiz accuracy</div></div>
+  <div class="streak"><div id="sync" style="align-self:center;font-size:13px">Saving on this device</div><div><b id="stStreak">0</b>day streak</div><div><b id="stLearned">0</b>learned</div><div><b id="stAcc">–</b>quiz accuracy</div></div>
  </div>
  <nav id="nav"><a href="#today">Today</a><a href="#review">Review<span class="n" id="dueN">0</span></a><a href="#library">Library</a><a href="#ladder">Payroll ladder</a></nav>
 </header>
@@ -177,7 +177,33 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const KEY="cbaDaily.v1";
 let S={daily:{},cards:{},streak:{last:"",count:0},notes:{},stats:{right:0,total:0}};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const saveLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{saveLocal();queuePush()};
+/* ---------- cross-device sync (per-person private doc) ---------- */
+let REF=null,ready=false,busy=false,again=false,pushT=null;
+const syncMsg=t=>{const el=document.getElementById("sync");if(el)el.textContent=t};
+function mergeState(a,b){const m={daily:Object.assign({},a.daily||{},b.daily||{}),cards:{},notes:Object.assign({},b.notes||{})};
+ const ca=a.cards||{},cb=b.cards||{};for(const id of new Set([...Object.keys(ca),...Object.keys(cb)])){const x=ca[id],y=cb[id];
+  m.cards[id]=!x?y:!y?x:((x.reps||0)>(y.reps||0)||((x.reps||0)===(y.reps||0)&&(x.due||"")>=(y.due||"")))?x:y}
+ for(const [k,v] of Object.entries(a.notes||{}))if(v&&v.length>=(m.notes[k]||"").length)m.notes[k]=v;
+ const sa=a.streak||{last:"",count:0},sb=b.streak||{last:"",count:0};m.streak=sa.last>sb.last?sa:sb.last>sa.last?sb:(sa.count>=sb.count?sa:sb);
+ const ta=a.stats||{right:0,total:0},tb=b.stats||{right:0,total:0};m.stats=ta.total>=tb.total?ta:tb;return m}
+function queuePush(){if(!ready)return;clearTimeout(pushT);pushT=setTimeout(push,1200)}
+async function push(){if(!REF||!ready)return;if(busy){again=true;return}busy=true;syncMsg("Saving…");
+ try{await REF.set(JSON.parse(JSON.stringify(S)));syncMsg("Synced across devices")}catch(e){syncMsg("Saved on this device (sync failed)")}
+ finally{busy=false;if(again){again=false;push()}}}
+async function pull(){if(!REF)return;const t=setTimeout(()=>syncMsg("Sync is slow, saving on this device"),10000);
+ try{const snap=await REF.get();clearTimeout(t);const cached=snap.metadata&&snap.metadata.fromCache;
+  if(snap.exists){S=mergeState(S,snap.data());saveLocal();ready=true;afterMerge();push()}
+  else if(!cached){ready=true;push()}else syncMsg("Offline, saving on this device")}
+ catch(e){clearTimeout(t);syncMsg("Saved on this device (sync unavailable)")}}
+function afterMerge(){try{header();const v=(location.hash.slice(1)||"today");
+ if(v==="review"&&!R)renderReview();else if(v==="library")renderLibrary();else if((v==="today")&&cur&&!fromLib&&step===0&&cur.id!==todaysId())openLesson(todaysId(),false)}catch(e){}}
+(async()=>{try{if(!window.claude||!window.claude.use){syncMsg("Saving on this device");return}
+ const db=await window.claude.use("db"),user=await window.claude.use("user");if(!db||!user){syncMsg("Sign in to sync across devices");return}
+ const id=await user.id();if(!id){syncMsg("Sign in to sync across devices");return}
+ REF=db.collection("data/users/"+id).doc("progress");await pull();
+ document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()})}catch(e){syncMsg("Saving on this device")}})();
 const card=id=>S.cards[id]||(S.cards[id]={ivl:0,due:"",reps:0,learned:false});
 const status=id=>{const c=S.cards[id];if(!c||!c.learned)return"new";return c.ivl>=21?"mastered":"learning"};
 const dueIds=()=>C.filter(c=>{const k=S.cards[c.id];return k&&k.learned&&k.due<=today()}).map(c=>c.id);
