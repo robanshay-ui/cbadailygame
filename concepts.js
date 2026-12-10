@@ -60,7 +60,7 @@ window.CBA = {
  analogy:"Income-tax brackets in reverse. The more a team spends past the line, the more each extra dollar costs.",
  nums:[["Tax line (2026-27)","$200.428M"],["Rates (non-repeater)","$1.50, $1.75, $2.50, $3.25, then +$0.50 per bracket"]],
  agent:"For a taxpaying team, a $3M salary can really cost $8M or more. That's why tax teams love minimum deals and why your mid-salary client can be traded purely to save money.",
- ex:"A non-repeater $10M over the line pays roughly $5M × 1.50 + $5M × 1.75 = $16.25M in tax on top of the $10M in salary. (Bracket sizes are set in the CBA each season, so real bills differ a little.)",
+ ex:"A non-repeater $10M over the line pays roughly $5M × 1.50 + $5M × 1.75 = $16.25M in tax on top of the $10M in salary. (Under the 2023 CBA the brackets grow with the cap each year, so the real bill is a bit lower than this $5M-bracket math.)",
  myth:["The tax is a flat fine.","It's incremental, and it escalates bracket by bracket."],
  keys:["Measured on payroll at the end of the regular season","Rates rise in brackets starting at $1.50 per $1","Part of the money goes to teams that didn't pay tax"],
  q:[
@@ -88,45 +88,45 @@ window.CBA = {
 },
 {
  id:"first-apron", t:"The first apron", cat:"The lines", zone:"a1",
- plain:"The first apron is a payroll line above the tax. A team above it after a transaction loses tools: no non-taxpayer mid-level (only the smaller taxpayer version), no bi-annual exception, no acquiring players in sign-and-trades, a tighter limit of 110% on salary taken back in trades, and no signing buyout players whose salary was above the non-taxpayer mid-level.",
+ plain:"The first apron is a payroll line above the tax. A team above it after a transaction loses tools: no non-taxpayer mid-level (only the smaller taxpayer version), no bi-annual exception, no acquiring players in sign-and-trades, no taking back more salary than it sends out in a trade, and no signing buyout players whose salary was above the non-taxpayer mid-level.",
  analogy:"The tax costs money. The aprons take away tools. Past the first apron, the toolbox starts shrinking.",
- nums:[["First apron (2026-27)","$209.015M"],["Trade take-back limit","110% of outgoing salary"]],
+ nums:[["First apron (2026-27)","$209.015M"],["Trade take-back limit","100% of outgoing salary"]],
  agent:"Know which teams sit near the first apron. Their offers to your client will come from the taxpayer mid-level or minimums. And if your client is bought out at a big salary, first-apron teams can't sign him.",
  ex:"A contender at $212M wants a $14M free agent. It can't use the non-taxpayer mid-level. Its best offer is the taxpayer mid-level at about $6M.",
  myth:["The first apron is just a higher tax rate.","It's about losing team-building tools, not paying more tax."],
- keys:["Lose the non-taxpayer mid-level and the bi-annual exception","Can't acquire players in sign-and-trades","Trades capped at 110% take-back; buyout market limited"],
+ keys:["Lose the non-taxpayer mid-level and the bi-annual exception","Can't acquire players in sign-and-trades","No taking back more salary than sent out; buyout market limited"],
  q:[
   {q:"Which exception can a team above the first apron still use?",o:["Non-taxpayer mid-level","Bi-annual exception","Taxpayer mid-level","Room exception"],a:2,w:"Only the taxpayer mid-level, and only below the second apron."},
-  {q:"Above the first apron, a team can take back what share of outgoing salary in a trade?",o:["100%","110%","125%","200%"],a:1,w:"110% under the 2023 CBA."},
+  {q:"Above the first apron, a team can take back what share of outgoing salary in a trade?",o:["100%","110%","125%","200%"],a:0,w:"100%. It can’t take in more salary than it sends out. (110% applied only in 2023-24, the CBA’s first year.)"},
   {q:"True or false: a first-apron team can sign a bought-out player whose salary was above the non-taxpayer mid-level.",o:["True","False"],a:1,w:"That buyout route is closed to first-apron teams."}
  ],
  cloze:{s:"Teams above the first apron can only use the ___ mid-level exception.",a:["taxpayer"]}
 },
 {
  id:"second-apron", t:"The second apron", cat:"The lines", zone:"a2",
- plain:"The second apron is the strictest line. Teams above it lose the taxpayer mid-level entirely, can't combine (aggregate) salaries in trades, can't send cash in trades, and can't take back more salary than they send out. Their first-round pick seven years out is frozen (it can't be traded). Stay above it in 3 of 5 seasons and that pick drops to the end of the first round.",
+ plain:"The second apron is the strictest line. Teams above it lose the taxpayer mid-level entirely, can't combine (aggregate) salaries in trades, can't send cash in trades, and can't use trade exceptions from earlier seasons. Their first-round pick seven years out is frozen (it can't be traded). Finish below the second apron in 3 of the next 4 seasons and it unfreezes; finish above it in 2 of the next 4 and that pick drops to the end of the first round.",
  analogy:"The first apron shrinks the toolbox. The second apron locks it.",
- nums:[["Second apron (2026-27)","$221.686M"],["Trade take-back limit","100%, no aggregation"]],
+ nums:[["Second apron (2026-27)","$221.686M"],["Trade rules","100% take-back, no aggregation, no cash, no old TPEs"]],
  agent:"Second-apron teams can mostly only re-sign their own players and add minimum deals. If your client is on one, his incumbent team's Bird rights may be its only real way to keep him, and other contenders may be shut out of trading for him.",
  ex:"Several contenders crossed the second apron in recent seasons and had to break up or stop adding to rosters, because they couldn't combine contracts to trade for anyone.",
  myth:["The second apron is a hard cap.","It's not a hard cap by itself, but its penalties work like one for most teams."],
- keys:["No taxpayer mid-level, no salary aggregation, no cash in trades","Can't take back more salary than sent out","Seven-years-out first-round pick frozen; repeats move it to No. 30"],
+ keys:["No taxpayer mid-level, no salary aggregation, no cash in trades","No trade exceptions from earlier seasons","Seven-years-out first-round pick frozen; repeat years drop it to the end of round one"],
  q:[
   {q:"Which is allowed for a second-apron team?",o:["Aggregating two salaries in a trade","Using the taxpayer mid-level","Re-signing its own player with Bird rights","Sending cash in a trade"],a:2,w:"Bird rights still work. The rest are banned."},
   {q:"What happens to a second-apron team's draft pick seven years out?",o:["Nothing","It's frozen and can't be traded","It's forfeited","It moves up"],a:1,w:"Frozen, and it can drop to the end of round one with repeated violations."},
-  {q:"True or false: a second-apron team can take back 110% of outgoing salary.",o:["True","False"],a:1,w:"The limit is 100%."}
+  {q:"True or false: a second-apron team can use a trade exception it created last season.",o:["True","False"],a:1,w:"Second-apron teams can’t use trade exceptions from earlier seasons."}
  ],
  cloze:{s:"Second-apron teams cannot ___ salaries in a trade.",a:["aggregate","combine"]}
 },
 {
  id:"hard-cap-triggers", t:"Hard-cap triggers", cat:"The lines", zone:"a1",
- plain:"The NBA has no hard cap by default, but some moves create one for the rest of the season. Using the non-taxpayer mid-level above the taxpayer amount, the bi-annual exception, or acquiring a player in a sign-and-trade hard-caps a team at the first apron. Using the taxpayer mid-level, aggregating salaries in a trade, or sending cash in a trade hard-caps it at the second apron.",
+ plain:"The NBA has no hard cap by default, but some moves create one for the rest of the season. Using more than the taxpayer portion of the mid-level (in dollars or years), using the bi-annual exception, acquiring a player in a sign-and-trade, taking back more than 100% of outgoing salary in a trade, or signing a bought-out player who earned more than the non-taxpayer mid-level hard-caps a team at the first apron. Using the taxpayer mid-level, aggregating salaries in a trade, sending cash in a trade, or using a trade exception created by a sign-and-trade hard-caps it at the second apron.",
  analogy:"Some doors lock behind you. Walk through one and you can't go back past a certain line for the rest of the year.",
- nums:[["Hard cap at first apron","NTMLE above TMLE amount, BAE, sign-and-trade acquisition"],["Hard cap at second apron","TMLE, salary aggregation, cash sent in a trade"]],
+ nums:[["Hard cap at first apron","NTMLE beyond the TMLE amount, BAE, sign-and-trade acquisition, >100% take-back, big buyout signing"],["Hard cap at second apron","TMLE, salary aggregation, cash sent in a trade, sign-and-trade TPE"]],
  agent:"Which exception a team uses to sign your client changes its hard cap. That can decide whether the team can afford him at all.",
  ex:"In the 2026 offseason, Golden State was reported to be weighing moving De'Anthony Melton from the bi-annual exception to the taxpayer mid-level. That would trigger a second-apron hard cap instead of a first-apron one, letting the team go past the first apron.",
  myth:["The NBA never has a hard cap.","Certain moves create one for that season."],
- keys:["Hard caps are created by the moves a team makes","NTMLE (above TMLE amount), BAE, sign-and-trade → first apron","TMLE, aggregation, cash in trades → second apron"],
+ keys:["Hard caps are created by the moves a team makes","NTMLE beyond TMLE amount, BAE, sign-and-trade, >100% take-back → first apron","TMLE, aggregation, cash in trades → second apron"],
  q:[
   {q:"Using the bi-annual exception hard-caps a team at:",o:["The salary cap","The tax line","The first apron","The second apron"],a:2,w:"First apron."},
   {q:"Using the taxpayer mid-level hard-caps a team at:",o:["The first apron","The second apron","The tax line","Nothing"],a:1,w:"Second apron."},
@@ -248,7 +248,7 @@ window.CBA = {
 },
 {
  id:"minimum-contracts", t:"Minimums and the vet-minimum benefit", cat:"Contracts", zone:"all",
- plain:"Every team can sign players to the minimum salary, which rises with years of service, regardless of payroll. For veterans with two or more years of service on one-year minimum deals, the team is charged only the two-year minimum on its cap and tax. The league covers the rest of the salary.",
+ plain:"Every team can sign players to the minimum salary, which rises with years of service, regardless of payroll. For veterans with three or more years of service on one-year minimum deals, the team is charged only the two-year minimum on its cap and tax. The league covers the rest of the salary.",
  analogy:"The house brand everyone can buy. For veterans, the league covers part of the price.",
  nums:[["Minimum scale","Rises by years of service"],["Vet benefit","Team charged the 2-year minimum on a 1-year vet deal"]],
  agent:"A 12-year veteran costs a tax team the same cap and tax as a third-year player. That makes your veteran clients easy to fit on contenders, so their minimum market is wide.",
@@ -344,19 +344,19 @@ window.CBA = {
 },
 {
  id:"supermax", t:"The supermax (designated veteran)", cat:"Contracts", zone:"all",
- plain:"A player with 7 or 8 years of service can get 35% of the cap, normally reserved for 10-year veterans, if he's with his original team (or was traded while on his rookie deal) and meets award criteria: All-NBA in the prior season or two of the last three, or MVP or DPOY in the required seasons.",
+ plain:"A player near the end of his seventh or eighth season can get 35% of the cap, normally reserved for 10-year veterans, if he's with his original team (or was traded while on his rookie deal) and meets award criteria: All-NBA in the prior season or two of the last three, or MVP or DPOY in the required seasons.",
  analogy:"Skipping the seniority line because your trophies speak for you.",
- nums:[["Eligibility","7–8 years of service"],["Salary","35% of cap"]],
+ nums:[["Eligibility","Coming off his 7th or 8th season (the exact service count differs for extensions vs. free agency)"],["Salary","35% of cap"]],
  agent:"Supermax eligibility only exists with the incumbent team, so it's a big reason stars stay. Track your client's award chances every season: one All-NBA selection can be worth $40M+ over the deal.",
  ex:"A seventh-year star makes All-NBA and can re-sign with his team at 35% instead of 30%.",
  myth:["Any team can offer a supermax.","Only the player's own team (with narrow trade exceptions) can."],
- keys:["7–8 years of service","35% of the cap","Award criteria and generally the original team"],
+ keys:["Coming off a 7th or 8th season","35% of the cap","Award criteria and generally the original team"],
  q:[
   {q:"The supermax pays:",o:["25%","30%","35%","40%"],a:2,w:"35% of the cap."},
   {q:"Which team can offer a supermax?",o:["Any team","Generally only the player's own team","Only cap-space teams","Only tax teams"],a:1,w:"Generally the original team."},
   {q:"True or false: All-NBA selection can qualify a player.",o:["True","False"],a:0,w:"Yes."}
  ],
- cloze:{s:"The supermax is for players with ___ or 8 years of service.",a:["7","seven"]}
+ cloze:{s:"The supermax pays ___% of the cap.",a:["35"]}
 },
 {
  id:"65-game-rule", t:"The 65-game rule", cat:"Contracts", zone:"all",
@@ -392,11 +392,11 @@ window.CBA = {
 },
 {
  id:"arenas-provision", t:"The Arenas provision", cat:"Free agency", zone:"all",
- plain:"For restricted free agents with 1 or 2 years of service, an outside offer sheet can't pay more than the non-taxpayer mid-level in its first two years. Year three can jump much higher. If the original team matches, its cap charge is the average of the deal, which can hurt.",
+ plain:"For restricted free agents with 1 or 2 years of service, an outside offer sheet can't pay more than the non-taxpayer mid-level in its first two years. Year three can jump much higher. A signing team with cap room can carry the deal at its average salary, but an original team that matches without room is stuck with the real, backloaded salaries.",
  analogy:"A protection that limits the first years of an offer, but allows a big jump in year three.",
  nums:[["Applies to","RFAs with 1–2 years of service"],["Years 1–2 limit","Non-taxpayer mid-level amount"]],
  agent:"A big year-three jump in an offer sheet can make matching too expensive for the original team. Use it to pry a young client loose, or to push the incumbent team to pay more now.",
- ex:"A second-year undrafted player gets an offer sheet at the mid-level for two years, then a big jump in year three. Matching would cost his team a lot more in luxury tax.",
+ ex:"A second-year undrafted player gets an offer sheet at the mid-level for two years, then a big jump in year three. If his team matches, it carries that year-three jump on its books and in the luxury tax.",
  myth:["Offer sheets can be any shape.","For 1–2-year players, the first two years are limited."],
  keys:["RFAs with 1–2 years of service","Years 1–2 capped at the non-taxpayer mid-level","Year three can jump"],
  q:[
@@ -408,13 +408,13 @@ window.CBA = {
 },
 {
  id:"extensions", t:"Veteran extensions", cat:"Contracts", zone:"all",
- plain:"A veteran can extend his current deal two years after signing it. Under the 2023 CBA, the first new season can be up to 140% of his current salary (or of the estimated average salary). Extensions can add up to four new seasons, or five for supermax-eligible players.",
+ plain:"A veteran can generally extend his deal two years after signing it (three years for a five-year deal). Under the 2023 CBA, the first new season can be up to 140% of his current salary (or of the estimated average salary). An extension can run up to five years including the current season, or six for a designated (supermax) veteran.",
  analogy:"Renewing a lease early, with a limit on how much rent can jump.",
- nums:[["Earliest","Two years after signing"],["First new season","Up to 140% of current salary"]],
+ nums:[["Earliest","Two years after signing (three for five-year deals)"],["First new season","Up to 140% of current salary"],["Total length","5 years incl. current season (6 designated)"]],
  agent:"Compare the extension limit against what your client could get in free agency. If he's underpaid, the 140% limit may make free agency worth more than an extension.",
  ex:"A player earning $20M is extension-eligible. The first new season can be up to $28M (140%). If his market is $35M, free agency may be better.",
  myth:["Players can extend any time for any amount.","There's a timing rule and a raise limit."],
- keys:["Eligible two years after signing","First new season up to 140%","Up to four new seasons (five for supermax-eligible)"],
+ keys:["Eligible two years after signing","First new season up to 140%","Up to five total years including this season (six designated)"],
  q:[
   {q:"Under the 2023 CBA, an extension's first new season can be up to:",o:["105%","120%","140%","175%"],a:2,w:"140%."},
   {q:"Earliest a veteran can extend:",o:["Immediately","One year after signing","Two years after signing","Only in the final year"],a:2,w:"Two years."},
@@ -424,15 +424,15 @@ window.CBA = {
 },
 {
  id:"trade-matching", t:"Trade salary matching", cat:"Trades", zone:"all",
- plain:"A team under the cap can take on salary up to its room. An over-the-cap team must match salaries. Below the first apron, the rules are forgiving: a team can take back more than it sends, on a sliding scale that's most generous for small salaries. Above the first apron it can take back only 110%. Above the second apron, 100% and no combining contracts.",
+ plain:"A team under the cap can take on salary up to its room. An over-the-cap team must match salaries. Below the first apron, the rules are forgiving: a team can take back more than it sends, on a sliding scale that's most generous for small salaries. Above the first apron it can't take back more than it sends out. Above the second apron, the same 100% limit applies and it also can't combine contracts.",
  analogy:"An exchange counter: the more a team spends, the closer to even every trade has to be.",
- nums:[["Below first apron","Sliding scale, more room on small salaries"],["Above first apron","110%"],["Above second apron","100%, no aggregation"]],
+ nums:[["Below first apron","Sliding scale, more room on small salaries"],["Above first apron","100%"],["Above second apron","100%, no aggregation"]],
  agent:"Your client's salary size affects how easily he's traded. Mid-size contracts are the easiest matching pieces, so those clients get moved most.",
  ex:"A second-apron team wants a $20M player but has only $12M and $9M contracts. It can't combine them, so the trade won't work.",
  myth:["Trades just need equal talent.","They need legal salary matching."],
- keys:["Under-cap teams absorb into room","Below the first apron: sliding scale","110% above the first apron; 100% and no aggregation above the second"],
+ keys:["Under-cap teams absorb into room","Below the first apron: sliding scale","100% above the first apron; add no aggregation above the second"],
  q:[
-  {q:"Above the first apron, a team can take back:",o:["100%","110%","125%","200%"],a:1,w:"110%."},
+  {q:"Above the first apron, a team can take back:",o:["100%","110%","125%","200%"],a:0,w:"100%. Taking back more triggers a first-apron hard cap."},
   {q:"A second-apron team wants to combine two salaries to match one player. Allowed?",o:["Yes","No"],a:1,w:"No aggregation above the second apron."},
   {q:"True or false: an under-cap team can absorb salary into its room.",o:["True","False"],a:0,w:"Yes."}
  ],

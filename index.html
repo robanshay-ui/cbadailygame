@@ -154,7 +154,7 @@ input[type=range]{width:100%;accent-color:var(--wood);height:44px}
    <table class="nums" id="tNums"></table>
    <h3 style="font-size:22px;margin:12px 0 6px">Still available</h3><ul class="list can" id="tCan"></ul>
    <h3 style="font-size:22px;margin:12px 0 6px">Off the table</h3><ul class="list cant" id="tCant"></ul>
-   <p class="note">Tax estimate uses $5M brackets for simplicity; the CBA sets exact bracket sizes each season. Rules simplified from the 2023 CBA. Verify before using for a client.</p>
+   <p class="note">Tax estimate uses $5M brackets; under the 2023 CBA brackets grow with the cap, so the real bill is somewhat lower. Rules simplified from the 2023 CBA. Verify before using for a client.</p>
   </div>
   <div id="toolLadder"></div>
  </div>
@@ -198,7 +198,7 @@ function header(){$("season").textContent=D.season+" cap year · "+C.length+" co
 /* ---------- ladder picture ---------- */
 const RUNGS=[
  {z:"a2",nm:"Above second apron",lo:L.a2,hi:260,d:"No mid-level, no aggregation, frozen pick"},
- {z:"a1",nm:"First apron → second",lo:L.a1,hi:L.a2,d:"Taxpayer mid-level only, 110% trades"},
+ {z:"a1",nm:"First apron → second",lo:L.a1,hi:L.a2,d:"Taxpayer mid-level only, 100% trades"},
  {z:"tax",nm:"Tax line → first apron",lo:L.tax,hi:L.a1,d:"Full tools, but every $1 is taxed"},
  {z:"cap",nm:"Cap → tax line",lo:L.cap,hi:L.tax,d:"Non-taxpayer mid-level, bi-annual"},
  {z:"under",nm:"Floor → cap",lo:L.floor,hi:L.cap,d:"Cap room, room exception after"}];
@@ -294,8 +294,8 @@ function renderTool(){const p=+$("tRange").value,rep=$("tRep").checked;$("tPay")
  if(p<L.cap){zone="Under the cap";can.unshift(`About ${money(L.cap-p)} of cap room (before cap holds)`,`Room exception (${money(L.room)}) once room is used`,"Absorb salary in trades up to the room");cant.push("Non-taxpayer mid-level (if the team uses its room)");if(p<L.floor)can.push(`Below the floor: ${money(L.floor-p)} shortfall would go to players`)}
  else if(p<L.tax){zone="Over the cap, under the tax";can.unshift(`Non-taxpayer mid-level (${money(L.ntmle)})`,"Bi-annual exception (if not used last year)","Sign-and-trade acquisitions","Trades on the sliding salary scale","Salary aggregation in trades")}
  else if(p<L.a1){zone="In the tax, below the first apron";can.unshift(`Non-taxpayer mid-level (${money(L.ntmle)}), but it hard-caps the team at the first apron`,"Bi-annual exception (also hard-caps at the first apron)","Trades on the sliding salary scale","Salary aggregation in trades")}
- else if(p<L.a2){zone="Above the first apron";can.unshift(`Taxpayer mid-level (${money(L.tmle)}), but it hard-caps the team at the second apron`,"Trades taking back up to 110% of outgoing salary");cant.push("Non-taxpayer mid-level","Bi-annual exception","Acquiring players in sign-and-trades","Signing buyout players whose salary was above the non-taxpayer mid-level")}
- else{zone="Above the second apron";can.push("Trades taking back up to 100% of outgoing salary");cant.push("Any mid-level exception","Bi-annual exception","Combining salaries in trades","Sending cash in trades","Trading the first-round pick seven years out (frozen)","Acquiring players in sign-and-trades")}
+ else if(p<L.a2){zone="Above the first apron";can.unshift(`Taxpayer mid-level (${money(L.tmle)}), but it hard-caps the team at the second apron`,"Trades taking back up to 100% of outgoing salary (no more than sent out)");cant.push("Non-taxpayer mid-level","Bi-annual exception","Acquiring players in sign-and-trades","Signing buyout players whose salary was above the non-taxpayer mid-level","Using the taxpayer mid-level to trade for a player (signings only)")}
+ else{zone="Above the second apron";can.push("Trades taking back up to 100% of outgoing salary");cant.push("Any mid-level exception","Bi-annual exception","Combining salaries in trades","Sending cash in trades","Trading the first-round pick seven years out (frozen)","Using trade exceptions from earlier seasons","Acquiring players in sign-and-trades")}
  $("tZone").textContent=zone;$("tCan").innerHTML=can.map(x=>`<li>${esc(x)}</li>`).join("");$("tCant").innerHTML=cant.length?cant.map(x=>`<li>${esc(x)}</li>`).join(""):"<li>Nothing major</li>";
  const over=Math.max(0,p-L.tax),tax=taxBill(over,rep);
  $("tNums").innerHTML=`<tr><td>Distance to the cap</td><td>${p<L.cap?money(L.cap-p)+" under":money(p-L.cap)+" over"}</td></tr><tr><td>Distance to the tax line</td><td>${p<L.tax?money(L.tax-p)+" under":money(over)+" over"}</td></tr><tr><td>Estimated tax bill</td><td>${tax?money(tax):"$0"}</td></tr><tr><td>Total cost (salary + tax)</td><td>${money(p+tax)}</td></tr>`;
