@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBA Daily</title>
+<meta name="claude:search" content="A daily study app for the NBA collective bargaining agreement. Each day it teaches one salary-cap rule through a prediction question, a plain-English explanation, an agent's angle, a myth check, a quiz, an explain-it-back exercise and spaced review. It also has a library of all concepts and a payroll ladder tool showing which exceptions and restrictions apply at any payroll. Styled like a navy and hardwood-orange front-office cap sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a sharp front-office tutor, direct and practical.
+   IDEA: a team's cap sheet / payroll ladder — every rule lives at a payroll height.
+   PICTURE: the payroll ladder, rungs from floor to second apron, lit where today's rule applies.
+   COLOUR and TYPE: navy field, hardwood orange accent, white paper; Barlow Condensed + Source Sans 3.
+   LAYOUT: lesson column beside the ladder; stacks under 760px. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#0c1426);--paper:light-dark(#fff,#142039);--ink:light-dark(#121a2c,#eef1f7);--mute:light-dark(#5b6478,#9aa6bf);--navy:#0f1f3d;--wood:#e0662a;--wood2:light-dark(#fbe3d4,#3a2418);--line:light-dark(#e2ddd4,#26345a);--ok:light-dark(#137a4b,#4fd18f);--bad:light-dark(#b42318,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--wood);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--navy);color:#fff;padding:18px max(5vw,16px) 0}
+.top .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1240px;margin:auto}
+.brand{display:flex;align-items:baseline;gap:10px}.brand h1{font-size:34px}.brand span{color:#c9d2e6;font-size:14px}
+.streak{display:flex;gap:16px;font-size:14px;color:#c9d2e6}.streak b{color:#fff;font:700 22px "Barlow Condensed";margin-right:4px}
+nav{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;overflow-x:auto}
+nav a{flex:none;color:#c9d2e6;text-decoration:none;padding:12px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px}
+nav a.on{background:var(--bg);color:var(--ink)}
+nav a .n{background:var(--wood);color:#fff;border-radius:99px;padding:0 7px;font-size:12px;margin-left:6px}
+main{max-width:1240px;margin:auto;padding:24px max(5vw,16px) 60px}
+.view{display:none}.view.on{display:block}
+</style>
+<header class="top">
+ <div class="row">
+  <div class="brand"><h1>CBA Daily</h1><span id="season"></span></div>
+  <div class="streak"><div><b id="stStreak">0</b>day streak</div><div><b id="stLearned">0</b>learned</div><div><b id="stAcc">–</b>quiz accuracy</div></div>
+ </div>
+ <nav id="nav"><a href="#today">Today</a><a href="#review">Review<span class="n" id="dueN">0</span></a><a href="#library">Library</a><a href="#ladder">Payroll ladder</a></nav>
+</header>
+
+<main>
+<style>
+.lesson{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.lesson{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px)}
+.eyebrow{color:var(--mute);font-size:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{background:var(--wood2);color:var(--ink);border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600}
+.ctitle{font-size:clamp(32px,4.6vw,48px);margin:10px 0 18px}
+.steps{display:flex;gap:6px;overflow-x:auto;margin-bottom:20px;padding-bottom:4px}
+.steps button{flex:none;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:99px;padding:8px 14px;min-height:40px;font-size:14px}
+.steps button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.steps button.done{color:var(--ink);border-color:var(--wood)}
+.pane h3{font-size:24px;margin-bottom:8px}
+.pane p{margin:0 0 14px;max-width:68ch}
+.lead{font-size:18px}
+.analogy{border-left:4px solid var(--wood);padding:8px 14px;background:var(--wood2);border-radius:0 10px 10px 0;margin:0 0 16px}
+table.nums{border-collapse:collapse;width:100%;margin:6px 0 16px}
+.nums td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}.nums td:last-child{text-align:right;font-weight:700;padding-left:12px}
+.myth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}@media(max-width:520px){.myth{grid-template-columns:minmax(0,1fr)}}
+.myth div{border-radius:12px;padding:14px;border:1px solid var(--line)}.myth .m{opacity:.85}.myth .f{border-color:var(--ok)}
+.myth b{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{border:0;background:var(--wood);color:#fff;font-weight:700;border-radius:10px;padding:12px 18px;min-height:44px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.q{margin-bottom:20px}.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:11px 14px;min-height:44px}
+.opts button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opts button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.why{font-size:15px;color:var(--mute);margin-top:6px}
+.cloze{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text],textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{width:100%;min-height:130px;resize:vertical}
+.keys label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.keys input{width:20px;height:20px;margin-top:2px;accent-color:var(--wood)}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}@media(max-width:520px){.rate{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rate button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 8px;min-height:64px}
+.rate button b{display:block;font:700 20px "Barlow Condensed"}.rate button span{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+</style>
+<section class="view" id="v-today"><div class="lesson"><div class="card" id="lessonCard"></div><aside id="sideLadder"></aside></div></section>
+
+<style>
+.ladder{background:var(--navy);color:#fff;border-radius:16px;padding:20px;position:sticky;top:16px}
+.ladder h3{font-size:22px;margin-bottom:4px}.ladder .sub{color:#c9d2e6;font-size:14px;margin-bottom:14px}
+.rung{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:12px 14px;border-radius:10px;margin-bottom:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);position:relative}
+.rung.lit{background:var(--wood);border-color:var(--wood)}
+.rung.soft{background:rgba(224,102,42,.28)}
+.rung .nm{font-weight:700}.rung .amt{font:700 18px "Barlow Condensed";white-space:nowrap}
+.rung small{grid-column:1/-1;color:#dfe5f2;font-size:13px}
+.rung.lit small{color:#fff}
+.marker{position:absolute;left:-6px;right:-6px;height:3px;background:#fff;border-radius:2px;box-shadow:0 0 0 2px var(--navy)}
+@media(max-width:760px){.ladder{position:static}}
+</style>
+
+<style>
+.rv-head{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.rv-head h2{font-size:clamp(32px,4vw,44px)}
+.duelist{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.progress{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 18px}.progress i{display:block;height:100%;background:var(--wood)}
+.empty{color:var(--mute)}
+</style>
+<section class="view" id="v-review"><div class="card" id="reviewCard"></div></section>
+
+<style>
+.lib-tools{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.lib-tools input{flex:1 1 220px;min-height:44px}
+.filters{display:flex;gap:6px;overflow-x:auto}
+.filters button{flex:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:8px 12px;min-height:40px;font-size:14px}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--ink);min-height:120px}
+.tile h3{font-size:22px}.tile p{margin:0;font-size:14px;color:var(--mute)}
+.st{font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;align-self:flex-start}
+.st.new{background:var(--line)}.st.learning{background:var(--wood2)}.st.mastered{background:color-mix(in srgb,var(--ok) 25%,transparent)}
+</style>
+<section class="view" id="v-library">
+ <h2 style="font-size:clamp(32px,4vw,44px)">Concept library</h2>
+ <p class="empty" id="libSub"></p>
+ <div class="lib-tools"><input type="text" id="libSearch" placeholder="Search rules, e.g. apron, Bird, offer sheet" aria-label="Search concepts"></div>
+ <div class="filters" id="libFilters"></div>
+ <div class="grid" id="libGrid" style="margin-top:14px"></div>
+</section>
+
+<style>
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+@media(max-width:760px){.tool{grid-template-columns:minmax(0,1fr)}}
+.big{font:700 clamp(40px,6vw,64px)/1 "Barlow Condensed"}
+input[type=range]{width:100%;accent-color:var(--wood);height:44px}
+.tog{display:flex;gap:10px;align-items:center;min-height:44px}
+.tog input{width:22px;height:22px;accent-color:var(--wood)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:6px}
+.can li::marker{color:var(--ok)}.cant li::marker{color:var(--bad)}
+.presets{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
+.presets button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:40px;font-size:14px}
+</style>
+<section class="view" id="v-ladder">
+ <div class="tool">
+  <div class="card">
+   <h2 style="font-size:clamp(30px,4vw,42px);margin-bottom:6px">Where does a payroll land?</h2>
+   <p class="empty" style="margin-top:0">Drag the payroll to see which tools a team keeps, which it loses and what the tax bill looks like. 2026-27 lines.</p>
+   <div class="big" id="tPay"></div>
+   <div id="tZone" style="font-weight:700;color:var(--wood);margin:4px 0 8px"></div>
+   <input type="range" id="tRange" min="130" max="240" step="0.5" value="205" aria-label="Team payroll in millions">
+   <div class="presets" id="tPresets"></div>
+   <label class="tog"><input type="checkbox" id="tRep"> Repeater taxpayer (paid tax in 3 of the last 4 seasons)</label>
+   <table class="nums" id="tNums"></table>
+   <h3 style="font-size:22px;margin:12px 0 6px">Still available</h3><ul class="list can" id="tCan"></ul>
+   <h3 style="font-size:22px;margin:12px 0 6px">Off the table</h3><ul class="list cant" id="tCant"></ul>
+   <p class="note">Tax estimate uses $5M brackets; under the 2023 CBA brackets grow with the cap, so the real bill is somewhat lower. Rules simplified from the 2023 CBA. Verify before using for a client.</p>
+  </div>
+  <div id="toolLadder"></div>
+ </div>
+</section>
+</main>
+
+<script src="concepts.js"></script>
+<script>
+{
+const D=window.CBA, C=D.concepts, L=D.lines, byId=Object.fromEntries(C.map(c=>[c.id,c]));
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);const x=new Date(y,m-1,d+n);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const money=v=>"$"+v.toFixed(2).replace(/\.?0+$/,"")+"M";
+const exact=v=>"$"+v.toFixed(3)+"M";
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---------- state ---------- */
+const KEY="cbaDaily.v1";
+let S={daily:{},cards:{},streak:{last:"",count:0},notes:{},stats:{right:0,total:0}};
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const card=id=>S.cards[id]||(S.cards[id]={ivl:0,due:"",reps:0,learned:false});
+const status=id=>{const c=S.cards[id];if(!c||!c.learned)return"new";return c.ivl>=21?"mastered":"learning"};
+const dueIds=()=>C.filter(c=>{const k=S.cards[c.id];return k&&k.learned&&k.due<=today()}).map(c=>c.id);
+function record(ok){S.stats.total++;if(ok)S.stats.right++;save();header()}
+function schedule(id,r){const k=card(id);const g={again:0,hard:1.2,good:2.5,easy:3.5}[r];
+ if(r==="again")k.ivl=1;else if(!k.ivl)k.ivl={hard:2,good:3,easy:6}[r];else k.ivl=Math.max(k.ivl+1,Math.round(k.ivl*g));
+ k.due=addDays(today(),k.ivl);k.reps++;k.learned=true;save()}
+function bumpStreak(){const t=today();if(S.streak.last===t)return;S.streak.count=S.streak.last===addDays(t,-1)?S.streak.count+1:1;S.streak.last=t;save()}
+function todaysId(){const t=today();if(S.daily[t]&&byId[S.daily[t]])return S.daily[t];
+ const fresh=C.find(c=>!S.cards[c.id]||!S.cards[c.id].learned);
+ const id=fresh?fresh.id:(dueIds()[0]||C[Math.floor(Math.random()*C.length)].id);S.daily[t]=id;save();return id}
+
+function header(){$("season").textContent=D.season+" cap year · "+C.length+" concepts";
+ const st=S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.count:0;
+ $("stStreak").textContent=st;$("stLearned").textContent=C.filter(c=>S.cards[c.id]&&S.cards[c.id].learned).length;
+ $("stAcc").textContent=S.stats.total?Math.round(S.stats.right/S.stats.total*100)+"%":"–";$("dueN").textContent=dueIds().length}
+
+/* ---------- ladder picture ---------- */
+const RUNGS=[
+ {z:"a2",nm:"Above second apron",lo:L.a2,hi:260,d:"No mid-level, no aggregation, frozen pick"},
+ {z:"a1",nm:"First apron → second",lo:L.a1,hi:L.a2,d:"Taxpayer mid-level only, 100% trades"},
+ {z:"tax",nm:"Tax line → first apron",lo:L.tax,hi:L.a1,d:"Full tools, but every $1 is taxed"},
+ {z:"cap",nm:"Cap → tax line",lo:L.cap,hi:L.tax,d:"Non-taxpayer mid-level, bi-annual"},
+ {z:"under",nm:"Floor → cap",lo:L.floor,hi:L.cap,d:"Cap room, room exception after"}];
+function ladderHTML(zone,pay,title,sub){
+ return `<div class="ladder"><h3>${esc(title)}</h3><div class="sub">${esc(sub)}</div>${RUNGS.map(r=>{
+  const lit=zone===r.z||(pay!=null&&pay>=r.lo&&pay<r.hi)||(pay!=null&&r.z==="under"&&pay<r.hi&&pay<r.lo);
+  const soft=zone==="all";
+  let mk="";if(pay!=null&&pay>=r.lo&&pay<r.hi&&r.z!=="a2"){const p=100-((pay-r.lo)/(r.hi-r.lo))*100;mk=`<i class="marker" style="top:${p}%"></i>`}
+  return `<div class="rung ${lit?"lit":soft?"soft":""}">${mk}<span class="nm">${r.nm}</span><span class="amt">${r.z==="a2"?exact(L.a2)+"+":exact(r.lo)}</span><small>${r.d}</small></div>`}).join("")}
+  ${pay!=null&&pay<L.floor?'<div class="rung lit"><span class="nm">Below the floor</span><span class="amt">'+exact(L.floor)+'</span><small>Shortfall paid to players at season end</small></div>':""}</div>`}
+
+/* ---------- lesson ---------- */
+const STEPS=["Predict","Learn","Agent's angle","Myth vs fact","Check","Explain it","Lock it in"];
+let cur=null,step=0,done=new Set(),fromLib=false;
+function openLesson(id,lib){cur=byId[id];step=0;done=new Set();fromLib=!!lib;renderLesson();
+ $("sideLadder").innerHTML=ladderHTML(cur.zone,null,"Where this rule lives",cur.zone==="all"?"Applies at every payroll level":"Payroll zone lit in orange")}
+function qHTML(q,i,pre){const opts=q.o.length>2?shuffle(q.o.map((t,k)=>({t,k}))):q.o.map((t,k)=>({t,k}));
+ return `<div class="q" data-i="${i}" data-pre="${pre?1:0}"><p>${esc(q.q)}</p><div class="opts">${opts.map(o=>`<button data-k="${o.k}">${esc(o.t)}</button>`).join("")}</div><div class="why" hidden></div></div>`}
+function renderLesson(){const c=cur;let body="";
+ if(step===0)body=`<h3>Before you read: take a guess</h3><p>Guessing first, even wrong, makes the explanation stick better. This one doesn't count.</p>${qHTML(c.q[0],0,true)}`;
+ if(step===1)body=`<h3>In plain English</h3><p class="lead">${esc(c.plain)}</p><div class="analogy">${esc(c.analogy)}</div><table class="nums">${c.nums.map(n=>`<tr><td>${esc(n[0])}</td><td>${esc(n[1])}</td></tr>`).join("")}</table>`;
+ if(step===2)body=`<h3>Why an agent cares</h3><p class="lead">${esc(c.agent)}</p><h3>Worked example</h3><p>${esc(c.ex)}</p>`;
+ if(step===3)body=`<h3>Myth vs fact</h3><div class="myth"><div class="m"><b>Myth</b>${esc(c.myth[0])}</div><div class="f"><b>Fact</b>${esc(c.myth[1])}</div></div>`;
+ if(step===4)body=`<h3>Check yourself</h3><p>Answer from memory. Pulling it from memory is what builds recall.</p>${c.q.map((q,i)=>qHTML(q,i,false)).join("")}
+  <div class="q"><p>Fill in the blank: ${esc(c.cloze.s)}</p><div class="cloze"><input type="text" id="clozeIn" aria-label="Your answer" autocomplete="off"><button class="btn ghost" id="clozeGo">Check</button></div><div class="why" id="clozeWhy" hidden></div></div>`;
+ if(step===5)body=`<h3>Explain it like you're telling a client</h3><p>Write two or three sentences in your own words, without scrolling back. Then reveal the key points and check off what you covered.</p>
+  <textarea id="feyn" placeholder="In my own words...">${esc(S.notes[c.id]||"")}</textarea>
+  <div style="margin-top:10px"><button class="btn ghost" id="reveal">Reveal key points</button></div><div class="keys" id="keys" hidden>${c.keys.map((k,i)=>`<label><input type="checkbox" data-k="${i}"><span>${esc(k)}</span></label>`).join("")}<p class="why" id="keyScore"></p></div>`;
+ if(step===6)body=`<h3>How well do you know it?</h3><p>Be honest. This sets when the concept comes back for review.</p><div class="rate">
+  <button data-r="again"><b>Again</b><span>Tomorrow</span></button><button data-r="hard"><b>Hard</b><span>In a couple of days</span></button>
+  <button data-r="good"><b>Good</b><span>In a few days</span></button><button data-r="easy"><b>Easy</b><span>In about a week</span></button></div><p class="why" id="rated"></p>`;
+ const idx=C.indexOf(c)+1;
+ $("lessonCard").innerHTML=`<div class="eyebrow">${fromLib?"Library study":"Concept of the day · "+new Date().toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})}<span class="chip">${esc(c.cat)}</span><span>${idx} of ${C.length}</span></div>
+  <h2 class="ctitle">${esc(c.t)}</h2><div class="steps">${STEPS.map((s,i)=>`<button data-s="${i}" class="${i===step?"on":done.has(i)?"done":""}">${i+1}. ${s}</button>`).join("")}</div>
+  <div class="pane">${body}</div><div class="nav2"><button class="btn ghost" id="prev" ${step===0?"disabled":""}>Back</button>${step<6?'<button class="btn" id="next">Next</button>':""}</div>
+  <p class="note">2026-27 figures from the NBA's June 2026 announcement. Rules simplified from the 2023 CBA; check the CBA text before advising a client.</p>`;
+ wireLesson()}
+function answer(box,q,k,count){if(box.dataset.done)return;box.dataset.done=1;const ok=k===q.a;
+ box.querySelectorAll(".opts button").forEach(b=>{const bk=+b.dataset.k;if(bk===q.a)b.classList.add("right");else if(bk===k)b.classList.add("wrong")});
+ const w=box.querySelector(".why");w.hidden=false;w.textContent=(ok?"Correct. ":"Not quite. ")+q.w;if(count)record(ok);return ok}
+function wireLesson(){const lc=$("lessonCard");
+ lc.querySelectorAll(".steps button").forEach(b=>b.onclick=()=>{done.add(step);step=+b.dataset.s;renderLesson()});
+ const nx=$("next");if(nx)nx.onclick=()=>{done.add(step);step++;renderLesson();lc.scrollIntoView({block:"start"})};
+ $("prev").onclick=()=>{step--;renderLesson()};
+ lc.querySelectorAll(".q[data-i]").forEach(box=>{const q=cur.q[+box.dataset.i];box.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>answer(box,q,+b.dataset.k,box.dataset.pre!=="1"))});
+ const cg=$("clozeGo");if(cg){const go=()=>{const v=$("clozeIn").value.trim().toLowerCase().replace(/[$%]/g,"");if(!v)return;
+  const ok=cur.cloze.a.some(a=>a.toLowerCase()===v);const w=$("clozeWhy");w.hidden=false;w.textContent=ok?"Correct.":"Answer: "+cur.cloze.a[0];if(!cg.dataset.done){cg.dataset.done=1;record(ok)}};
+  cg.onclick=go;$("clozeIn").onkeydown=e=>{if(e.key==="Enter")go()}}
+ const fy=$("feyn");if(fy)fy.oninput=()=>{S.notes[cur.id]=fy.value;save()};
+ const rv=$("reveal");if(rv)rv.onclick=()=>{$("keys").hidden=false;rv.hidden=true;const upd=()=>{const n=[...$("keys").querySelectorAll("input")].filter(i=>i.checked).length;$("keyScore").textContent=`You covered ${n} of ${cur.keys.length}. `+(n===cur.keys.length?"Nailed it.":"Re-read the plain-English step for what you missed.")};$("keys").querySelectorAll("input").forEach(i=>i.onchange=upd);upd()};
+ lc.querySelectorAll(".rate button").forEach(b=>b.onclick=()=>{schedule(cur.id,b.dataset.r);if(!fromLib)bumpStreak();header();
+  const k=card(cur.id);$("rated").textContent=`Saved. Next review: ${new Date(k.due+"T12:00").toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})}. `+(fromLib?"":"Come back tomorrow for a new concept.");done.add(6)})}
+
+/* ---------- review (interleaved) ---------- */
+let R=null;
+function renderReview(){const due=dueIds(),learned=C.filter(c=>S.cards[c.id]&&S.cards[c.id].learned);
+ if(!R){$("reviewCard").innerHTML=`<div class="rv-head"><div><h2>Spaced review</h2><p class="empty" style="margin:6px 0 0">Questions from different concepts are mixed together, which makes you work out which rule applies, just like a real cap question.</p></div></div>
+  <p><b>${due.length}</b> concept${due.length===1?"":"s"} due today.</p><div class="duelist">${due.map(id=>`<span class="chip">${esc(byId[id].t)}</span>`).join("")}</div>
+  <div class="nav2" style="justify-content:flex-start"><button class="btn" id="rvStart" ${due.length?"":"disabled"}>Start review</button><button class="btn ghost" id="rvMix" ${learned.length>=2?"":"disabled"}>Mixed drill (10 questions)</button></div>
+  ${learned.length?"":'<p class="empty">Learn your first concept on the Today tab and it will show up here.</p>'}`;
+  const st=$("rvStart");if(st)st.onclick=()=>startReview(due,true);const mx=$("rvMix");if(mx)mx.onclick=()=>startReview(shuffle(learned.map(c=>c.id)).slice(0,10),false);return}
+ const it=R.items[R.i];
+ if(!it){const res=Object.entries(R.res);if(R.sched)res.forEach(([id,ok])=>schedule(id,ok?"good":"again"));bumpStreak();header();
+  const right=res.filter(r=>r[1]).length;$("reviewCard").innerHTML=`<h2 style="font-size:40px">Review done</h2><p class="lead">${right} of ${res.length} concepts answered cleanly.</p>
+  ${res.filter(r=>!r[1]).length?`<p>Coming back tomorrow: ${res.filter(r=>!r[1]).map(r=>`<a href="#c-${r[0]}">${esc(byId[r[0]].t)}</a>`).join(", ")}</p>`:"<p>Everything moved to a longer interval.</p>"}
+  <button class="btn" id="rvBack">Back to review</button>`;$("rvBack").onclick=()=>{R=null;renderReview()};return}
+ const c=byId[it.id];
+ $("reviewCard").innerHTML=`<div class="eyebrow">Question ${R.i+1} of ${R.items.length}</div><div class="progress"><i style="width:${R.i/R.items.length*100}%"></i></div>
+  ${it.cloze?`<div class="q"><p>Fill in the blank: ${esc(c.cloze.s)}</p><div class="cloze"><input type="text" id="rvIn" autocomplete="off" aria-label="Your answer"><button class="btn ghost" id="rvGo">Check</button></div><div class="why" id="rvWhy" hidden></div></div>`:qHTML(c.q[it.q],it.q,false)}
+  <div class="nav2"><span></span><button class="btn" id="rvNext" disabled>Next</button></div>`;
+ const fin=ok=>{if(!ok)R.res[it.id]=false;else if(!(it.id in R.res))R.res[it.id]=true;$("rvNext").disabled=false;$("rvNext").focus()};
+ $("rvNext").onclick=()=>{R.i++;renderReview()};
+ if(it.cloze){const go=()=>{if($("rvGo").dataset.done)return;const v=$("rvIn").value.trim().toLowerCase().replace(/[$%]/g,"");if(!v)return;$("rvGo").dataset.done=1;
+  const ok=c.cloze.a.some(a=>a.toLowerCase()===v);$("rvWhy").hidden=false;$("rvWhy").textContent=(ok?"Correct. ":"Answer: "+c.cloze.a[0]+". ")+"("+c.t+")";record(ok);fin(ok)};$("rvGo").onclick=go;$("rvIn").onkeydown=e=>{if(e.key==="Enter")go()};$("rvIn").focus()}
+ else{const box=$("reviewCard").querySelector(".q");box.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{const ok=answer(box,c.q[it.q],+b.dataset.k,true);if(ok!==undefined)fin(ok)})}}
+function startReview(ids,sched){let items=[];ids.forEach(id=>{const c=byId[id];const qs=shuffle([0,1,2]).slice(0,sched?2:1);qs.forEach(q=>items.push({id,q}));if(sched||Math.random()<.4)items.push({id,cloze:true})});
+ R={items:shuffle(items),i:0,res:{},sched};renderReview()}
+
+/* ---------- library ---------- */
+let libCat="All";
+function renderLibrary(){const s=$("libSearch").value.trim().toLowerCase();
+ $("libSub").textContent=`${C.length} concepts. Study any of them now; it joins your review schedule once you rate it.`;
+ $("libFilters").innerHTML=["All",...D.cats].map(c=>`<button class="${c===libCat?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+ $("libFilters").querySelectorAll("button").forEach(b=>b.onclick=()=>{libCat=b.dataset.c;renderLibrary()});
+ const list=C.filter(c=>(libCat==="All"||c.cat===libCat)&&(!s||(c.t+" "+c.plain+" "+c.cat).toLowerCase().includes(s)));
+ $("libGrid").innerHTML=list.length?list.map(c=>{const st=status(c.id);return `<a class="tile" href="#c-${c.id}" style="text-decoration:none"><span class="st ${st}">${st==="new"?"New":st==="learning"?"Learning":"Mastered"}</span><h3>${esc(c.t)}</h3><p>${esc(c.cat)}</p></a>`}).join(""):'<p class="empty">No concepts match that search.</p>'}
+$("libSearch").oninput=renderLibrary;
+
+/* ---------- payroll tool ---------- */
+function taxBill(over,rep){const base=rep?[2.5,2.75,3.5,4.25]:[1.5,1.75,2.5,3.25];let t=0,i=0;while(over>0){const r=i<4?base[i]:base[3]+0.5*(i-3);const chunk=Math.min(5,over);t+=chunk*r;over-=chunk;i++}return t}
+function renderTool(){const p=+$("tRange").value,rep=$("tRep").checked;$("tPay").textContent=money(p);
+ let zone,can=["Minimum contracts","Re-signing own players with Bird rights"],cant=[];
+ if(p<L.cap){zone="Under the cap";can.unshift(`About ${money(L.cap-p)} of cap room (before cap holds)`,`Room exception (${money(L.room)}) once room is used`,"Absorb salary in trades up to the room");cant.push("Non-taxpayer mid-level (if the team uses its room)");if(p<L.floor)can.push(`Below the floor: ${money(L.floor-p)} shortfall would go to players`)}
+ else if(p<L.tax){zone="Over the cap, under the tax";can.unshift(`Non-taxpayer mid-level (${money(L.ntmle)})`,"Bi-annual exception (if not used last year)","Sign-and-trade acquisitions","Trades on the sliding salary scale","Salary aggregation in trades")}
+ else if(p<L.a1){zone="In the tax, below the first apron";can.unshift(`Non-taxpayer mid-level (${money(L.ntmle)}), but it hard-caps the team at the first apron`,"Bi-annual exception (also hard-caps at the first apron)","Trades on the sliding salary scale","Salary aggregation in trades")}
+ else if(p<L.a2){zone="Above the first apron";can.unshift(`Taxpayer mid-level (${money(L.tmle)}), but it hard-caps the team at the second apron`,"Trades taking back up to 100% of outgoing salary (no more than sent out)");cant.push("Non-taxpayer mid-level","Bi-annual exception","Acquiring players in sign-and-trades","Signing buyout players whose salary was above the non-taxpayer mid-level","Using the taxpayer mid-level to trade for a player (signings only)")}
+ else{zone="Above the second apron";can.push("Trades taking back up to 100% of outgoing salary");cant.push("Any mid-level exception","Bi-annual exception","Combining salaries in trades","Sending cash in trades","Trading the first-round pick seven years out (frozen)","Using trade exceptions from earlier seasons","Acquiring players in sign-and-trades")}
+ $("tZone").textContent=zone;$("tCan").innerHTML=can.map(x=>`<li>${esc(x)}</li>`).join("");$("tCant").innerHTML=cant.length?cant.map(x=>`<li>${esc(x)}</li>`).join(""):"<li>Nothing major</li>";
+ const over=Math.max(0,p-L.tax),tax=taxBill(over,rep);
+ $("tNums").innerHTML=`<tr><td>Distance to the cap</td><td>${p<L.cap?money(L.cap-p)+" under":money(p-L.cap)+" over"}</td></tr><tr><td>Distance to the tax line</td><td>${p<L.tax?money(L.tax-p)+" under":money(over)+" over"}</td></tr><tr><td>Estimated tax bill</td><td>${tax?money(tax):"$0"}</td></tr><tr><td>Total cost (salary + tax)</td><td>${money(p+tax)}</td></tr>`;
+ $("toolLadder").innerHTML=ladderHTML(null,p,"The payroll ladder","White line marks this payroll")}
+$("tRange").oninput=renderTool;$("tRep").onchange=renderTool;
+$("tPresets").innerHTML=[["Cap-space team",140],["Mid-pack",185],["Tax team",205],["Apron contender",215],["All-in",228]].map(([n,v])=>`<button data-v="${v}">${n} · ${money(v)}</button>`).join("");
+$("tPresets").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("tRange").value=b.dataset.v;renderTool()});
+
+/* ---------- routing ---------- */
+function route(){const h=location.hash.slice(1)||"today";let v=h;
+ if(h.startsWith("c-")&&byId[h.slice(2)]){v="today";openLesson(h.slice(2),true)}else if(h==="today"){openLesson(todaysId(),false)}
+ if(!["today","review","library","ladder"].includes(v))v="today";
+ document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+v));
+ document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
+ if(v==="review"){R=null;renderReview()}if(v==="library")renderLibrary();if(v==="ladder")renderTool();
+ if(v==="today"&&!cur)openLesson(todaysId(),false);header()}
+window.addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>
