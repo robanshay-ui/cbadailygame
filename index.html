@@ -39,9 +39,9 @@ main{max-width:1240px;margin:auto;padding:24px max(5vw,16px) 60px}
 <header class="top">
  <div class="row">
   <div class="brand"><h1>CBA Daily</h1><span id="season"></span></div>
-  <div class="streak"><div id="sync" style="align-self:center;font-size:13px">Saving on this device</div><div><b id="stStreak">0</b>day streak</div><div><b id="stLearned">0</b>learned</div><div><b id="stAcc">–</b>quiz accuracy</div></div>
+  <div class="streak"><button class="acct" id="acctBtn" hidden>Sign up / Log in</button><div id="sync" style="align-self:center;font-size:13px">Saving on this device</div><div><b id="stStreak">0</b>day streak</div><div><b id="stLearned">0</b>learned</div><div><b id="stAcc">–</b>quiz accuracy</div></div>
  </div>
- <nav id="nav"><a href="#today">Today</a><a href="#review">Review<span class="n" id="dueN">0</span></a><a href="#library">Library</a><a href="#ladder">Payroll ladder</a></nav>
+ <nav id="nav"><a href="#today">Today</a><a href="#review">Review<span class="n" id="dueN">0</span></a><a href="#library">Library</a><a href="#ladder">Payroll ladder</a><a href="#friends" id="navFriends" hidden>Friends</a></nav>
 </header>
 
 <main>
@@ -141,6 +141,24 @@ input[type=range]{width:100%;accent-color:var(--wood);height:44px}
 .presets{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
 .presets button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:40px;font-size:14px}
 </style>
+<style>
+.acct{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;padding:8px 14px;min-height:40px;font-weight:600;align-self:center}
+.modal{position:fixed;inset:0;background:rgba(8,14,30,.6);display:grid;place-items:center;padding:16px;z-index:50}
+.modal[hidden]{display:none}
+.mbox{width:min(440px,100%);position:relative;max-height:90vh;overflow:auto}
+.mbox h2{font-size:34px;margin-bottom:6px}
+.x{position:absolute;top:10px;right:10px;border:0;background:transparent;color:var(--ink);font-size:26px;width:44px;height:44px}
+.fld{display:grid;gap:4px;margin:12px 0}.fld span{font-size:14px;font-weight:600}.fld input{width:100%;min-height:44px}
+.hint{font-size:13px;color:var(--mute)}.err{color:var(--bad);font-size:14px;min-height:20px;margin:6px 0}
+.ok{color:var(--ok);font-size:14px}
+.linkbtn{border:0;background:none;color:var(--wood);font-weight:600;padding:8px 0;min-height:40px;text-decoration:underline}
+table.lb{border-collapse:collapse;width:100%}
+.lb th,.lb td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left}
+.lb td.n,.lb th.n{text-align:right;white-space:nowrap}
+.lb tr.me td{background:var(--wood2);font-weight:700}
+.rank{font:700 20px "Barlow Condensed";color:var(--mute)}
+</style>
+<section class="view" id="v-friends"><div class="card" id="friendsCard"></div></section>
 <section class="view" id="v-ladder">
  <div class="tool">
   <div class="card">
@@ -161,6 +179,8 @@ input[type=range]{width:100%;accent-color:var(--wood);height:44px}
 </section>
 </main>
 
+<div class="modal" id="auth" hidden><div class="mbox card" role="dialog" aria-modal="true" aria-labelledby="authT"><button class="x" id="authX" aria-label="Close">×</button><div id="authBody"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="concepts.js"></script>
 <script>
 {
@@ -175,12 +195,14 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 
 /* ---------- state ---------- */
 const KEY="cbaDaily.v1";
-let S={daily:{},cards:{},streak:{last:"",count:0},notes:{},stats:{right:0,total:0}};
+const fresh=()=>({daily:{},cards:{},streak:{last:"",count:0},notes:{},stats:{right:0,total:0}});
+let S=fresh();
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
 const saveLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const save=()=>{saveLocal();queuePush()};
-/* ---------- cross-device sync (per-person private doc) ---------- */
-let REF=null,ready=false,busy=false,again=false,pushT=null;
+/* ---------- sync: Claude artifact db (in Claude) or Supabase accounts (on the web) ---------- */
+const CLOUD={url:"https://mfuoapgbqzgucwhkwijt.supabase.co",key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1mdW9hcGdicXpndWN3aGt3aWp0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjM4NzksImV4cCI6MjExMjQ5OTg3OX0.L7HcOw7vCjqX8Kcy9UoKfsdjktVrnkc2JW2NewJXV_I"};
+let REF=null,ready=false,busy=false,again=false,pushT=null,MODE="local",SB=null,ME=null;
 const syncMsg=t=>{const el=document.getElementById("sync");if(el)el.textContent=t};
 function mergeState(a,b){const m={daily:Object.assign({},a.daily||{},b.daily||{}),cards:{},notes:Object.assign({},b.notes||{})};
  const ca=a.cards||{},cb=b.cards||{};for(const id of new Set([...Object.keys(ca),...Object.keys(cb)])){const x=ca[id],y=cb[id];
@@ -188,22 +210,41 @@ function mergeState(a,b){const m={daily:Object.assign({},a.daily||{},b.daily||{}
  for(const [k,v] of Object.entries(a.notes||{}))if(v&&v.length>=(m.notes[k]||"").length)m.notes[k]=v;
  const sa=a.streak||{last:"",count:0},sb=b.streak||{last:"",count:0};m.streak=sa.last>sb.last?sa:sb.last>sa.last?sb:(sa.count>=sb.count?sa:sb);
  const ta=a.stats||{right:0,total:0},tb=b.stats||{right:0,total:0};m.stats=ta.total>=tb.total?ta:tb;return m}
+function pubStats(){return{learned:C.filter(c=>S.cards[c.id]&&S.cards[c.id].learned).length,streak:S.streak.count||0,streak_last:S.streak.last||null,correct:Math.min(S.stats.right||0,S.stats.total||0),total:S.stats.total||0}}
 function queuePush(){if(!ready)return;clearTimeout(pushT);pushT=setTimeout(push,1200)}
-async function push(){if(!REF||!ready)return;if(busy){again=true;return}busy=true;syncMsg("Saving…");
- try{await REF.set(JSON.parse(JSON.stringify(S)));syncMsg("Synced across devices")}catch(e){syncMsg("Saved on this device (sync failed)")}
+async function writeRemote(){if(MODE==="claude")return REF.set(JSON.parse(JSON.stringify(S)));
+ if(MODE==="cloud"&&ME){const {error}=await SB.from("progress").upsert(Object.assign({user_id:ME.id,state:S,updated_at:new Date().toISOString()},pubStats()));if(error)throw error}}
+async function readRemote(){if(MODE==="claude"){const snap=await REF.get();return{exists:snap.exists,cached:!!(snap.metadata&&snap.metadata.fromCache),data:snap.exists?snap.data():null}}
+ const {data,error}=await SB.from("progress").select("state").eq("user_id",ME.id).maybeSingle();if(error)throw error;
+ const st=data&&data.state;return{exists:!!(st&&Object.keys(st).length),cached:false,data:st}}
+const savedMsg=()=>MODE==="cloud"&&ME?"Saved to @"+ME.username:"Synced across devices";
+async function push(){if(!ready)return;if(busy){again=true;return}busy=true;syncMsg("Saving…");
+ try{await writeRemote();syncMsg(savedMsg())}catch(e){syncMsg("Saved on this device (sync failed)")}
  finally{busy=false;if(again){again=false;push()}}}
-async function pull(){if(!REF)return;const t=setTimeout(()=>syncMsg("Sync is slow, saving on this device"),10000);
- try{const snap=await REF.get();clearTimeout(t);const cached=snap.metadata&&snap.metadata.fromCache;
-  if(snap.exists){S=mergeState(S,snap.data());saveLocal();ready=true;afterMerge();push()}
-  else if(!cached){ready=true;push()}else syncMsg("Offline, saving on this device")}
+async function pull(){if(MODE==="local"||(MODE==="cloud"&&!ME))return;const t=setTimeout(()=>syncMsg("Sync is slow, saving on this device"),10000);
+ try{const r=await readRemote();clearTimeout(t);
+  if(r.exists){S=mergeState(S,r.data);saveLocal();ready=true;afterMerge();push()}
+  else if(!r.cached){ready=true;push()}else syncMsg("Offline, saving on this device")}
  catch(e){clearTimeout(t);syncMsg("Saved on this device (sync unavailable)")}}
 function afterMerge(){try{header();const v=(location.hash.slice(1)||"today");
- if(v==="review"&&!R)renderReview();else if(v==="library")renderLibrary();else if((v==="today")&&cur&&!fromLib&&step===0&&cur.id!==todaysId())openLesson(todaysId(),false)}catch(e){}}
-(async()=>{try{if(!window.claude||!window.claude.use){syncMsg("Saving on this device");return}
- const db=await window.claude.use("db"),user=await window.claude.use("user");if(!db||!user){syncMsg("Sign in to sync across devices");return}
- const id=await user.id();if(!id){syncMsg("Sign in to sync across devices");return}
- REF=db.collection("data/users/"+id).doc("progress");await pull();
- document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()})}catch(e){syncMsg("Saving on this device")}})();
+ if(v==="review"&&!R)renderReview();else if(v==="library")renderLibrary();else if(v==="friends")renderFriends();
+ else if(v==="today"&&cur&&!fromLib&&step===0&&cur.id!==todaysId())openLesson(todaysId(),false)}catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
+async function initClaude(){try{const db=await window.claude.use("db"),user=await window.claude.use("user");
+ if(!db||!user){syncMsg("Sign in to sync across devices");return}const id=await user.id();if(!id){syncMsg("Sign in to sync across devices");return}
+ MODE="claude";REF=db.collection("data/users/"+id).doc("progress");await pull()}catch(e){syncMsg("Saving on this device")}}
+function initCloud(){if(!window.supabase){syncMsg("Saving on this device");return}
+ MODE="cloud";SB=window.supabase.createClient(CLOUD.url,CLOUD.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+ $("acctBtn").hidden=false;$("navFriends").hidden=false;syncMsg("Guest: saving on this device");
+ SB.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>{if(ev==="PASSWORD_RECOVERY")openAuth("reset");onSession(session)},0)})}
+async function onSession(session){
+ if(!session){if(ME){ME=null;ready=false}acctBtn();syncMsg("Guest: saving on this device");return}
+ if(ME&&ME.id===session.user.id)return;
+ let uname=null;try{const {data}=await SB.from("profiles").select("username").eq("id",session.user.id).maybeSingle();uname=data&&data.username}catch(e){}
+ ME={id:session.user.id,username:uname||"player",email:session.user.email};acctBtn();
+ if(/access_token|error_description|type=/.test(location.hash))history.replaceState(null,"",location.pathname+location.search+"#today");
+ await pull();if((location.hash.slice(1)||"today")==="friends")renderFriends()}
+if(window.claude&&window.claude.use)initClaude();else initCloud();
 const card=id=>S.cards[id]||(S.cards[id]={ivl:0,due:"",reps:0,learned:false});
 const status=id=>{const c=S.cards[id];if(!c||!c.learned)return"new";return c.ivl>=21?"mastered":"learning"};
 const dueIds=()=>C.filter(c=>{const k=S.cards[c.id];return k&&k.learned&&k.due<=today()}).map(c=>c.id);
@@ -330,13 +371,77 @@ $("tRange").oninput=renderTool;$("tRep").onchange=renderTool;
 $("tPresets").innerHTML=[["Cap-space team",140],["Mid-pack",185],["Tax team",205],["Apron contender",215],["All-in",228]].map(([n,v])=>`<button data-v="${v}">${n} · ${money(v)}</button>`).join("");
 $("tPresets").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("tRange").value=b.dataset.v;renderTool()});
 
+/* ---------- accounts UI ---------- */
+function acctBtn(){const b=$("acctBtn");if(!b)return;b.textContent=ME?"@"+ME.username:"Sign up / Log in"}
+$("acctBtn").onclick=()=>openAuth(ME?"account":"signup");
+$("authX").onclick=()=>closeAuth();$("auth").onclick=e=>{if(e.target.id==="auth")closeAuth()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("auth").hidden)closeAuth()});
+function closeAuth(){$("auth").hidden=true}
+const fld=(id,label,type,extra)=>`<label class="fld"><span>${label}</span><input id="${id}" type="${type}" ${extra||""}></label>`;
+function openAuth(mode){const B=$("authBody");$("auth").hidden=false;
+ if(mode==="signup")B.innerHTML=`<h2 id="authT">Create your account</h2><p class="hint">Track your streak, sync across devices and compare progress with friends. Anything you've already done here carries over.</p>
+  <form id="fSign">${fld("uName","Username","text",'autocomplete="username" maxlength="20" required')}<p class="hint">3–20 characters: lowercase letters, numbers, underscores. Friends see this.</p>
+  ${fld("uEmail","Email","email",'autocomplete="email" required')}${fld("uPass","Password","password",'autocomplete="new-password" minlength="8" required')}<p class="hint">At least 8 characters.</p>
+  <div class="err" id="aErr" role="alert"></div><button class="btn" type="submit" style="width:100%">Create account</button></form>
+  <p class="hint">Already have one? <button class="linkbtn" data-m="login">Log in</button></p>`;
+ if(mode==="login")B.innerHTML=`<h2 id="authT">Log in</h2><form id="fLog">${fld("uEmail","Email","email",'autocomplete="email" required')}${fld("uPass","Password","password",'autocomplete="current-password" required')}
+  <div class="err" id="aErr" role="alert"></div><button class="btn" type="submit" style="width:100%">Log in</button></form>
+  <p class="hint"><button class="linkbtn" data-m="forgot">Forgot password?</button> · New here? <button class="linkbtn" data-m="signup">Create an account</button></p>`;
+ if(mode==="forgot")B.innerHTML=`<h2 id="authT">Reset password</h2><p class="hint">We'll email you a link to set a new password.</p><form id="fForgot">${fld("uEmail","Email","email",'autocomplete="email" required')}
+  <div class="err" id="aErr" role="alert"></div><button class="btn" type="submit" style="width:100%">Send reset link</button></form><p class="hint"><button class="linkbtn" data-m="login">Back to log in</button></p>`;
+ if(mode==="reset")B.innerHTML=`<h2 id="authT">Set a new password</h2><form id="fReset">${fld("uPass","New password","password",'autocomplete="new-password" minlength="8" required')}
+  <div class="err" id="aErr" role="alert"></div><button class="btn" type="submit" style="width:100%">Save password</button></form>`;
+ if(mode==="account")B.innerHTML=`<h2 id="authT">@${esc(ME.username)}</h2><p class="hint">${esc(ME.email||"")}</p><p>Your progress saves to this account automatically and follows you to any device you log in on.</p>
+  <div class="nav2" style="justify-content:flex-start"><a class="btn" href="#friends" id="goFr" style="text-decoration:none">See leaderboard</a><button class="btn ghost" id="logout">Log out</button></div>`;
+ B.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>openAuth(b.dataset.m));
+ const err=t=>{const e=$("aErr");if(e){e.className="err";e.textContent=t}};
+ const okMsg=t=>{const e=$("aErr");if(e){e.className="ok";e.textContent=t}};
+ const busyBtn=(f,on)=>{const b=f.querySelector("button[type=submit]");if(b)b.disabled=on};
+ const fs=$("fSign");if(fs){$("uName").oninput=e=>{e.target.value=e.target.value.toLowerCase().replace(/[^a-z0-9_]/g,"")};
+  fs.onsubmit=async e=>{e.preventDefault();busyBtn(fs,true);err("");try{
+   const u=$("uName").value.trim(),em=$("uEmail").value.trim(),pw=$("uPass").value;
+   if(!/^[a-z0-9_]{3,20}$/.test(u))throw new Error("Username must be 3–20 lowercase letters, numbers or underscores.");
+   const {data:free,error:e1}=await SB.rpc("username_available",{name:u});if(e1)throw e1;if(!free)throw new Error("That username is taken.");
+   const {data,error}=await SB.auth.signUp({email:em,password:pw,options:{data:{username:u},emailRedirectTo:location.origin+location.pathname}});
+   if(error)throw error;
+   if(!data.session){okMsg("Account created. Check your email to confirm it, then log in.")}else{closeAuth()}
+  }catch(x){err(x.message||"Something went wrong. Try again.")}finally{busyBtn(fs,false)}}}
+ const fl=$("fLog");if(fl)fl.onsubmit=async e=>{e.preventDefault();busyBtn(fl,true);err("");
+  const {error}=await SB.auth.signInWithPassword({email:$("uEmail").value.trim(),password:$("uPass").value});busyBtn(fl,false);
+  if(error)err(/confirm/i.test(error.message)?"Confirm your email first, then log in.":"Wrong email or password.");else closeAuth()};
+ const ff=$("fForgot");if(ff)ff.onsubmit=async e=>{e.preventDefault();busyBtn(ff,true);
+  const {error}=await SB.auth.resetPasswordForEmail($("uEmail").value.trim(),{redirectTo:location.origin+location.pathname});busyBtn(ff,false);
+  if(error)err(error.message);else okMsg("If that email has an account, a reset link is on its way.")};
+ const fr=$("fReset");if(fr)fr.onsubmit=async e=>{e.preventDefault();busyBtn(fr,true);
+  const {error}=await SB.auth.updateUser({password:$("uPass").value});busyBtn(fr,false);if(error)err(error.message);else{okMsg("Password updated.");setTimeout(closeAuth,900)}};
+ const lo=$("logout");if(lo)lo.onclick=async()=>{await SB.auth.signOut();ME=null;ready=false;S=fresh();saveLocal();closeAuth();cur=null;location.hash="#today";route()};
+ const gf=$("goFr");if(gf)gf.onclick=()=>closeAuth();
+ const first=B.querySelector("input");if(first)setTimeout(()=>first.focus(),30)}
+
+/* ---------- friends leaderboard ---------- */
+async function renderFriends(){const F=$("friendsCard");
+ const invite=`<div class="nav2" style="justify-content:flex-start"><button class="btn ghost" id="copyInv">Copy invite link</button><span class="hint" id="invMsg" style="align-self:center"></span></div>`;
+ if(MODE!=="cloud"){F.innerHTML=`<h2 style="font-size:40px">Friends</h2><p class="empty">Accounts and the leaderboard work on the public site.</p>`;return}
+ if(!ME){F.innerHTML=`<h2 style="font-size:40px">Play with friends</h2><p class="lead">Make an account to put your streak and progress on the leaderboard and see how your friends are doing.</p>
+  <div class="nav2" style="justify-content:flex-start"><button class="btn" id="frSign">Create account</button><button class="btn ghost" id="frLog">Log in</button></div>${invite}`;
+  $("frSign").onclick=()=>openAuth("signup");$("frLog").onclick=()=>openAuth("login");wireInvite();return}
+ F.innerHTML=`<h2 style="font-size:40px">Leaderboard</h2><p class="empty">Everyone with an account, ranked by concepts learned, then current streak.</p><p class="empty" id="lbLoad">Loading…</p>`;
+ const {data,error}=await SB.rpc("leaderboard");
+ if(error){$("lbLoad").textContent="Couldn't load the leaderboard. Try again in a moment.";return}
+ const rows=(data||[]).map((r,i)=>`<tr class="${r.username===ME.username?"me":""}"><td><span class="rank">${i+1}</span></td><td>@${esc(r.username)}</td><td class="n">${Number(r.learned)||0} / ${C.length}</td><td class="n">${Number(r.streak)||0} day${Number(r.streak)===1?"":"s"}</td><td class="n">${r.accuracy==null?"–":Number(r.accuracy)+"%"}</td></tr>`).join("");
+ F.innerHTML=`<h2 style="font-size:40px">Leaderboard</h2><p class="empty">Everyone with an account, ranked by concepts learned, then current streak.</p>
+  <div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Player</th><th class="n">Learned</th><th class="n">Streak</th><th class="n">Accuracy</th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="empty">No players yet.</td></tr>'}</tbody></table></div>${invite}`;
+ wireInvite()}
+function wireInvite(){const b=$("copyInv");if(!b)return;b.onclick=async()=>{const url=location.origin+location.pathname;
+ try{await navigator.clipboard.writeText(url);$("invMsg").textContent="Copied: "+url}catch(e){$("invMsg").textContent=url}}}
+
 /* ---------- routing ---------- */
-function route(){const h=location.hash.slice(1)||"today";let v=h;
+function route(){let h=location.hash.slice(1)||"today";if(/access_token|error_description|type=/.test(h))h="today";let v=h;
  if(h.startsWith("c-")&&byId[h.slice(2)]){v="today";openLesson(h.slice(2),true)}else if(h==="today"){openLesson(todaysId(),false)}
- if(!["today","review","library","ladder"].includes(v))v="today";
+ if(!["today","review","library","ladder","friends"].includes(v))v="today";
  document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+v));
  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
- if(v==="review"){R=null;renderReview()}if(v==="library")renderLibrary();if(v==="ladder")renderTool();
+ if(v==="review"){R=null;renderReview()}if(v==="library")renderLibrary();if(v==="ladder")renderTool();if(v==="friends")renderFriends();
  if(v==="today"&&!cur)openLesson(todaysId(),false);header()}
 window.addEventListener("hashchange",route);route();
 }
