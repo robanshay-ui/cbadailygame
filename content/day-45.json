@@ -1,0 +1,188 @@
+{
+  "id": "tmle",
+  "day": 45,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "Taxpayer MLE",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/thresholds/apron/"
+  ],
+  "hook": "Contenders over the First Apron often have only one real offer: the TMLE. Know what it costs them, so you know how badly they want your client.",
+  "tldr": "Teams below the Second Apron can sign for up to $6,064,000, 2 years, then face a Second Apron hard cap.",
+  "chunks": [
+    {
+      "h": "The numbers",
+      "body": "In 2026-27 the TMLE is up to $6,064,000. Deals run up to 2 seasons with raises or cuts of up to 5%. It can be split into multiple contracts. Teams whose Apron Salary is below the Second Apron can use it. It arises at the start of the Cap Year and expires at the end of the regular season."
+    },
+    {
+      "h": "Signings only",
+      "body": "Unlike the NTMLE, the TMLE can only be used to sign a player. No trades or waiver claims. The team must not have used the Room MLE, or used the NTMLE beyond TMLE terms. Once used, the team is hard-capped at the Second Apron."
+    },
+    {
+      "h": "What it shuts off",
+      "body": "Once a team uses the TMLE, for the rest of the Cap Year it can't use the BAE, the NTMLE, a sign-and-trade to add a player, the Expanded TPE, or sign in-season a waived player whose waived salary topped the NTMLE. Some Standard TPE uses are also blocked."
+    }
+  ],
+  "analogy": "Like a gym's off-peak pass: cheaper and still useful, but it locks you out of the premium classes for the rest of the year.",
+  "numbers": [
+    [
+      "TMLE max Year 1",
+      "$6,064,000",
+      "2026-27"
+    ],
+    [
+      "Max length / raises",
+      "2 seasons / 5%",
+      "rule"
+    ],
+    [
+      "Eligible if Apron Salary below",
+      "Second Apron: $221,686,000",
+      "2026-27"
+    ],
+    [
+      "Hard cap after use",
+      "Second Apron",
+      "rule"
+    ]
+  ],
+  "example": "A contender offers your client the full TMLE for 2 years. The 5% raise is $303,200. Year 1: $6,064,000. Year 2: $6,367,200. Total: $12,431,200. Compare the full 2-year NTMLE: $15,044,000 + $15,796,200 = $30,840,200. Same 2 years, about $18.4M less.",
+  "agentAngle": "If a team is above the First Apron, $6,064,000 is likely its ceiling for your client. If it's below the First Apron, push for the NTMLE instead. Using the TMLE costs the team its BAE and sign-and-trade options, so it's a real commitment.",
+  "myth": [
+    "The TMLE is only for teams paying luxury tax.",
+    "Any team with Apron Salary below the Second Apron can use it. Using it is what limits the team."
+  ],
+  "keys": [
+    "Up to $6,064,000 in 2026-27, 2 years max, 5% raises.",
+    "Signings only; team must be below the Second Apron and is then hard-capped there.",
+    "Using it blocks the BAE, NTMLE, sign-and-trade acquisitions and Expanded TPE for the year."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What is the TMLE's Year 1 maximum in 2026-27?",
+      "o": [
+        "$5,477,000",
+        "$6,064,000",
+        "$9,366,000",
+        "$15,044,000"
+      ],
+      "a": 1,
+      "w": "$5,477,000 is the BAE, $9,366,000 the Room MLE, $15,044,000 the NTMLE."
+    },
+    {
+      "type": "tf",
+      "q": "A team can use its TMLE to trade for a player.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "The TMLE can only be used for a signing."
+    },
+    {
+      "type": "mcq",
+      "q": "A team uses its TMLE in July. Which can it still do that season?",
+      "o": [
+        "Use the BAE",
+        "Use the NTMLE",
+        "Acquire a player by sign-and-trade",
+        "Sign a minimum contract"
+      ],
+      "a": 3,
+      "w": "TMLE use blocks the BAE, NTMLE and sign-and-trade acquisitions. Minimum signings aren't on the blocked list."
+    },
+    {
+      "type": "tf",
+      "q": "A team whose Apron Salary is above the Second Apron cannot use the TMLE.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "TMLE eligibility requires Apron Salary below the Second Apron."
+    },
+    {
+      "type": "mcq",
+      "q": "Using the TMLE hard-caps a team at:",
+      "o": [
+        "The Second Apron",
+        "The First Apron",
+        "The Luxury Tax",
+        "The Salary Cap"
+      ],
+      "a": 0,
+      "w": "TMLE use triggers a Second Apron hard cap. The NTMLE and BAE trigger the First Apron."
+    }
+  ],
+  "cloze": {
+    "s": "A TMLE contract can run for at most ___ seasons.",
+    "a": [
+      "2",
+      "two"
+    ]
+  },
+  "flash": [
+    {
+      "front": "TMLE 2026-27",
+      "back": "Up to $6,064,000, 2 years, 5% raises, signings only, teams below Second Apron."
+    },
+    {
+      "front": "TMLE hard cap",
+      "back": "Second Apron for the rest of the Cap Year."
+    },
+    {
+      "front": "Blocked after TMLE use",
+      "back": "BAE, NTMLE, sign-and-trade acquisitions, Expanded TPE, big waived-player signings in season."
+    }
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "A team used its TMLE in July. Sort each move for the rest of that Cap Year.",
+    "buckets": [
+      "Still allowed",
+      "Blocked"
+    ],
+    "items": [
+      {
+        "t": "Signing a player to a minimum contract",
+        "b": 0
+      },
+      {
+        "t": "Signing a second player with the TMLE's unused amount",
+        "b": 0
+      },
+      {
+        "t": "Using the Bi-Annual Exception",
+        "b": 1
+      },
+      {
+        "t": "Using the NTMLE",
+        "b": 1
+      },
+      {
+        "t": "Acquiring a player in a sign-and-trade",
+        "b": 1
+      },
+      {
+        "t": "Using an Expanded TPE",
+        "b": 1
+      },
+      {
+        "t": "In-season signing of a waived player whose waived salary exceeded the NTMLE",
+        "b": 1
+      }
+    ]
+  },
+  "related": [
+    "ntmle",
+    "bae-and-minimum-exception",
+    "hard-caps",
+    "apron-limitations",
+    "sign-and-trade",
+    "expanded-and-aggregated-tpe"
+  ]
+}

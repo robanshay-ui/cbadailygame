@@ -1,0 +1,55 @@
+{
+  "id": "extend-and-trade",
+  "day": 73,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "Extend-and-Trade",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/trades/signandtrade/", "https://cbaguide.com/transactions/extensions/", "https://cbaguide.com/contractanatomy/terms/contractlimitations/", "https://cbaguide.com/resources/amounts/"],
+  "hook": "If your client is traded, you can lock in an extension as part of the deal, but under tighter limits than a normal extension.",
+  "tldr": "An extension tied to a trade: 120% salary limit, 5% raises, four seasons max.",
+  "chunks": [
+    {"h": "What it is", "body": "The team extends the player on the condition that he's traded right after. He must be extension-eligible. It can't be signed from the last day of the regular season in his contract's final season, including any option year, through June 30."},
+    {"h": "Salary limit", "body": "First-year salary can be the greater of 120% of his Regular Salary in the last original year, or 120% of EAPS for the year it's signed. Incentives are capped at 120% of last year's Likely and Unlikely amounts. If year one has incentives, the 120% EAPS figure drops by that amount."},
+    {"h": "Raises and length", "body": "Raises or decreases are capped at 5% per year, not the usual 8% for extensions. Total length is four seasons max, counting the seasons left on his current deal. A kicker can be added for later trades, or reduced, but not raised."},
+    {"h": "Six-month rule", "body": "A team that acquires a player can't give him an extension over four seasons or above 120% of prior salary for six months. A player who signs a bigger extension can't be traded for six months. That stops teams dodging these limits."}
+  ],
+  "analogy": "It's like a moving bonus negotiated during a job transfer: smaller than a full new offer, but signed before you arrive.",
+  "numbers": [
+    ["Salary limit", "Greater of 120% prior salary or 120% EAPS", "rule"],
+    ["EAPS", "$15,163,000", "2026-27"],
+    ["120% of EAPS", "$18,195,600", "2026-27"],
+    ["Raise limit", "5%", "rule"],
+    ["Max length incl. remaining years", "4 seasons", "rule"]
+  ],
+  "example": "In 2020-21, Steven Adams signed a 2-year, $35 million extension with the Thunder as part of his trade to the Pelicans. In 2026-27 terms: a player making $16,000,000 in his last year can start at the greater of $19,200,000 (120% x $16M) or $18,195,600 (120% x $15,163,000). The limit is $19,200,000.",
+  "agentAngle": "If your client is being traded with one year left, an extend-and-trade locks in security before he arrives. But the 120% cap may sit below market. Compare it with waiting six months for a bigger extension, or hitting free agency.",
+  "myth": ["An extension signed with a trade follows the normal veteran extension limits.", "Extend-and-trades have their own tighter limits: 120% salary, 5% raises and four total seasons."],
+  "keys": [
+    "First year: greater of 120% of last Regular Salary or 120% of EAPS.",
+    "5% raises; four seasons max, including seasons left on the current deal.",
+    "Six-month rule blocks big extensions right after a trade, and trades right after big extensions."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the raise limit in an extend-and-trade?", "o": ["5%", "8%", "10%", "No limit"], "a": 0, "w": "Extend-and-trades are capped at 5% raises, versus 8% for most other extensions."},
+    {"type": "tf", "q": "An extend-and-trade can add four new seasons on top of two remaining seasons.", "o": ["True", "False"], "a": 1, "w": "Total length is capped at four seasons, including seasons left on the original contract."},
+    {"type": "mcq", "q": "When can't an extend-and-trade be signed?", "o": ["During the July Moratorium only", "From the last regular-season day of the final season through June 30", "Before December 15", "During the playoffs only"], "a": 1, "w": "That window is closed. The final season includes any option year."},
+    {"type": "tf", "q": "A team that just acquired a player can immediately sign him to a five-year extension.", "o": ["True", "False"], "a": 1, "w": "The six-month rule bars extensions over four seasons or above 120% of prior salary for six months after acquisition."},
+    {"type": "mcq", "q": "In an extend-and-trade, what can happen to an existing trade bonus?", "o": ["It can be increased", "It can be reduced or made inapplicable to the extended term", "It must be removed", "It doubles"], "a": 1, "w": "In an extend-and-trade, the kicker can only be reduced, or removed from the extended term."}
+  ],
+  "cloze": {"s": "An extend-and-trade can't run more than ___ seasons, including seasons left on the original deal.", "a": ["four", "4"]},
+  "flash": [
+    {"front": "Extend-and-trade salary limit", "back": "Greater of 120% of last-year Regular Salary or 120% of EAPS for the signing year."},
+    {"front": "Six-month rule", "back": "No extension over 4 seasons or above 120% for six months after a trade; big extensions block trades six months."},
+    {"front": "Steven Adams, 2020-21", "back": "Signed a 2-year, $35M extension with the Thunder as part of his trade to the Pelicans."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "In 2026-27, your client earns $14,000,000 in the last year of his deal, with no incentives. He's traded in an extend-and-trade. What's the most his first extension year can pay, in millions of dollars? (EAPS 2026-27 = $15,163,000)",
+    "answer": 18.1956,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "120% x $14,000,000 = $16,800,000. 120% x $15,163,000 = $18,195,600. The greater is $18,195,600."
+  },
+  "related": ["sign-and-trade", "veteran-extension-140", "veteran-extension-eligibility", "trade-bonus", "trade-restrictions", "yos-and-key-definitions"]
+}

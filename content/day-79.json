@@ -1,0 +1,194 @@
+{
+  "id": "apron-limitations",
+  "day": 79,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "The Apron Restriction List",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/thresholds/apron/"
+  ],
+  "hook": "Before you pitch your client to a team, check which tools its apron position takes off the table.",
+  "tldr": "Each restricted move is barred if it leaves Apron Salary over that apron.",
+  "chunks": [
+    {
+      "h": "The test",
+      "body": "If a team's Apron Team Salary would be over the listed apron after the move, it can't make it. The list runs A to K. There is no item G."
+    },
+    {
+      "h": "First Apron list (A-F)",
+      "body": "A: the Bi-Annual Exception. B: the NTMLE. C: acquiring a player via sign-and-trade. D: signing a waived player in the regular season whose waived salary exceeded the NTMLE. E: the Expanded TPE. F: using a Standard TPE before its apron waiting point."
+    },
+    {
+      "h": "Item F in plain English",
+      "body": "A Standard TPE from the regular season can only be used over the First Apron after that regular season. One from after the season waits until after the next regular season. Cleveland's $8.5M TPE from the February 2025 Niang trade is stuck unless it drops under the First Apron."
+    },
+    {
+      "h": "Second Apron list (H-K)",
+      "body": "H: the Aggregated TPE. I: paying cash in a trade. J: acquiring a player with a TPE created by a sign-and-trade. K: signing with the Taxpayer MLE. A team over the Second Apron loses all of these on top of the First Apron list."
+    }
+  ],
+  "analogy": "The aprons are like height bars at a theme park: cross the first bar and some rides close; cross the second and more close.",
+  "numbers": [
+    [
+      "First Apron",
+      "$209,015,000",
+      "2026-27"
+    ],
+    [
+      "Second Apron",
+      "$221,686,000",
+      "2026-27"
+    ],
+    [
+      "First Apron items",
+      "A-F",
+      "rule"
+    ],
+    [
+      "Second Apron items",
+      "H-K (no G)",
+      "rule"
+    ]
+  ],
+  "example": "A team's Apron Salary is $205,000,000. Signing your client with the full Bi-Annual Exception, $5,477,000, would take it to $210,477,000, over the $209,015,000 First Apron. Item A bars it. At $3,500,000 instead, it lands at $208,500,000. That's legal, but the team is then hard-capped at the First Apron.",
+  "agentAngle": "Map each suitor's Apron Salary before free agency. A team just under the First Apron may only fit your client at a lower number. A team over the Second Apron can't use the BAE, NTMLE or TMLE to sign him, so its real budget is tiny.",
+  "myth": [
+    "Teams over the Second Apron can still use the Taxpayer MLE.",
+    "Signing with the TMLE is item K, a Second Apron restriction. Teams over the Second Apron lose it."
+  ],
+  "keys": [
+    "A move is barred if it leaves Apron Team Salary over that apron.",
+    "First Apron (A-F): BAE, NTMLE, sign-and-trade acquisition, big waived signing, Expanded TPE, some Standard TPE use.",
+    "Second Apron (H-K): Aggregated TPE, sending cash, sign-and-trade TPE, TMLE."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which is a Second Apron restriction?",
+      "o": [
+        "Using the BAE",
+        "Using the NTMLE",
+        "Paying cash in a trade",
+        "Using the Expanded TPE"
+      ],
+      "a": 2,
+      "w": "Paying cash-in-trade is item I. The BAE, NTMLE and Expanded TPE are First Apron items."
+    },
+    {
+      "type": "tf",
+      "q": "Acquiring a player via sign-and-trade is a First Apron restriction.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "It's item C. Using a TPE created by a sign-and-trade is a separate Second Apron item, J."
+    },
+    {
+      "type": "mcq",
+      "q": "A team at $210,000,000 Apron Salary wants to use the Bi-Annual Exception. Can it?",
+      "o": [
+        "Yes, the BAE has no apron limit",
+        "No, it's over the First Apron",
+        "Yes, if under the Second Apron",
+        "Only after the deadline"
+      ],
+      "a": 1,
+      "w": "The BAE is item A. The team is already over the $209,015,000 First Apron, so it's barred."
+    },
+    {
+      "type": "tf",
+      "q": "Teams over the First Apron can still sign a waived player in season whose waived salary was above the NTMLE.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "That's item D, a First Apron restriction."
+    },
+    {
+      "type": "mcq",
+      "q": "Which restriction is item K?",
+      "o": [
+        "Aggregated TPE",
+        "Signing with the TMLE",
+        "Expanded TPE",
+        "NTMLE"
+      ],
+      "a": 1,
+      "w": "Item K is signing a player with the Taxpayer MLE, a Second Apron restriction."
+    }
+  ],
+  "cloze": {
+    "s": "Using the Aggregated TPE is restricted at the ___ Apron.",
+    "a": [
+      "Second",
+      "2nd"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Item C",
+      "back": "Acquiring a player via sign-and-trade; First Apron."
+    },
+    {
+      "front": "Item E",
+      "back": "Acquiring a player using the Expanded TPE; First Apron."
+    },
+    {
+      "front": "Item J",
+      "back": "Acquiring a player with a TPE created by a sign-and-trade; Second Apron."
+    }
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Sort each move by the apron that restricts it.",
+    "buckets": [
+      "First Apron",
+      "Second Apron"
+    ],
+    "items": [
+      {
+        "t": "Signing with the Bi-Annual Exception",
+        "b": 0
+      },
+      {
+        "t": "Signing with the NTMLE",
+        "b": 0
+      },
+      {
+        "t": "Acquiring a player via sign-and-trade",
+        "b": 0
+      },
+      {
+        "t": "Using the Expanded TPE",
+        "b": 0
+      },
+      {
+        "t": "Using the Aggregated TPE",
+        "b": 1
+      },
+      {
+        "t": "Sending cash in a trade",
+        "b": 1
+      },
+      {
+        "t": "Signing with the Taxpayer MLE",
+        "b": 1
+      },
+      {
+        "t": "Using a TPE created by a sign-and-trade",
+        "b": 1
+      }
+    ]
+  },
+  "related": [
+    "apron-team-salary",
+    "hard-caps",
+    "expanded-and-aggregated-tpe",
+    "sign-and-trade",
+    "ntmle",
+    "tmle"
+  ]
+}

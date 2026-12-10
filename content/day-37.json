@@ -1,0 +1,59 @@
+{
+  "id": "early-bird-rights",
+  "day": 37,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "Early Bird Rights",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/contractanatomy/terms/salary/",
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Two seasons with one team can unlock a raise worth millions. Early Bird math decides how much.",
+  "tldr": "After two seasons: start up to the greater of 175% of prior salary or $15,235,500, for 2-4 years.",
+  "chunks": [
+    {"h": "Who qualifies", "body": "Early Bird (Early Qualifying Veteran Free Agent) needs 2 seasons with the prior team, plus a completed contract. It lets the team re-sign him over the cap, but with a ceiling."},
+    {"h": "The starting-salary ceiling", "body": "The starting salary can be up to the greater of: 175% of his prior salary and bonuses, or 105% of the average salary. In 2026-27, 105% of average salary is $15,235,500. Whichever is larger is the limit."},
+    {"h": "Length and raises", "body": "Minimum 2 years, not counting any option year. Maximum 4 years. Raises up to 8% of year 1, fixed. A team that wants a 1-year deal can 'renounce down' to Non-Bird rights to avoid the 2-year minimum."}
+  ],
+  "analogy": "Early Bird is a learner's permit: you can drive over the cap, but there's a speed limit set by your last salary or a league-wide floor.",
+  "numbers": [
+    ["Seasons required", "2", "rule"],
+    ["105% of average salary", "$15,235,500", "2026-27"],
+    ["Prior-salary multiplier", "175%", "rule"],
+    ["Length", "2-4 years (2 min, excluding options)", "rule"],
+    ["Max raise", "8% of year 1", "rule"]
+  ],
+  "example": "Your client earned $6,000,000 and has Early Bird rights in 2026-27. 175% x $6,000,000 = $10,500,000. 105% of average salary = $15,235,500. The greater is $15,235,500, so that's his max start. Four years at 8% raises ($1,218,840 each): $15,235,500, $16,454,340, $17,673,180, $18,892,020.",
+  "agentAngle": "For a cheap client, the $15,235,500 floor can beat 175% by a lot. Know which number controls before talks start. If the team wants a 1-year deal, it must renounce down to Non-Bird, which also caps raises and starting pay lower. Use that to push for two years.",
+  "myth": ["Early Bird rights let a team pay up to the max, just like Full Bird.", "Early Bird caps the start at the greater of 175% of prior salary or 105% of average salary ($15,235,500 in 2026-27)."],
+  "keys": [
+    "Early Bird needs 2 seasons with the team and a completed contract.",
+    "Start up to the greater of 175% of prior salary or 105% of average salary ($15,235,500 in 2026-27).",
+    "2-4 years (2-year minimum excluding options), 8% raises; teams can renounce down to Non-Bird to avoid the 2-year minimum."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "How many seasons does Early Bird require?", "o": ["1", "3", "4", "2"], "a": 3, "w": "Early Bird (Early Qualifying Veteran Free Agent) needs 2 seasons with the prior team."},
+    {"type": "mcq", "q": "Prior salary $12,000,000, Early Bird, 2026-27. Max starting salary?", "o": ["$15,235,500", "$21,000,000", "$14,400,000", "$18,000,000"], "a": 1, "w": "175% x $12M = $21M, which beats $15,235,500. The greater number controls."},
+    {"type": "tf", "q": "An Early Bird deal can be a one-year contract.", "o": ["True", "False"], "a": 1, "w": "Early Bird requires at least 2 years, excluding options. Teams can renounce down to Non-Bird to do one year."},
+    {"type": "tf", "q": "Early Bird contracts can include 8% raises.", "o": ["True", "False"], "a": 0, "w": "Both Full Bird and Early Bird allow 8% raises."},
+    {"type": "mcq", "q": "What's the longest Early Bird contract allowed?", "o": ["4 years", "3 years", "5 years", "2 years"], "a": 0, "w": "Early Bird deals run 2 to 4 years. Only Full Bird reaches 5."}
+  ],
+  "cloze": {"s": "Early Bird starting salary can be up to the greater of 175% of prior salary or ___% of the average salary.", "a": ["105"]},
+  "flash": [
+    {"front": "Early Bird ceiling", "back": "Greater of 175% of prior salary/bonuses or 105% of average salary ($15,235,500 in 2026-27)."},
+    {"front": "Early Bird length", "back": "Minimum 2 years (excluding options), maximum 4 years."},
+    {"front": "Renounce down", "back": "Team drops from Early Bird to Non-Bird rights to avoid the 2-year minimum."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27. Your client earned $10,000,000 last season and his team has Early Bird rights. What's the highest starting salary it can offer him?",
+    "answer": 17500000,
+    "tolerance": 0,
+    "unit": "$",
+    "w": "175% x $10,000,000 = $17,500,000. 105% of average salary = $15,235,500. The greater, $17,500,000, is the limit."
+  },
+  "related": ["full-bird-rights", "non-bird-rights", "bird-clock", "free-agent-cap-holds", "other-holds-and-renouncing"]
+}

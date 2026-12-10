@@ -1,0 +1,160 @@
+{
+  "id": "arenas-provision",
+  "day": 54,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "The Arenas Provision",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/"
+  ],
+  "hook": "For young RFAs, a back-loaded offer sheet can scare off a match. The Arenas Provision sets the shape.",
+  "tldr": "For 1-2 YOS RFAs, Year 1 is capped at the NTMLE, Year 3 can jump; room needed equals the four-year average.",
+  "chunks": [
+    {
+      "h": "Who and why",
+      "body": "Applies only to RFAs with 1 or 2 YOS. It caps Year 1 of an offer sheet at the NTMLE, giving a prior team that doesn't yet have Full Bird Rights a better shot at keeping him."
+    },
+    {
+      "h": "The shape",
+      "body": "Year 1: salary plus Unlikely Bonuses up to the NTMLE. Year 2: up to 5% more. Year 3: up to the max he'd have earned in Year 3 had he started at the max with 5% raises. Year 4: up to 4.5% over Year 3."
+    },
+    {
+      "h": "Cap math",
+      "body": "The offering team needs Year 1 room equal to the four-year average. If unmatched, it carries that average. If matched by a team that would be over the cap with the average, salary counts as written, year by year. If it would be under the cap, the prior team may elect the average."
+    }
+  ],
+  "analogy": "Like a gym membership with two cheap starter years then a big jump: easy to afford now, painful later for whoever holds it.",
+  "numbers": [
+    [
+      "Year 1 (NTMLE)",
+      "$14,104,000",
+      "2025-26"
+    ],
+    [
+      "Year 2 (5% raise)",
+      "$14,809,200",
+      "2025-26"
+    ],
+    [
+      "Year 3 max",
+      "$42,527,925",
+      "2025-26"
+    ],
+    [
+      "Year 4 (4.5% raise)",
+      "$44,441,682",
+      "2025-26"
+    ],
+    [
+      "Room needed (average)",
+      "$28,970,702",
+      "2025-26"
+    ]
+  ],
+  "example": "cbaguide's 2025-26 max Arenas offer: $14,104,000 + $14,809,200 + $42,527,925 + $44,441,682 = $115,882,807. Room needed is the average: $28,970,702. A team with only $26,000,000 of room: 4 x $26M = $104M. Minus Years 1-2 leaves $75,086,800. Divide by 2.045: Year 3 is $36,717,262. Times 1.045: Year 4 is $38,369,539.",
+  "agentAngle": "For a 1-2 YOS client, find a team with room near the four-year average. The Year 3 jump hits an over-cap prior team at full value, which can make matching costly. Know which teams have that room before you shop him.",
+  "myth": [
+    "The offering team needs cap room equal to the biggest year of the offer sheet.",
+    "It needs Year 1 room equal to the four-year average."
+  ],
+  "keys": [
+    "Only for RFAs with 1 or 2 YOS.",
+    "Year 1 at NTMLE, Year 2 +5%, Year 3 up to his max path, Year 4 +4.5%.",
+    "Offering team needs room for the average; an over-cap matching team counts actual yearly salaries."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "The Arenas Provision applies to RFAs with:",
+      "o": [
+        "0 YOS only",
+        "1 or 2 YOS",
+        "3 or 4 YOS",
+        "Any YOS"
+      ],
+      "a": 1,
+      "w": "Only RFAs with 1 or 2 YOS are covered."
+    },
+    {
+      "type": "tf",
+      "q": "Year 4 of an Arenas offer can rise up to 8% over Year 3.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Year 4 is limited to a 4.5% raise over Year 3."
+    },
+    {
+      "type": "mcq",
+      "q": "How much cap room does the offering team need?",
+      "o": [
+        "The Year 3 salary",
+        "The NTMLE only",
+        "The total of all four years",
+        "The four-year average, in Year 1"
+      ],
+      "a": 3,
+      "w": "Room in Year 1 must equal the average of the four years."
+    },
+    {
+      "type": "tf",
+      "q": "If an over-cap prior team matches, the salary counts year by year as written.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "If Team Salary plus the average would be above the cap, the salary stays as written."
+    },
+    {
+      "type": "mcq",
+      "q": "What caps Year 1 of an Arenas offer sheet?",
+      "o": [
+        "The NTMLE",
+        "The Room MLE",
+        "25% of the cap",
+        "The QO amount"
+      ],
+      "a": 0,
+      "w": "Year 1 salary plus Unlikely Bonuses can't exceed the NTMLE."
+    }
+  ],
+  "cloze": {
+    "s": "Under the Arenas Provision, Year 4 can rise up to ___% over Year 3.",
+    "a": [
+      "4.5"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Arenas Year 1 limit",
+      "back": "Salary plus Unlikely Bonuses up to that season's NTMLE."
+    },
+    {
+      "front": "Arenas room requirement",
+      "back": "Offering team needs Year 1 room equal to the four-year average."
+    },
+    {
+      "front": "Under-cap team matches Arenas sheet",
+      "back": "May elect the average or the written amounts, stated in the ROFR Notice."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Using cbaguide's 2025-26 figures (Year 1 $14,104,000, Year 2 $14,809,200), a team has exactly $24,000,000 of cap room. Years 3 and 4 are set so the four-year average equals its room, with Year 4 = Year 3 x 1.045. What is Year 3? Answer in $M to two decimals.",
+    "answer": 32.81,
+    "tolerance": 0.01,
+    "unit": "$M",
+    "w": "Total: 4 x $24,000,000 = $96,000,000. Minus $14,104,000 and $14,809,200 = $67,086,800. Year 3 = $67,086,800 / 2.045 = $32,805,281, about 32.81 $M (below the $42,527,925 Year 3 max)."
+  },
+  "related": [
+    "offer-sheets",
+    "ntmle",
+    "matching-rofr",
+    "full-bird-rights",
+    "maximum-salary",
+    "free-agent-cap-holds"
+  ]
+}

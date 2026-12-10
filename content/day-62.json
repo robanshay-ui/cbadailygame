@@ -1,0 +1,161 @@
+{
+  "id": "renegotiations",
+  "day": 62,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "Renegotiations",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/transactions/renegotiations/",
+    "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "hook": "A team with cap space can raise your client's current pay, and set up a bigger extension. Few agents use this well.",
+  "tldr": "Teams can use cap space to raise a 4+ year deal's current salary, at the 3rd anniversary, never March 1-June 30.",
+  "chunks": [
+    {
+      "h": "What it is",
+      "body": "A renegotiation raises the current season's salary, using only cap space. The raise can't exceed the team's room. Only contracts of 4+ seasons qualify, from the third anniversary of signing (or of an extension or a 5%+ renegotiation). Banned March 1 to June 30."
+    },
+    {
+      "h": "Limits",
+      "body": "No cuts to salary or incentives. Any raised category must also rise each remaining season, up to 8% a year. Max salary rules apply, but he can't reach a Higher Max percentage this way. No signing bonus unless paired with an extension. He can't be traded for six months."
+    },
+    {
+      "h": "Renegotiate-and-Extend",
+      "body": "Sign both together. Use 1: raise the final year so the 140% extension starts higher (Jaren Jackson Jr., 2025). Use 2: front-load. The first extended year can drop up to 40% from the renegotiated final year, freeing future room."
+    }
+  ],
+  "analogy": "Like prepaying next year's rent with cash you have now: you pay more today and lower later bills.",
+  "numbers": [
+    [
+      "Contract length needed",
+      "4+ seasons",
+      "rule"
+    ],
+    [
+      "Blackout",
+      "March 1 to June 30",
+      "rule"
+    ],
+    [
+      "Raise limit (remaining years)",
+      "8%",
+      "rule"
+    ],
+    [
+      "Max drop, first extended year",
+      "40%",
+      "rule"
+    ],
+    [
+      "No-trade after renegotiating",
+      "6 months",
+      "rule"
+    ]
+  ],
+  "example": "Jonathan Isaac, 2024. Orlando had room. His final original year rose from $17.4M to $25M. The extension's first year fell to $15M: $25M x 0.6 = $15M, the max 40% drop. He got paid up front, and Orlando kept future room for Franz Wagner and Paolo Banchero extensions.",
+  "agentAngle": "If your client's team has unused room, pitch a renegotiation: more money now, and a higher base for a 140% extension. In a renegotiate-and-extend, front-loading helps the team's future cap, so trade that flexibility for extra years or guarantees.",
+  "myth": [
+    "A renegotiation can cut a player's salary to help the team's cap.",
+    "It can only raise salary. Later pay can drop only through an extension, such as the up-to-40% first-year drop in a renegotiate-and-extend."
+  ],
+  "keys": [
+    "Raises current salary with cap space only; 4+ year deals, from the 3rd anniversary.",
+    "No renegotiating March 1 to June 30; no cuts; 8% raises; no trade for six months.",
+    "Renegotiate-and-Extend: first extended year can drop up to 40%."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which contract can be renegotiated?",
+      "o": [
+        "A 3-year deal at its 2nd anniversary",
+        "A 4-year deal at its 3rd anniversary",
+        "A 2-year deal any time",
+        "A 5-year deal in April"
+      ],
+      "a": 1,
+      "w": "Contracts must cover 4+ seasons and reach the 3rd anniversary. April falls in the March 1-June 30 blackout."
+    },
+    {
+      "type": "tf",
+      "q": "A team over the cap can renegotiate using an exception.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Renegotiations can only use cap space; the raise can't exceed room."
+    },
+    {
+      "type": "mcq",
+      "q": "In a renegotiate-and-extend, the first extended year can drop by up to:",
+      "o": [
+        "8%",
+        "20%",
+        "40%",
+        "50%"
+      ],
+      "a": 2,
+      "w": "Regular Salary can fall up to 40% from the renegotiated final year."
+    },
+    {
+      "type": "tf",
+      "q": "A player who signs a renegotiation can't be traded for six months.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "cbaguide: a renegotiated player cannot be traded for six months."
+    },
+    {
+      "type": "mcq",
+      "q": "When can a renegotiation include a signing bonus?",
+      "o": [
+        "Always",
+        "Never",
+        "Only in the offseason",
+        "Only when paired with an extension"
+      ],
+      "a": 3,
+      "w": "Signing bonuses are barred unless it's a renegotiate-and-extend."
+    }
+  ],
+  "cloze": {
+    "s": "Contracts can't be renegotiated from March 1 through June ___.",
+    "a": [
+      "30",
+      "30th"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Renegotiation basics",
+      "back": "Raise current salary with cap space only; 4+ year deals; 3rd anniversary; no cuts."
+    },
+    {
+      "front": "Renegotiate-and-Extend 40%",
+      "back": "First extended year can drop up to 40% from the renegotiated final year."
+    },
+    {
+      "front": "Isaac 2024",
+      "back": "$17.4M raised to $25M, then $15M in first extended year (40% drop)."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client earns $20,000,000 in the final year of an eligible 4-year deal. His team has $8,000,000 of cap space and uses all of it in a renegotiate-and-extend. What is the lowest Regular Salary allowed in the first extended year? Answer in $M.",
+    "answer": 16.8,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "Renegotiated final year: $20,000,000 + $8,000,000 = $28,000,000. Max 40% drop: $28,000,000 x 0.6 = $16,800,000 = 16.8 $M."
+  },
+  "related": [
+    "veteran-extension-140",
+    "room-mle-and-cap-space",
+    "veteran-extension-eligibility",
+    "signing-bonuses",
+    "trade-restrictions"
+  ]
+}

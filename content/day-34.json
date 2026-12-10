@@ -1,0 +1,193 @@
+{
+  "id": "second-round-and-undrafted",
+  "day": 34,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "Second-Rounders and Undrafted",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/draftpicks/",
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "Second-rounders and undrafted players are a young agent's bread and butter. Know what each can get.",
+  "tldr": "Second-rounders can use a special exception; undrafted players have no exception of their own.",
+  "chunks": [
+    {
+      "h": "Second Round Pick Exception",
+      "body": "A team can sign its second-rounder over the cap with this exception, while it holds his Draft Rights. Two shapes: 2 seasons plus a year-3 team option, or 3 seasons plus a year-4 team option. Salaries are capped at minimum-scale levels. The deal stays out of Team Salary until the end of July."
+    },
+    {
+      "h": "The pay caps",
+      "body": "2-plus-option: year 1 up to the 1-YOS minimum, then the applicable minimum. 3-plus-option: year 1 up to the 2-YOS minimum ($2,449,421 in 2026-27), year 2 up to the 2-YOS year-2 figure ($2,571,895), then the applicable minimum. Teams can also use the Minimum Exception or a Two-Way."
+    },
+    {
+      "h": "Undrafted players",
+      "body": "An undrafted eligible player is a Rookie Free Agent. He can sign anywhere right after the draft. There's no exception just for him: teams use cap space, another exception, or a Two-Way. Some players ask not to be drafted late so they can choose their team."
+    },
+    {
+      "h": "Trade blocks",
+      "body": "A drafted rookie can't be traded for 30 days after signing. An undrafted Rookie Free Agent follows the general free agent rule: the later of three months or December 15."
+    }
+  ],
+  "analogy": "A second-rounder has a reserved table with a fixed menu. An undrafted player can walk into any restaurant, but has to find one with an open seat.",
+  "numbers": [
+    [
+      "2-YOS minimum (3+option year-1 cap)",
+      "$2,449,421",
+      "2026-27"
+    ],
+    [
+      "2-YOS year-2 figure",
+      "$2,571,895",
+      "2026-27"
+    ],
+    [
+      "1-YOS minimum (2+option year-1 cap)",
+      "$2,185,116",
+      "2026-27"
+    ],
+    [
+      "Drafted rookie trade block",
+      "30 days after signing",
+      "rule"
+    ],
+    [
+      "Undrafted trade block",
+      "Later of 3 months or Dec 15",
+      "rule"
+    ]
+  ],
+  "example": "2025: the Hornets signed second-rounder Sion James to a 3-year, $9,968,963 deal plus a team option, the richest and longest the exception allowed. Caleb Love went undrafted in 2025 and signed a Two-Way with Portland. 2026: Toronto converted Jaden Bradley's Two-Way to a 4-year deal and couldn't use this exception, because it wasn't signing from Draft Rights. It used NTMLE.",
+  "agentAngle": "For a late second-round prospect, weigh being drafted (fixed exception, one team) against going undrafted (free choice of team). If drafted, push for the 3-plus-option version. Sign from Draft Rights directly: once he's on a Two-Way, the exception is gone.",
+  "myth": [
+    "An undrafted player can be signed with a special rookie exception.",
+    "No separate exception exists; teams need cap space, another exception, or a Two-Way."
+  ],
+  "keys": [
+    "Second Round Pick Exception: 2 years + option or 3 years + option, minimum-scale pay caps, must hold Draft Rights, out of Team Salary until end of July.",
+    "Undrafted players are Rookie Free Agents: sign anywhere, but via cap space, another exception, or a Two-Way.",
+    "Trade blocks: drafted rookies 30 days after signing; undrafted players the later of three months or December 15."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which structure is allowed under the Second Round Pick Exception?",
+      "o": [
+        "5 years guaranteed",
+        "3 seasons plus a year-4 team option",
+        "4 years plus a player option",
+        "1 year only"
+      ],
+      "a": 1,
+      "w": "The exception allows 2 seasons plus a year-3 team option, or 3 seasons plus a year-4 team option."
+    },
+    {
+      "type": "tf",
+      "q": "A team can use the Second Round Pick Exception to convert its second-rounder's Two-Way.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "The team must sign him while holding his Draft Rights. Toronto couldn't use it for Jaden Bradley's conversion."
+    },
+    {
+      "type": "mcq",
+      "q": "An undrafted Rookie Free Agent signs in July. When can he first be traded?",
+      "o": [
+        "30 days after signing",
+        "Immediately",
+        "The later of three months or December 15",
+        "January 15"
+      ],
+      "a": 2,
+      "w": "Undrafted players follow the general free agent rule: the later of three months or December 15."
+    },
+    {
+      "type": "mcq",
+      "q": "In 2026-27, what's the most a second-rounder can earn in year 1 on a 3-plus-option deal?",
+      "o": [
+        "$1,357,763",
+        "$2,185,116",
+        "$2,571,895",
+        "$2,449,421"
+      ],
+      "a": 3,
+      "w": "Year 1 is capped at the 2-YOS minimum, $2,449,421 in 2026-27."
+    },
+    {
+      "type": "tf",
+      "q": "Caleb Love went undrafted in 2025 and signed a Two-Way with Portland.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "As a Rookie Free Agent, Love signed a Two-Way with the Trail Blazers."
+    }
+  ],
+  "cloze": {
+    "s": "A drafted rookie can't be traded for ___ days after signing his contract.",
+    "a": [
+      "30",
+      "thirty"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Second Round Pick Exception shapes",
+      "back": "2 seasons + year-3 team option, or 3 seasons + year-4 team option."
+    },
+    {
+      "front": "Rookie Free Agent",
+      "back": "Eligible player who went undrafted (or lost draft rights). Can sign with any team immediately."
+    },
+    {
+      "front": "Sion James",
+      "back": "Hornets, 2025: 3 years, $9,968,963 plus option, the max the exception allowed."
+    }
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Does each rule apply to a second-rounder signed from Draft Rights, an undrafted Rookie Free Agent, or both?",
+    "buckets": [
+      "Second-rounder",
+      "Undrafted",
+      "Both"
+    ],
+    "items": [
+      {
+        "t": "Can be signed with the Second Round Pick Exception",
+        "b": 0
+      },
+      {
+        "t": "Can sign with any team right after the draft",
+        "b": 1
+      },
+      {
+        "t": "Trade-blocked for 30 days after signing",
+        "b": 0
+      },
+      {
+        "t": "Trade-blocked until the later of 3 months or Dec 15",
+        "b": 1
+      },
+      {
+        "t": "Can sign a Two-Way contract",
+        "b": 2
+      },
+      {
+        "t": "Has no exception of his own",
+        "b": 1
+      }
+    ]
+  },
+  "related": [
+    "rookie-scale-contracts",
+    "two-way-contracts",
+    "draft-rights-tender",
+    "exhibit-10",
+    "minimum-salary"
+  ]
+}

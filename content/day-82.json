@@ -1,0 +1,55 @@
+{
+  "id": "luxury-tax",
+  "day": 82,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "Luxury Tax Math",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/thresholds/luxurytax/"],
+  "hook": "Your client's raise may cost a taxpaying team several times its face value. Owners know it, so you should too.",
+  "tldr": "Teams over $200,428,000 Tax Salary pay rising rates per dollar; repeaters pay more.",
+  "chunks": [
+    {"h": "Tax Salary", "body": "It's measured at the start of the team's last regular-season game, with minor post-season adjustments. The 2026-27 threshold is $200,428,000, which is 121.5% of the cap. Earned unlikely bonuses count. Unearned likely bonuses don't. The tax limits no transactions; it's purely a cash penalty."},
+    {"h": "Brackets and rates", "body": "The projected 2026-27 bracket is $6,064,000. Non-repeater rates per dollar over: $1.00, $1.25, $3.50, $4.75, then up $0.50 each bracket. Repeater rates: $3.00, $3.25, $5.50, $6.75, then up $0.50. A repeater paid tax in 3 of the 4 prior seasons."},
+    {"h": "The 5-step method", "body": "1. Find the bracket where Tax Salary lands. 2. Add the full liability of every bracket below it. 3. Subtract that bracket's lower threshold from Tax Salary. 4. Multiply the remainder by that bracket's rate. 5. Add steps 2 and 4."},
+    {"h": "Where the money goes", "body": "Tax goes to the NBA. The league may give 50% to teams that paid no tax. Teams below the Minimum Team Salary are left out. In 2024-25, 20 non-tax teams got $11.5 million each."}
+  ],
+  "analogy": "The tax works like income tax brackets with a twist: each new bracket charges a steeper rate, and repeat offenders start at a higher rate.",
+  "numbers": [
+    ["Tax threshold (121.5% of cap)", "$200,428,000", "2026-27"],
+    ["Bracket size", "$6,064,000", "2026-27 (projected)"],
+    ["Non-repeater rates, brackets 1-4", "$1.00 / $1.25 / $3.50 / $4.75", "rule"],
+    ["Repeater rates, brackets 1-4", "$3.00 / $3.25 / $5.50 / $6.75", "rule"],
+    ["Non-repeater at $233,000,000 owes", "$108,457,000", "2026-27 (projected brackets)"]
+  ],
+  "example": "Non-repeater at $233,000,000 Tax Salary. It lands in bracket 6 ($230,748,001-$236,812,000). Brackets 1-5: $6,064,000 + $7,580,000 + $21,224,000 + $28,804,000 + $31,836,000 = $95,508,000. Remaining: $233,000,000 - $230,748,000 = $2,252,000. Times $5.75 = $12,949,000. Total: $95,508,000 + $12,949,000 = $108,457,000.",
+  "agentAngle": "Price your client's deal in tax dollars for a taxpaying team. Deep in the tax, $1 of salary can cost $5 or more extra. That explains a sudden drop-off in offers. Also use unlikely bonuses: they only add tax if earned.",
+  "myth": ["The tax is a flat percentage of the overage.", "Rates climb by bracket: $1.00 to $4.75 per dollar in the first four, then up $0.50 per bracket. Repeaters start at $3.00."],
+  "keys": [
+    "Tax Salary is measured at the start of the last regular-season game vs. $200,428,000.",
+    "Rates rise by $6,064,000 bracket; repeaters (tax in 3 of prior 4) pay $2 more per dollar early on.",
+    "Up to 50% of tax may go to non-tax teams that met the salary floor."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When is Tax Salary measured?", "o": ["Opening night", "The trade deadline", "Start of the team's last regular-season game", "June 30"], "a": 2, "w": "At the start of the last regular-season game, with minor post-season adjustments."},
+    {"type": "tf", "q": "A team is a repeater if it paid tax in 3 of the 4 seasons before.", "o": ["True", "False"], "a": 0, "w": "Repeaters paid tax in 3 of the 4 immediately preceding seasons and pay the higher rates."},
+    {"type": "mcq", "q": "A non-repeater has Tax Salary of $203,428,000. What's the tax?", "o": ["$3,000,000", "$3,750,000", "$9,000,000", "$6,064,000"], "a": 0, "w": "$3,000,000 over, all in bracket 1 at $1.00 per dollar = $3,000,000."},
+    {"type": "tf", "q": "A likely bonus that goes unearned still counts in Tax Salary.", "o": ["True", "False"], "a": 1, "w": "Unearned likely bonuses are excluded. Earned unlikely bonuses are included."},
+    {"type": "mcq", "q": "Which teams are excluded from the tax distribution?", "o": ["All playoff teams", "Teams below the Minimum Team Salary", "Teams under the cap", "Repeaters only"], "a": 1, "w": "Teams that didn't meet the Minimum Team Salary are excluded. Taxpayers also don't share."}
+  ],
+  "cloze": {"s": "The 2026-27 luxury tax threshold is ___, or 121.5% of the cap.", "a": ["$200,428,000", "200,428,000", "$200.428M"]},
+  "flash": [
+    {"front": "Tax threshold 2026-27", "back": "$200,428,000 (121.5% of the $164,961,000 cap)."},
+    {"front": "Repeater", "back": "A team that paid tax in 3 of the 4 immediately preceding seasons; pays higher rates."},
+    {"front": "Bracket 3 rates", "back": "Non-repeater $3.50 per dollar; repeater $5.50 per dollar."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A repeater team ends 2026-27 with Tax Salary of $215,000,000. Using the projected brackets (bracket 1 liability $18,192,000; bracket 2 $19,708,000; bracket 3 starts above $212,556,000 at $5.50), what is its tax bill, in millions of dollars?",
+    "answer": 51.342,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "Prior brackets: $18,192,000 + $19,708,000 = $37,900,000. Remaining: $215,000,000 - $212,556,000 = $2,444,000 x $5.50 = $13,442,000. Total = $51,342,000."
+  },
+  "related": ["minimum-team-salary", "apron-team-salary", "five-thresholds", "which-salary-counts", "likely-vs-unlikely", "second-apron-pick-penalties"]
+}

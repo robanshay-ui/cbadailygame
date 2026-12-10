@@ -1,0 +1,111 @@
+{
+  "id": "compensation-types",
+  "day": 5,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "Five Kinds of Compensation",
+  "level": "refresh",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/compensation/",
+    "https://cbaguide.com/"
+  ],
+  "hook": "The CBA uses five different pay terms, and each rule picks one. Use the wrong term and your bonus or raise math breaks.",
+  "tldr": "Base Compensation, Regular Salary, Salary, Incentive Compensation, Signing Bonus. Incentives max 20% of Regular Salary; Signing Bonus max 15%.",
+  "chunks": [
+    {
+      "h": "The five terms",
+      "body": "Base Compensation: pay other than any bonuses. Salary: all Compensation for a year except Unlikely Bonuses. Regular Salary: Salary minus Signing Bonuses and Incentive Compensation. Incentive Compensation: performance bonuses, physical/academic achievements, promotional appearances. Signing Bonus: paid on signing, plus trade bonuses and EIPPA excess."
+    },
+    {
+      "h": "The two headline caps",
+      "body": "Incentive Compensation can't exceed 20% of Regular Salary each Season. Signing Bonuses can't exceed 15% of the contract's Compensation, not counting Incentive Compensation."
+    },
+    {
+      "h": "Regular Salary drives...",
+      "body": "Incentive limits. Free agent cap holds. Annual raise and decrease limits. Bird Rights limits."
+    },
+    {
+      "h": "Base Compensation drives...",
+      "body": "Compensation protection (guarantees). Advances. Trade salary. Maximum salary reductions (Base is cut last). Rookie scale amounts. Qualifying offers and offer sheets. Buyouts and set-off."
+    }
+  ],
+  "analogy": "Think of a paycheck stub. Base is the hourly wage. Bonuses are add-ons. Each CBA rule reads a different line on the stub.",
+  "numbers": [
+    ["Incentive Compensation limit", "20% of Regular Salary", "rule"],
+    ["Signing Bonus limit", "15% of Compensation (excl. incentives)", "rule"],
+    ["Signing Bonus limit in an offer sheet", "10%", "rule"]
+  ],
+  "example": "One season of a deal: $18,000,000 base, a $2,000,000 signing bonus share, a $1,000,000 Likely Bonus, and a $1,500,000 Unlikely Bonus. Salary = $18M + $2M + $1M = $21,000,000 (Unlikely left out). Regular Salary = $21M - $2M - $1M = $18,000,000. Incentive cap = 20% x $18M = $3,600,000. Total incentives = $2,500,000, so it fits.",
+  "agentAngle": "When you design bonuses, run the 20% test off Regular Salary, not total pay. When the team talks guarantees or trade matching, think Base Compensation.",
+  "myth": [
+    "Salary and Base Compensation mean the same thing.",
+    "Base excludes all bonuses. Salary includes Likely Bonuses and signing bonus shares, and leaves out only Unlikely Bonuses."
+  ],
+  "keys": [
+    "Regular Salary = Salary minus Signing Bonus and Incentive Compensation.",
+    "Incentives max 20% of Regular Salary; Signing Bonus max 15% of non-incentive Compensation.",
+    "Regular Salary drives cap holds and Bird/raise limits; Base Compensation drives guarantees and trades."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which term is 'Compensation other than any bonuses of any kind'?",
+      "o": ["Regular Salary", "Base Compensation", "Salary", "Total Compensation"],
+      "a": 1,
+      "w": "That's the definition of Base Compensation. Regular Salary is Salary minus signing bonus and incentives."
+    },
+    {
+      "type": "tf",
+      "q": "Salary leaves out Unlikely Bonuses.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Salary is all Compensation for the year other than Unlikely Bonuses."
+    },
+    {
+      "type": "mcq",
+      "q": "A player's Regular Salary is $10,000,000. What's the most Incentive Compensation allowed that season?",
+      "o": ["$1,500,000", "$1,000,000", "$2,500,000", "$2,000,000"],
+      "a": 3,
+      "w": "20% x $10,000,000 = $2,000,000. 15% is the signing bonus limit, not incentives."
+    },
+    {
+      "type": "mcq",
+      "q": "Which term is used for free agent cap holds?",
+      "o": ["Regular Salary", "Base Compensation", "Signing Bonus", "Incentive Compensation"],
+      "a": 0,
+      "w": "Regular Salary drives cap holds, raise limits and Bird limits."
+    },
+    {
+      "type": "tf",
+      "q": "Trade bonuses are treated as a type of Signing Bonus.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Signing Bonuses cover amounts paid on signing, Trade Bonuses, and payments above the EIPPA."
+    }
+  ],
+  "cloze": {
+    "s": "Incentive Compensation can't exceed ___% of Regular Salary.",
+    "a": ["20", "20%", "twenty"]
+  },
+  "flash": [
+    {"front": "Regular Salary", "back": "Salary minus Signing Bonuses and Incentive Compensation."},
+    {"front": "Signing Bonus limit", "back": "15% of Compensation excluding incentives (10% in an offer sheet)."},
+    {"front": "Three kinds of Incentive Compensation", "back": "Performance Bonuses, Physical/Academic Achievements, Promotional Appearances."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Which pay term does each rule use?",
+    "buckets": ["Regular Salary", "Base Compensation"],
+    "items": [
+      {"t": "The 20% incentive limit", "b": 0},
+      {"t": "Free agent cap holds", "b": 0},
+      {"t": "Annual raise/decrease limits", "b": 0},
+      {"t": "Bird Rights limits", "b": 0},
+      {"t": "Compensation protection (guarantees)", "b": 1},
+      {"t": "Trade salary", "b": 1},
+      {"t": "Advances", "b": 1},
+      {"t": "Qualifying offers and offer sheets", "b": 1}
+    ]
+  },
+  "related": ["yos-and-key-definitions", "incentive-basics", "signing-bonuses", "likely-vs-unlikely", "raises-and-length", "free-agent-cap-holds"]
+}

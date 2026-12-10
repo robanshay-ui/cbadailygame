@@ -1,0 +1,60 @@
+{
+  "id": "draft-and-stash",
+  "day": 31,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "Draft-and-Stash",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/eligibility/draftrules/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "A stashed client can sit overseas for years while one NBA team holds his rights. Know how to free him.",
+  "tldr": "A draftee's overseas contract extends his team's Draft Rights a year at a time.",
+  "chunks": [
+    {"h": "The trigger", "body": "Your client is drafted. While the team holds his rights, he has or signs a non-NBA pro contract covering part of the next NBA season. Now the team keeps his rights for another year. A non-NBA contract means pay beyond a living-expense stipend."},
+    {"h": "The one-year clock", "body": "The extra year starts at the earlier of: the date he's free to sign and notifies the team, or the next draft if he's declared himself available. To keep rights into year two, the team must tender him by August 10 the next year. A first-rounder's cap hold drops off while he's overseas but returns each July 1 unless renounced."},
+    {"h": "Coming over", "body": "A stashed player can sign his Rookie Scale contract from February 1 to June 30, effective the next season. He can sign while still under the overseas deal, if it ends first. The contract states his pay as a percentage of the cap."},
+    {"h": "Subsequent Draft", "body": "A draftee who got a tender but never signed anything (NBA deal, tender, or non-NBA deal) can enter the Subsequent Draft. A new team that drafts him and tenders on time gets his rights. If he goes unpicked there, he becomes a Rookie Free Agent when that draft ends."}
+  ],
+  "analogy": "Draft-and-stash is like reserving a domain name: the team holds it cheaply year after year until it's ready to build the site.",
+  "numbers": [
+    ["Rights extension per non-NBA deal", "1 year", "rule"],
+    ["New tender deadline (year two)", "August 10", "rule"],
+    ["Stashed player signing window", "Feb 1 - June 30", "rule"],
+    ["Notice to team of availability", "By July 1", "rule"]
+  ],
+  "example": "Philadelphia took Vasilije Micic 52nd in 2014. He kept playing overseas, so the rights stayed alive. Philadelphia traded them to Oklahoma City in 2020. OKC signed him to a 3-year deal in the 2023 offseason, nine years after the draft.",
+  "agentAngle": "If your client is stashed but wants the NBA, he must notify the team by July 1 that he'll be free by August 1. That forces a decision: tender him or lose him. A new overseas deal without a bona fide effort to negotiate keeps him locked another year.",
+  "myth": ["A stashed player's rights expire if he stays overseas for a year.", "Each non-NBA contract can extend the team's rights another year; Micic's rights lasted nine years."],
+  "keys": [
+    "A non-NBA contract covering the next NBA season extends the team's Draft Rights by one year.",
+    "To keep rights into year two the team must tender by August 10; a stashed first-rounder's cap hold returns each July 1 unless renounced.",
+    "A stashed player can sign his rookie deal February 1 to June 30, effective the next season."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What extends a team's Draft Rights for an extra year?", "o": ["The draftee signs a non-NBA contract covering the next NBA season", "The team pays him a stipend", "The team makes a second Required Tender in June", "The draftee plays college ball"], "a": 0, "w": "A non-NBA pro contract covering the season after the draft extends Draft Rights by one year."},
+    {"type": "tf", "q": "A stashed first-round pick's cap hold comes back on July 1, unless renounced, even if he is still overseas.", "o": ["True", "False"], "a": 0, "w": "The hold drops off once he's under a non-NBA contract (from the later of signing or opening day) and returns the following July 1 unless renounced."},
+    {"type": "mcq", "q": "When can a stashed player sign a Rookie Scale deal effective the next season?", "o": ["July 1 - July 15", "February 1 - June 30", "Any time after the trade deadline", "Only after his overseas deal fully expires"], "a": 1, "w": "February 1 through June 30, effective the next season, even while still under an overseas deal that ends first."},
+    {"type": "mcq", "q": "To keep rights into year two of the extension, the team must tender by:", "o": ["July 15", "August 5", "August 10", "October 15"], "a": 2, "w": "The team must issue a Required Tender by August 10 of the following year."},
+    {"type": "tf", "q": "A draftee who signed a non-NBA contract is still eligible for the Subsequent Draft.", "o": ["True", "False"], "a": 1, "w": "Subsequent Draft eligibility requires that he never signed an NBA contract, tender or non-NBA contract."}
+  ],
+  "cloze": {"s": "A stashed player can sign his Rookie Scale contract from February 1 through June ___, effective the next season.", "a": ["30", "30th"]},
+  "flash": [
+    {"front": "Non-NBA contract (definition)", "back": "An agreement where a team or league pays the player more than a living-expense stipend for his services."},
+    {"front": "Subsequent Draft eligibility", "back": "Team tendered him, and he never signed an NBA contract, tender, or non-NBA contract."},
+    {"front": "Micic example", "back": "Drafted 52nd in 2014, rights traded 2020, signed by OKC in 2023: nine years after the draft."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put this draft-and-stash path in order.",
+    "steps": [
+      "Team drafts the player in June",
+      "Player signs a non-NBA contract covering the next NBA season",
+      "Team's Draft Rights extend for one more year",
+      "Player signs his Rookie Scale deal between February 1 and June 30",
+      "Rookie Scale deal takes effect the following season"
+    ]
+  },
+  "related": ["draft-rights-tender", "international-buyouts", "rookie-scale-contracts", "draft-eligibility"]
+}

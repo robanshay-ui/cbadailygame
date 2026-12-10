@@ -1,0 +1,110 @@
+{
+  "id": "soft-cap-exception-rules",
+  "day": 2,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "Soft Cap and Exception Basics",
+  "level": "refresh",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Most teams are over the Cap. Exceptions are how they still sign your client, so you need to know which ones are live.",
+  "tldr": "Teams can exceed the Cap only through an Exception. Exceptions can't be combined, and most shrink after January 10.",
+  "chunks": [
+    {
+      "h": "Why it's a 'soft' cap",
+      "body": "Teams are allowed to go over the Salary Cap. The only way is by using an Exception. Most teams operate over the Cap year to year."
+    },
+    {
+      "h": "When an Exception is available",
+      "body": "A team can use an Exception if its Team Salary is at or above the Cap. It also can if it's under the Cap by less than the Exception amount. If cap space is bigger than the Exception, the team must use its cap room instead."
+    },
+    {
+      "h": "No stacking",
+      "body": "A team can't combine Exceptions to sign one player over the Cap. If several fit, it picks one. Teams often choose to save the more valuable Exception or to avoid triggering a hard cap."
+    },
+    {
+      "h": "Proration",
+      "body": "Most Exceptions keep full value until January 10, then shrink daily. The Minimum Exception prorates from the start of the Season. The DPE and TPEs never prorate. Using an Exception in a trade or for an offer sheet still gets its full value."
+    }
+  ],
+  "analogy": "Exceptions are gift cards. You can't tape two together for one purchase, and most lose value each day after January 10.",
+  "numbers": [
+    ["Salary Cap", "$164,961,000", "2026-27"],
+    ["Non-Taxpayer MLE", "$15,044,000", "2026-27"],
+    ["Bi-Annual Exception", "$5,477,000", "2026-27"],
+    ["Most Exceptions start prorating", "January 10", "rule"]
+  ],
+  "example": "A team has $10,000,000 of cap space. The 2026-27 NTMLE is $15,044,000. Since $15,044,000 is more than $10,000,000, adding it would push the team over the Cap. So the NTMLE is available. Now give the team $16,000,000 of space. The NTMLE ($15,044,000) is smaller than its room, so the team must use cap room and the NTMLE is not available.",
+  "agentAngle": "Ask which Exception the team is using, not just the dollar figure. If your client signs after January 10, expect a prorated Exception to buy less. If the team has two Exceptions, it can't add them together to reach your ask.",
+  "myth": [
+    "A team can add its MLE and BAE together to pay one player more.",
+    "Exceptions can't be aggregated. The team picks one Exception per signing."
+  ],
+  "keys": [
+    "Over the Cap is allowed only through an Exception.",
+    "Available if over the Cap, or under it by less than the Exception amount.",
+    "Most prorate after Jan 10; Minimum from season start; DPE and TPEs never."
+  ],
+  "quiz": [
+    {
+      "type": "tf",
+      "q": "A team with more cap space than its NTMLE amount can choose to use the NTMLE instead of its space.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "If space is larger than the Exception, the team must use cap room. The Exception isn't available."
+    },
+    {
+      "type": "mcq",
+      "q": "Which Exception prorates from the start of the Season?",
+      "o": ["Disabled Player Exception", "Minimum Exception", "Traded Player Exception", "Non-Taxpayer MLE"],
+      "a": 1,
+      "w": "The Minimum Exception prorates from season start. DPE and TPEs never prorate; the NTMLE starts on January 10."
+    },
+    {
+      "type": "mcq",
+      "q": "When do most Exceptions start losing value?",
+      "o": ["October 1", "The trade deadline", "January 10", "March 1"],
+      "a": 2,
+      "w": "Most hold full value until January 10, then reduce daily."
+    },
+    {
+      "type": "tf",
+      "q": "In February, a team using its NTMLE to sign a player to an offer sheet gets the full NTMLE value.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "For trades and offer sheets, the full value of the Exception is still available."
+    },
+    {
+      "type": "mcq",
+      "q": "Why might a team pick its smaller Exception when two would work?",
+      "o": ["Smaller Exceptions never prorate", "To save the more valuable one or avoid a hard cap", "The CBA requires the smallest first", "Smaller Exceptions skip the physical"],
+      "a": 1,
+      "w": "Teams choose based on keeping the more valuable Exception or avoiding a hard cap."
+    }
+  ],
+  "cloze": {
+    "s": "The DPE and TPEs ___ prorate.",
+    "a": ["never", "do not", "don't"]
+  },
+  "flash": [
+    {"front": "Soft cap", "back": "Teams may exceed the Salary Cap, but only by using an Exception."},
+    {"front": "Non-aggregation", "back": "A team can't combine Exceptions to sign one player over the Cap."},
+    {"front": "Exception availability test", "back": "Team Salary at/above the Cap, or under it by less than the Exception amount."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "It's August 2026. A team has $16,000,000 of cap space. It has the NTMLE ($15,044,000) on its books. Your client wants a 1-year, $15,000,000 deal.",
+    "q": "How can the team sign him?",
+    "o": [
+      "Use the NTMLE, since $15,000,000 fits under $15,044,000",
+      "Use cap room; the NTMLE isn't available because the team's space exceeds it",
+      "Combine the NTMLE with the BAE",
+      "It can't sign him until January 10"
+    ],
+    "a": 1,
+    "w": "$16,000,000 of space is more than the $15,044,000 NTMLE, so the Exception isn't available. The team must use cap room, and $15,000,000 fits inside $16,000,000."
+  },
+  "related": ["five-thresholds", "which-salary-counts", "ntmle", "room-mle-and-cap-space", "dpe-and-other-exceptions", "hard-caps"]
+}

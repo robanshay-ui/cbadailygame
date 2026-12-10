@@ -1,0 +1,54 @@
+{
+  "id": "buyouts-and-set-off",
+  "day": 88,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "Buyouts and Set-Off",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/waivers/", "https://cbaguide.com/resources/amounts/"],
+  "hook": "Buyouts are where agents earn their fee: how much your client gives back, and what his next deal costs him.",
+  "tldr": "A buyout trades guaranteed money for release; set-off lets the old team recoup half his new pay above the minimum.",
+  "chunks": [
+    {"h": "Buyouts", "body": "A buyout is a deal between team and player to cut his protected pay in exchange for his release. The new, lower Dead Salary is spread across the remaining seasons by each season's share of the original. A buyout can also limit or remove the team's set-off right."},
+    {"h": "Set-off", "body": "If a waived player owed Dead Salary signs elsewhere during his original term, his old team recoups part of it. Take his new earnings that Cap Year. Subtract a minimum salary: the 0-YOS minimum if he was a rookie when waived, or the 1-YOS minimum for veterans. Half of what's left is the set-off."},
+    {"h": "Spreading set-off", "body": "Set-off is figured on the original contract term. It's then spread equally across the Mandatory Stretch payments. If the team stretched, its stretched Dead Salary drops by the same amount each season. If not, the cut applies to the affected Cap Year."},
+    {"h": "Re-signing after a buyout", "body": "The team that bought him out can't re-sign him until the later of one year after release or July 1 after his contract's last season."}
+  ],
+  "analogy": "Set-off is like an ex-employer who still owes you severance: if you land a new job, they get to shave some off what they owe.",
+  "numbers": [
+    ["Set-off share", "50% of new earnings above the minimum", "rule"],
+    ["Minimum subtracted, rookie when waived", "0-YOS minimum ($1,357,763)", "2026-27"],
+    ["Minimum subtracted, veteran when waived", "1-YOS minimum", "rule"],
+    ["Re-sign after buyout", "Later of 1 year or July 1 after contract ends", "rule"]
+  ],
+  "example": "Your client is owed $6M this season and $4M next: $10M. He agrees to a buyout down to $5M. This season's share is 60%, so it carries $3M. Next season's 40% share carries $2M. In January 2024, Ricky Rubio's buyout cut his Dead Salary from $10,396,342 to $4,996,342.",
+  "agentAngle": "In a buyout, negotiate the set-off too. If the team waives its set-off right, your client keeps more of his next deal. Time the release so he can pick a contender, and remember he can't return to that team for at least a year.",
+  "myth": ["After being waived, a player keeps his full guarantee plus his entire new salary.", "Unless set-off is waived, his old team recoups 50% of his new earnings above the minimum during the original term."],
+  "keys": [
+    "Buyout cuts protected pay; the reduction is spread by each season's share of the original Dead Salary.",
+    "Set-off: (new earnings - 0 or 1 YOS minimum) x 50%, spread over the stretch payments.",
+    "Bought-out players can't re-sign with that team until the later of 1 year or July 1 after the contract ends."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A waived veteran signs a new deal. Which minimum is subtracted in the set-off calculation?", "o": ["0-YOS minimum", "1-YOS minimum", "2-YOS minimum", "10+ YOS minimum"], "a": 1, "w": "Veterans subtract the 1-YOS minimum. Rookies when waived subtract the 0-YOS minimum."},
+    {"type": "tf", "q": "A team can give up its set-off right as part of a buyout.", "o": ["True", "False"], "a": 0, "w": "A buyout agreement can limit or eliminate the team's set-off right."},
+    {"type": "mcq", "q": "Dead Salary is $8M this year and $2M next. A buyout lowers the total to $5M. How much stays on this year?", "o": ["$2.5M", "$3M", "$4M", "$5M"], "a": 2, "w": "This year was 80% of $10M, so it carries 80% x $5M = $4M. Next year carries $1M."},
+    {"type": "tf", "q": "A bought-out player can re-sign with the same team after 30 days.", "o": ["True", "False"], "a": 1, "w": "He must wait the later of one year after release or July 1 after his contract's last season."},
+    {"type": "mcq", "q": "How is a set-off amount applied to a team that stretched the dead money?", "o": ["All in the current season", "Spread equally across the stretch payments", "Added to next year's cap", "Ignored"], "a": 1, "w": "It's spread equally across the Mandatory Stretch payments, cutting stretched Dead Salary by the same amount each season."}
+  ],
+  "cloze": {"s": "Set-off lets the old team recoup ___ of the player's new earnings above the minimum.", "a": ["50%", "half", "50 percent"]},
+  "flash": [
+    {"front": "Buyout", "back": "Team and player agree to reduce protected pay in exchange for release; can limit set-off."},
+    {"front": "Set-off formula", "back": "New earnings that Cap Year minus the 0-YOS (rookie) or 1-YOS (vet) minimum, times 50%."},
+    {"front": "Set-off with non-NBA team", "back": "It also applies; non-cash pay counts, but the old team isn't required to enforce it."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client was waived as a rookie (0 YOS) in 2026-27 while owed Dead Salary. He signs with another team and earns $2,500,000 that Cap Year. What is the set-off amount, in dollars? (0-YOS minimum, 2026-27: $1,357,763)",
+    "answer": 571118.5,
+    "tolerance": 1,
+    "unit": "$",
+    "w": "$2,500,000 - $1,357,763 = $1,142,237. Times 50% = $571,118.50."
+  },
+  "related": ["stretch-provision", "dead-salary", "waivers-process", "minimum-salary", "protection-types"]
+}

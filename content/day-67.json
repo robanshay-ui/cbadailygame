@@ -1,0 +1,55 @@
+{
+  "id": "standard-and-room-tpe",
+  "day": 67,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Standard and Room TPEs",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/transactions/trades/tpe/", "https://cbaguide.com/resources/amounts/"],
+  "hook": "When reporters say a team has a TPE to absorb your client, you need to know what that number really means.",
+  "tldr": "Over-cap teams need a TPE; the Standard TPE takes back 100% + $250K and can be banked 12 months.",
+  "chunks": [
+    {"h": "Why TPEs exist", "body": "A team under the cap needs no exception to trade. A team over the cap needs a Traded Player Exception. The Salary Limit caps how much Incoming Trade Salary it can take back, based on its Outgoing Trade Salary. A TPE is available only if Apron Salary stays below the applicable apron."},
+    {"h": "Standard TPE", "body": "One player goes out. The team takes back up to 100% of his salary plus $250,000. It's the only non-simultaneous TPE. If the team takes back less, the leftover becomes an exception it can use for up to 12 months to absorb players without sending salary back."},
+    {"h": "Room TPE", "body": "A team with cap space can trade and finish up to $250,000 over the cap. It can't be combined with another TPE in the same trade. A team with enough room may use the Expanded TPE instead."},
+    {"h": "Media 'TPE' vs CBA", "body": "In the CBA, 'Traded Player Exception' covers all four types. In the media, 'TPE' usually means leftover Standard TPE money. If the team lands over the First Apron, the $250,000 cushion disappears and the leftover expires at season's end, not after 12 months."}
+  ],
+  "analogy": "A Standard TPE is like store credit: return a $20 item, buy a $12 one, and the rest sits on a gift card that expires in a year.",
+  "numbers": [
+    ["Salary Cap", "$164,961,000", "2026-27"],
+    ["Standard TPE limit", "100% of outgoing + $250,000", "rule"],
+    ["Room TPE limit", "Up to $250,000 over the cap", "rule"],
+    ["Room TPE ceiling (cap + $250,000)", "$165,211,000", "2026-27"],
+    ["Leftover Standard TPE window", "12 months (shorter over First Apron)", "rule"]
+  ],
+  "example": "In 2020, Boston sent Gordon Hayward to Charlotte in a sign-and-trade and took no salary back. That created a $28.5 million TPE. Four months later Boston used it to absorb Evan Fournier without sending salary out. Room TPE in 2026-27: a team under the $164,961,000 cap can finish a trade at up to $165,211,000.",
+  "agentAngle": "A team with an open TPE can absorb your client without sending salary back, so it's a real trade target. Check the size: a $9 million exception can't take a $12 million player alone. Check the clock too, since teams near expiry act fast.",
+  "myth": ["'TPE' means one specific exception, the leftover money from an old trade.", "That's media shorthand. In the CBA, Traded Player Exception covers four types: Standard, Aggregated, Expanded and Room."],
+  "keys": [
+    "Over-cap teams need a TPE; under-cap teams don't.",
+    "Standard TPE: one player out, up to 100% + $250K back; leftover usable for 12 months.",
+    "Room TPE: finish up to $250K over the cap; First Apron teams lose the cushion and the 12 months."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "An over-cap team sends out one player earning $10,000,000 using a Standard TPE. What's the most it can take back?", "o": ["$10,000,000", "$10,250,000", "$12,500,000", "$20,250,000"], "a": 1, "w": "Standard TPE: 100% of outgoing salary plus $250,000 = $10,250,000."},
+    {"type": "tf", "q": "The Standard TPE is the only TPE that can be used non-simultaneously.", "o": ["True", "False"], "a": 0, "w": "cbaguide calls it the only non-simultaneous TPE. Leftover money stays usable until it's spent or its window closes."},
+    {"type": "mcq", "q": "A team over the First Apron creates a Standard TPE during the regular season. When does it expire?", "o": ["At the end of that regular season", "After 12 months", "At the trade deadline", "It never expires"], "a": 0, "w": "Over the First Apron, a TPE that arose in the regular season expires at the end of that regular season."},
+    {"type": "tf", "q": "A team under the cap can use the Room TPE to finish a trade $1 million over the cap.", "o": ["True", "False"], "a": 1, "w": "The Room TPE allows finishing only up to $250,000 over the cap."},
+    {"type": "mcq", "q": "A headline says 'the Knicks have a $15 million TPE.' What does that most likely mean?", "o": ["They have $15 million in cap space", "They can aggregate up to $15 million", "They have a $15 million mid-level exception", "They have leftover Standard TPE money from an earlier trade"], "a": 3, "w": "In media use, 'TPE' usually means unexpired leftover money from a prior Standard TPE trade."}
+  ],
+  "cloze": {"s": "A Standard TPE lets a team take back 100% of outgoing salary plus ___.", "a": ["$250,000", "250,000", "$250K", "250K"]},
+  "flash": [
+    {"front": "Standard TPE", "back": "One player out; take back up to 100% + $250K; non-simultaneous, leftover usable for 12 months."},
+    {"front": "Room TPE", "back": "A team with cap space can complete a trade and land up to $250K over the cap."},
+    {"front": "First Apron effect on Standard TPE", "back": "The $250K cushion disappears, and the leftover expires at the end of the regular season."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "An over-cap team below the First Apron trades one player earning $20,000,000 for one player earning $12,000,000, using a Standard TPE. How big is the leftover exception it can use later, in millions of dollars?",
+    "answer": 8.25,
+    "tolerance": 0.01,
+    "unit": "$M",
+    "w": "Limit = $20,000,000 + $250,000 = $20,250,000. Used $12,000,000. Leftover = $20,250,000 - $12,000,000 = $8,250,000, usable for 12 months."
+  },
+  "related": ["expanded-and-aggregated-tpe", "trade-basics", "trade-salary-adjustments", "apron-limitations", "soft-cap-exception-rules", "sign-and-trade"]
+}

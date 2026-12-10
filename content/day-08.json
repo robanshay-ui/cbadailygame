@@ -1,0 +1,107 @@
+{
+  "id": "upc-and-exhibits",
+  "day": 8,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "The UPC and Its Exhibits",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/upc/"
+  ],
+  "hook": "Every NBA deal is the same form contract. Everything you negotiate lives in the exhibits, so you need to know where each term goes.",
+  "tldr": "The Uniform Player Contract changes only as the CBA allows, mainly through its exhibits.",
+  "chunks": [
+    {
+      "h": "One form for everyone",
+      "body": "Every player signs a Uniform Player Contract (UPC). It has required language common to all deals. Its terms can't be amended except as the CBA expressly allows. The flexible parts are the exhibits."
+    },
+    {
+      "h": "Money exhibits",
+      "body": "Exhibit 1: compensation terms (base, deferred pay, schedule, signing bonus, incentives, options/ETOs, no-trade). 1A: minimum salary contract. 1B: Two-Way contract. 2: compensation protection (guarantees). 3: prior injury excluded from protection. 4: trade bonus (trade kicker)."
+    },
+    {
+      "h": "Conduct and health exhibits",
+      "body": "Exhibit 5: other activities allowed, like pickup ball under the 'Love of the Game' clause. Exhibit 6: physical exam; player reports by the 3rd business day after signing. Exhibit 7: conditioning; unpaid suspensions only in one-week periods, with appeal to an independent physician."
+    },
+    {
+      "h": "Transaction exhibits",
+      "body": "Exhibit 8: sign-and-trade or extend-and-trade, conditioned on a trade within 48 hours. Exhibit 9: training camp contract; base pay owed only if still in effect at the Regular Season start. Exhibit 10: lets the team convert the deal to a Two-Way before the Regular Season."
+    }
+  ],
+  "analogy": "The UPC is a standard apartment lease. You can't rewrite the lease, but you can attach addenda for parking, pets and early move-out.",
+  "numbers": [
+    ["Report for Exhibit 6 physical", "By 3rd business day after signing", "rule"],
+    ["Team notice of failed physical", "Within 6 days after the exam", "rule"],
+    ["Exhibit 8 trade window", "48 hours after signing", "rule"]
+  ],
+  "example": "Your client signs a deal with a trade kicker, a partial guarantee and permission to play summer pickup. Map it: trade kicker goes in Exhibit 4. The partial guarantee goes in Exhibit 2. Pickup permission goes in Exhibit 5. If he signs Monday, he must report for the Exhibit 6 physical by Thursday, the 3rd business day.",
+  "agentAngle": "Use the exhibits as your checklist. For every term you win at the table, confirm it's written into the right exhibit. If it isn't in an exhibit the CBA allows, it can't be in the contract.",
+  "myth": [
+    "Agents can write any custom clause they want into the UPC.",
+    "The UPC can only be changed as the CBA expressly permits, mostly through its exhibits."
+  ],
+  "keys": [
+    "The UPC can't be amended beyond what the CBA allows.",
+    "Ex. 2 = guarantees, Ex. 3 = prior injury exclusion, Ex. 4 = trade bonus.",
+    "Ex. 8 = sign/extend-and-trade (48 hours), Ex. 9 = training camp, Ex. 10 = Two-Way conversion."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which exhibit holds a trade kicker?",
+      "o": ["Exhibit 2", "Exhibit 8", "Exhibit 4", "Exhibit 10"],
+      "a": 2,
+      "w": "Exhibit 4 covers trade payments. Exhibit 8 is for sign-and-trades and extend-and-trades."
+    },
+    {
+      "type": "tf",
+      "q": "Under Exhibit 6, the player must report for the team's physical by the 3rd business day after signing.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "He must report no later than the 3rd business day after signing."
+    },
+    {
+      "type": "mcq",
+      "q": "An Exhibit 10 lets the team do what?",
+      "o": ["Convert the deal to a Two-Way before the Regular Season", "Trade the player within 48 hours", "Suspend him for conditioning", "Exclude a prior injury"],
+      "a": 0,
+      "w": "Exhibit 10 is the conversion contract, allowing conversion to a Two-Way before the Regular Season."
+    },
+    {
+      "type": "mcq",
+      "q": "An Exhibit 8 deal is conditioned on a trade within how long?",
+      "o": ["7 days", "24 hours", "Before the trade deadline", "48 hours"],
+      "a": 3,
+      "w": "Exhibit 8 sign/extend-and-trades must be traded to the new team within 48 hours of signing."
+    },
+    {
+      "type": "tf",
+      "q": "Exhibit 5's 'Love of the Game' clause covers guaranteed salary.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Exhibit 5 permits other activities, like pickup basketball. Guarantees are Exhibit 2."
+    }
+  ],
+  "cloze": {
+    "s": "Compensation protection (guarantees) is written into Exhibit ___.",
+    "a": ["2", "two"]
+  },
+  "flash": [
+    {"front": "Exhibit 3", "back": "Prior Injury Exclusion: an existing injury carved out of compensation protection."},
+    {"front": "Exhibit 9", "back": "Training camp contract; base pay owed only if still in effect at Regular Season start."},
+    {"front": "Exhibit 7", "back": "Conditioning: unpaid suspensions only in one-week periods, appealable to an independent physician."}
+  ],
+  "interactive": {
+    "kind": "match",
+    "prompt": "Match each exhibit to what it does.",
+    "pairs": [
+      ["Exhibit 2", "Compensation protection (guarantees)"],
+      ["Exhibit 3", "Prior injury excluded from protection"],
+      ["Exhibit 4", "Trade bonus"],
+      ["Exhibit 6", "Physical exam"],
+      ["Exhibit 8", "Sign/extend-and-trade within 48 hours"],
+      ["Exhibit 10", "Convertible to a Two-Way"]
+    ]
+  },
+  "related": ["contract-types-map", "protection-types", "exhibit-10", "exhibit-9-and-summer", "trade-bonus", "sign-and-trade"]
+}

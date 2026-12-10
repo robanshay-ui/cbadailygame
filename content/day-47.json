@@ -1,0 +1,65 @@
+{
+  "id": "bae-and-minimum-exception",
+  "day": 47,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "Bi-Annual and Minimum Exceptions",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/thresholds/apron/"
+  ],
+  "hook": "Role players often land on the BAE or a minimum deal. Know which teams still have the BAE and what a minimum deal can't include.",
+  "tldr": "BAE: up to $5,477,000, 2 years, not two years running. Minimum Exception: min deals over the cap, 2 years, no bonuses.",
+  "chunks": [
+    {"h": "Bi-Annual Exception", "body": "In 2026-27 the BAE is up to $5,477,000 (3.32% of the cap). Up to 2 seasons, 5% raises. Teams must be below the First Apron. It can be split and used to sign, trade or claim. It arises at the start of the Cap Year and expires at the end of the regular season."},
+    {"h": "Why 'Bi-Annual'", "body": "A team can't use the BAE in two straight Cap Years. It's also off the table if the team used the Room MLE that year. Using the BAE hard-caps the team at the First Apron."},
+    {"h": "Minimum Exception", "body": "Lets a team sign a player to a minimum contract over the cap. Up to 2 seasons, at the applicable minimum each year. No bonuses of any kind. Unlike most exceptions, which hold full value until January 10, it prorates from the start of the season."}
+  ],
+  "analogy": "The BAE is a coupon you can only use every other year. The minimum deal is the house special: always on the menu, no extras allowed.",
+  "numbers": [
+    ["BAE max Year 1", "$5,477,000", "2026-27"],
+    ["BAE share of cap", "3.32%", "rule"],
+    ["Minimum salary, 0 YOS", "$1,357,763", "2026-27"],
+    ["Minimum salary, 10+ YOS", "$3,876,529", "2026-27"],
+    ["Max length (both)", "2 seasons", "rule"]
+  ],
+  "example": "Full 2-year BAE: 5% raise of $273,850. Year 1: $5,477,000. Year 2: $5,750,850. Total: $11,227,850. If the team used its BAE last year, it can't offer this now. Fallback: a minimum deal. For a 10+ YOS vet that's $3,876,529 in 2026-27, with no bonuses.",
+  "agentAngle": "Before talks, check if the team used its BAE last season or its Room MLE this season. If either is true, the BAE is gone and the offer may drop to the minimum. Don't ask for incentives on a minimum deal; they aren't allowed.",
+  "myth": ["'Bi-Annual' means teams get the exception twice a year.", "It means a team can't use it in two consecutive Cap Years."],
+  "keys": [
+    "BAE: up to $5,477,000, 2 years, below First Apron, not two years in a row, not after Room MLE.",
+    "Using the BAE hard-caps a team at the First Apron.",
+    "Minimum Exception: min deals over the cap, up to 2 years, no bonuses, prorates from season start."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A team used its BAE in 2025-26. In 2026-27 it:", "o": ["Can use it again in full", "Can use half of it", "Can't use it", "Can use it only after January 10"], "a": 2, "w": "The BAE can't be used in two consecutive Cap Years."},
+    {"type": "tf", "q": "A minimum contract signed with the Minimum Exception can include a small incentive bonus.", "o": ["True", "False"], "a": 1, "w": "The Minimum Exception allows no bonuses of any kind."},
+    {"type": "mcq", "q": "Using the BAE hard-caps a team at:", "o": ["The Salary Cap", "The First Apron", "The Second Apron", "The Luxury Tax"], "a": 1, "w": "cbaguide's Apron page lists BAE use as a First Apron hard-cap trigger."},
+    {"type": "mcq", "q": "How long can a Minimum Exception contract run?", "o": ["1 season", "3 seasons", "4 seasons", "2 seasons"], "a": 3, "w": "Minimum Exception deals are capped at 2 seasons."},
+    {"type": "tf", "q": "The Minimum Exception prorates from the start of the season, not January 10.", "o": ["True", "False"], "a": 0, "w": "Most exceptions keep full value until January 10. The Minimum Exception prorates from the season's start."}
+  ],
+  "cloze": {"s": "The BAE equals ___% of the salary cap.", "a": ["3.32"]},
+  "flash": [
+    {"front": "BAE 2026-27", "back": "Up to $5,477,000, 2 years, 5% raises, below First Apron; hard-caps at First Apron."},
+    {"front": "When is the BAE unavailable?", "back": "If used the prior Cap Year, if Room MLE used this year, or team above First Apron."},
+    {"front": "Minimum Exception rules", "back": "Over-the-cap min deals, max 2 years, no bonuses, prorates from season start."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Which exception does each rule belong to?",
+    "buckets": ["Bi-Annual Exception", "Minimum Exception", "Both"],
+    "items": [
+      {"t": "Year 1 up to $5,477,000 in 2026-27", "b": 0},
+      {"t": "Can't be used two Cap Years in a row", "b": 0},
+      {"t": "Unavailable if the Room MLE was used that year", "b": 0},
+      {"t": "Triggers a First Apron hard cap", "b": 0},
+      {"t": "No bonuses of any kind", "b": 1},
+      {"t": "Prorates from the start of the season", "b": 1},
+      {"t": "Salary is the applicable minimum each season", "b": 1},
+      {"t": "Contracts up to 2 seasons", "b": 2}
+    ]
+  },
+  "related": ["minimum-salary", "tmle", "room-mle-and-cap-space", "hard-caps", "dpe-and-other-exceptions"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ten-day-and-rest-of-season",
+  "day": 26,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Ten-Days and Rest-of-Season",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "A Ten-Day is a two-week audition. A Rest-of-Season deal is the prize. Know the math on both.",
+  "tldr": "Ten-Days pay a prorated minimum from January 5; Rest-of-Season deals prorate by days left.",
+  "chunks": [
+    {"h": "Ten-Day basics", "body": "Ten-Days can be signed from January 5, or earlier with a hardship waiver. One lasts the longer of 10 days or three team games. It pays the minimum, prorated by days. A team can sign one player to at most two Ten-Days. It can't run past the team's last regular-season game."},
+    {"h": "Ending a Ten-Day", "body": "Written notice ends it. No waivers. The team can't re-sign him until the original term would have expired. For cap, apron and tax, a veteran's Ten-Day can be subsidized: in cbaguide's 2024-25 example, an 8-YOS player counted at the 2-YOS rate."},
+    {"h": "Rest-of-Season", "body": "Once the season starts, any new Standard deal that isn't a Ten-Day is a Rest-of-Season contract. Pay is prorated by days left. It can include future seasons. Your client can agree to one during a Ten-Day, starting when the Ten-Day ends."}
+  ],
+  "analogy": "A Ten-Day is a short-term rental. A Rest-of-Season deal is signing the lease for the rest of the year, maybe with renewal options.",
+  "numbers": [
+    ["Ten-Day salary, 0-YOS minimum", "$78,032", "2026-27"],
+    ["Ten-Day salary, 2-YOS minimum", "$140,771", "2026-27"],
+    ["Minimum per day, 0 YOS", "$7,803", "2026-27"],
+    ["Ten-Day start date", "January 5", "rule"],
+    ["Max Ten-Days per player per team", "2", "rule"]
+  ],
+  "example": "2024-25: Lonnie Walker signed a Rest-of-Season deal with the 76ers with 52 days left. His minimum was $2,613,120. Per day: $2,613,120 / 174 = $15,017.93. Prorated pay: $15,017.93 x 52 = $780,932. The deal also included a 2025-26 team option. Same math works in 2026-27: a 0-YOS Ten-Day is $7,803 x 10 = about $78,032.",
+  "agentAngle": "After a strong Ten-Day, push for a Rest-of-Season deal with a future year attached. Teams often wait to sign these to save prorated salary, so timing works against your client. Ask whether the team has MLE or room left to pay above the minimum.",
+  "myth": ["A team must put a Ten-Day player on waivers to release him.", "Written notice alone ends a Ten-Day. No waiver procedure applies."],
+  "keys": [
+    "Ten-Days start January 5 (earlier with hardship), last the longer of 10 days or 3 games, and pay a prorated minimum.",
+    "Max two Ten-Days per player with one team; termination is by written notice, no waivers.",
+    "Rest-of-Season = any new non-Ten-Day Standard deal after the season starts, prorated by days left, can include future years."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When can teams first sign Ten-Day contracts without a hardship waiver?", "o": ["December 15", "January 5", "January 10", "February 1"], "a": 1, "w": "Ten-Days can be signed starting January 5 each season. A hardship waiver allows earlier signings."},
+    {"type": "tf", "q": "A team can sign the same player to three consecutive Ten-Day contracts.", "o": ["True", "False"], "a": 1, "w": "A team can't sign one player to more than two Ten-Day contracts."},
+    {"type": "mcq", "q": "How long does a Ten-Day contract last?", "o": ["Exactly 10 days", "10 games", "The longer of 10 days or three team games", "The shorter of 10 days or three games"], "a": 2, "w": "It runs for the longer of ten days or a period covering three team games."},
+    {"type": "tf", "q": "A Rest-of-Season contract can include future seasons.", "o": ["True", "False"], "a": 0, "w": "It covers the rest of the current season and can also include future seasons."},
+    {"type": "mcq", "q": "In 2026-27, what does a 0-YOS minimum Ten-Day pay?", "o": ["$78,032", "$140,771", "$135,776", "$7,803"], "a": 0, "w": "The amounts table lists $78,032: the $7,803 daily minimum times 10 days, roughly."}
+  ],
+  "cloze": {"s": "A Ten-Day contract is ended by written ___, with no waiver procedure.", "a": ["notice"]},
+  "flash": [
+    {"front": "Ten-Day pay", "back": "The minimum salary, prorated over the days in the contract (minimum / 174 per day in cbaguide's examples)."},
+    {"front": "Rest-of-Season contract", "back": "Any new Standard deal after the season starts that isn't a Ten-Day. Prorated by days left."},
+    {"front": "Ten-Day subsidy", "back": "Elfrid Payton's 2024-25 Ten-Day (8 YOS) counted at the subsidized 2-YOS rate for cap, apron and tax."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "It's 2026-27. Your client (2 YOS) signs a Rest-of-Season minimum deal with 87 days left. His full minimum is $2,449,421. Using the 174-day proration, what does he earn this season?",
+    "answer": 1224710.5,
+    "tolerance": 2,
+    "unit": "$",
+    "w": "$2,449,421 / 174 = $14,077.13 per day. x 87 days = $1,224,710.50. (87 is half of 174, so it's simply half the minimum.)"
+  },
+  "related": ["minimum-salary", "exhibit-9-and-summer", "roster-rules", "two-way-conversion", "bae-and-minimum-exception"]
+}

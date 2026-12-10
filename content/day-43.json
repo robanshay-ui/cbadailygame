@@ -1,0 +1,62 @@
+{
+  "id": "ufa-timing-and-tampering",
+  "day": 43,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "UFA Status and the Moratorium",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/ufa/",
+    "https://cbaguide.com/calendar/",
+    "https://cbaguide.com/governance/circumvention/"
+  ],
+  "hook": "Free agency runs on a clock. Know who can talk to your client, and when, or a team's misstep can cost them picks.",
+  "tldr": "UFAs can talk to every team from 6 PM ET June 30, but most can't sign until July 6 at noon.",
+  "chunks": [
+    {"h": "Who is a UFA", "body": "A UFA can sign with any team. He has no contract, no RFA matching rights on him, and no draft rights held. A player in his final season becomes a UFA on July 1. He can also get there by clearing waivers, having his draft rights or matching rights given up, or going undrafted."},
+    {"h": "Who can talk, and when", "body": "If your client finished the season on a team's roster, that team can negotiate with him after the NBA Finals. Every other team waits until 6:00 PM ET on June 30. On June 29 at 6:00 PM ET, teams may contact him only to schedule a meeting for June 30 or later."},
+    {"h": "The July Moratorium", "body": "It runs from 12:01 AM ET July 1 to 12:00 PM July 6. Teams can negotiate, but only listed deals can be signed: rookie scale, Second Round Pick Exception deals, required tenders, minimum contracts, Two-Ways, Exhibit 10 conversions, QOs and Max QOs, and offer sheets."},
+    {"h": "Quiet and tampering", "body": "During the Moratorium, no public statements by the team, player or his reps about agreed terms, except deals allowed to be signed. Negotiating outside the windows is tampering. The Commissioner can fine a team up to $2 million, take draft picks, and suspend team staff."}
+  ],
+  "analogy": "Like a store with a 6 PM opening: you can line up outside, but you can't buy until the doors open, and the big-ticket counter opens later.",
+  "numbers": [
+    ["Own team may negotiate", "After the NBA Finals", "rule"],
+    ["All teams may negotiate", "June 30, 6:00 PM ET", "rule"],
+    ["July Moratorium", "July 1 12:01 AM ET to July 6 12:00 PM", "rule"],
+    ["Max team tampering fine", "$2,000,000", "rule"],
+    ["76ers penalty (2022)", "Lost 2023 and 2024 2nd-round picks", "rule"]
+  ],
+  "example": "Your client's contract ends after the season. His team can talk to him right after the Finals. On June 29 at 6 PM, a rival calls to book a meeting. That is allowed. Real talks with the rival start June 30 at 6 PM. He agrees on July 2 to a non-minimum deal. He can't sign it, and nobody can announce the terms, until the Moratorium ends at noon on July 6.",
+  "agentAngle": "Use the gap between the Finals and June 30 to set the market with his current team first. Line up meetings on June 29. Agree fast once talks open, then keep terms quiet until July 6 so you don't hand anyone a tampering problem.",
+  "myth": ["A free agent can sign any deal the moment free agency opens.", "He becomes a UFA July 1, but most deals can't be signed until the Moratorium ends at noon on July 6."],
+  "keys": [
+    "Own team can negotiate after the Finals; all teams from 6:00 PM ET June 30.",
+    "The Moratorium (July 1 to noon July 6) allows talks but only listed signings.",
+    "Tampering can cost a team up to $2M, draft picks, and staff suspensions."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When can a rival team first negotiate with your client, a UFA-to-be?", "o": ["After the NBA Finals", "June 29 at 6:00 PM ET", "June 30 at 6:00 PM ET", "July 6 at 12:00 PM"], "a": 2, "w": "June 29 contact is only to schedule meetings. After the Finals is only for the team he finished the season with."},
+    {"type": "tf", "q": "During the Moratorium, a team can sign a free agent to a minimum contract.", "o": ["True", "False"], "a": 0, "w": "Minimum contracts are on the list of deals allowed during the Moratorium."},
+    {"type": "mcq", "q": "What was the 76ers' 2022 tampering penalty?", "o": ["A $10 million fine", "Loss of their 2023 and 2024 2nd-round picks", "Loss of a 1st-round pick", "A ban on signing free agents for one year"], "a": 1, "w": "They lost two 2nd-round picks over early talks with P.J. Tucker and Danuel House."},
+    {"type": "tf", "q": "Your client can tweet the terms of his new non-minimum deal on July 3.", "o": ["True", "False"], "a": 1, "w": "No public statements about agreed terms are allowed during the Moratorium, except for deals permitted to be signed then."},
+    {"type": "mcq", "q": "Which of these does NOT make a player a UFA?", "o": ["Clearing waivers", "Going undrafted", "Receiving a qualifying offer", "His team relinquishing his draft rights"], "a": 2, "w": "A qualifying offer keeps a player restricted. The others all free him to sign anywhere."}
+  ],
+  "cloze": {"s": "The July Moratorium ends at 12:00 PM on July ___.", "a": ["6", "6th", "sixth"]},
+  "flash": [
+    {"front": "July Moratorium dates", "back": "12:01 AM ET July 1 to 12:00 PM July 6. Talks allowed, only listed deals can be signed."},
+    {"front": "June 29, 6:00 PM ET", "back": "Teams may contact free agents only to schedule meetings for June 30, 6 PM or later."},
+    {"front": "Tampering penalties", "back": "Team fine up to $2M, forfeited draft picks, suspension of team personnel."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the free agency clock in order, earliest first.",
+    "steps": [
+      "NBA Finals end: his current team may negotiate with him",
+      "June 29, 6:00 PM ET: other teams may call only to schedule meetings",
+      "June 30, 6:00 PM ET: any team may negotiate",
+      "July 1, 12:01 AM ET: he becomes a UFA and the Moratorium starts",
+      "July 6, 12:00 PM: Moratorium ends and most deals can be signed"
+    ]
+  },
+  "related": ["options-and-etos", "ntmle", "rfa-who-and-process", "circumvention-and-collusion", "full-bird-rights"]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "veteran-extension-eligibility",
+  "day": 58,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "When Veterans Can Extend",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/extensions/",
+    "https://cbaguide.com/governance/circumvention/"
+  ],
+  "hook": "Before you pitch an extension, check the calendar. Contract length and timing decide if one is even allowed.",
+  "tldr": "Eligibility depends on deal length (2nd or 3rd anniversary), Full Bird status at the end, and seasons left.",
+  "chunks": [
+    {
+      "h": "Anniversaries",
+      "body": "1-2 year deals: never extendable. 3-4 year deals: from the second anniversary of signing. 5-6 year deals: from the third. If the deal came from a renegotiation that raised salary 10% or more, eligibility moves to the third anniversary. Extending a prior extension? Count the seasons in the latest one."
+    },
+    {
+      "h": "Bird requirement",
+      "body": "Your client can only extend if he'll have Full Bird Rights when the contract ends. Remaining seasons on the current deal always count toward the extension's length."
+    },
+    {
+      "h": "Signing windows",
+      "body": "One season left: any time in the offseason or regular season (supermax excepted: before the season). More than one season left: only from 12:01 PM July 6 to the day before the regular season. Deals signed October 2 to the day before the season are treated as signed October 1."
+    }
+  ],
+  "analogy": "Like a phone upgrade: you're eligible only after enough of your plan has run, and only during certain sale windows.",
+  "numbers": [
+    [
+      "3-4 year deals eligible",
+      "2nd anniversary",
+      "rule"
+    ],
+    [
+      "5-6 year deals eligible",
+      "3rd anniversary",
+      "rule"
+    ],
+    [
+      "Window if 2+ seasons left",
+      "July 6, 12:01 PM to day before season",
+      "rule"
+    ],
+    [
+      "Deemed signing date (Oct 2-season start)",
+      "October 1",
+      "rule"
+    ]
+  ],
+  "example": "Your client signed a 4-year deal on July 8, 2024. He's eligible from July 8, 2026, with two seasons left, so he must sign by the day before the 2026-27 season. Miss it and he waits until the final season, when he can sign any time. Had it been a 5-year deal, he'd wait until July 8, 2027.",
+  "agentAngle": "Map every client's eligibility dates. With two seasons left, the window shuts when the season starts, which creates a deadline you can use. With one season left, there's no rush: you can wait for a strong year before signing.",
+  "myth": [
+    "Any veteran can extend whenever both sides want.",
+    "Deal length sets the anniversary, Full Bird is required, and 2+ seasons left limits signing to the offseason."
+  ],
+  "keys": [
+    "3-4 year deals: 2nd anniversary; 5-6 year deals: 3rd; 1-2 year deals: never.",
+    "Must be Full Bird eligible when the deal ends.",
+    "One season left: any time; more than one: July 6 to day before season."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "When is a player on a 5-year deal first extension-eligible?",
+      "o": [
+        "Immediately",
+        "2nd anniversary",
+        "3rd anniversary",
+        "Final season only"
+      ],
+      "a": 2,
+      "w": "5-6 year deals become eligible on the third anniversary."
+    },
+    {
+      "type": "tf",
+      "q": "A player on a 2-year deal can extend after the first anniversary.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "1-2 year contracts are never extendable."
+    },
+    {
+      "type": "mcq",
+      "q": "Your client has 2 seasons left and it's January. Can he sign an extension?",
+      "o": [
+        "No, not until the window opens July 6",
+        "Yes, any time",
+        "Yes, before the trade deadline",
+        "Only with league approval"
+      ],
+      "a": 0,
+      "w": "With more than one season left, he can only sign from July 6 to the day before the regular season."
+    },
+    {
+      "type": "tf",
+      "q": "An extension signed on October 10, before opening night, is treated as signed October 1.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Deals signed October 2 to the day before the season are deemed signed October 1."
+    },
+    {
+      "type": "mcq",
+      "q": "A 4-year deal came from a renegotiation that raised salary 12%. When is he eligible?",
+      "o": [
+        "2nd anniversary",
+        "1st anniversary",
+        "Never",
+        "3rd anniversary"
+      ],
+      "a": 3,
+      "w": "A 10%+ renegotiation raise moves eligibility to the third anniversary."
+    }
+  ],
+  "cloze": {
+    "s": "A player can extend only if he'll have Full ___ Rights at the end of his contract.",
+    "a": [
+      "Bird"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Extension eligibility by length",
+      "back": "1-2 yrs never; 3-4 yrs 2nd anniversary; 5-6 yrs 3rd anniversary."
+    },
+    {
+      "front": "One season left",
+      "back": "Can extend any time in offseason or regular season (supermax: before season)."
+    },
+    {
+      "front": "More than one season left",
+      "back": "Only 12:01 PM July 6 to the day before the regular season."
+    }
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Can each player sign a veteran extension right now? Assume he'll have Full Bird Rights unless stated.",
+    "buckets": [
+      "Can extend now",
+      "Not now"
+    ],
+    "items": [
+      {
+        "t": "4-year deal, 2nd anniversary passed, it's August",
+        "b": 0
+      },
+      {
+        "t": "5-year deal, 3rd anniversary passed, it's September",
+        "b": 0
+      },
+      {
+        "t": "4-year deal, now in its final season, it's January",
+        "b": 0
+      },
+      {
+        "t": "2-year deal, final season, it's August",
+        "b": 1
+      },
+      {
+        "t": "5-year deal, 2nd anniversary just passed, it's August",
+        "b": 1
+      },
+      {
+        "t": "2 seasons left, eligible, it's January",
+        "b": 1
+      },
+      {
+        "t": "4-year deal past 2nd anniversary, won't have Full Bird at the end",
+        "b": 1
+      }
+    ]
+  },
+  "related": [
+    "full-bird-rights",
+    "options-and-etos",
+    "veteran-extension-140",
+    "rookie-scale-extensions",
+    "renegotiations",
+    "extend-and-trade"
+  ]
+}

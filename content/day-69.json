@@ -1,0 +1,54 @@
+{
+  "id": "trade-salary-adjustments",
+  "day": 69,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Trade Salary Adjustments",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/trades/tradesalary/", "https://cbaguide.com/transactions/trades/tpe/"],
+  "hook": "Your client's cap number and his trade number can differ by millions, and that gap can make or break a deal.",
+  "tldr": "Trade Salary is the figure used for TPE math, and it can differ from cap and Apron Salary.",
+  "chunks": [
+    {"h": "Counts as $0", "body": "Picks, swaps, draft rights and cash count $0. Two-Way contracts count $0 both ways. Minimum Exception contracts count $0 incoming but full value outgoing. That's why stacking limits exist."},
+    {"h": "Non-guaranteed salary (outgoing)", "body": "July 1 to the season: only guaranteed salary counts. Season start to January 7: prorate by the share of season left. January 8 to season's end: full salary. After the season: the lesser of this year's salary or next year's guaranteed amount. Teams sometimes amend guarantees to fix the math."},
+    {"h": "Bird sign-and-trade and poison pill", "body": "Bird sign-and-trade above Non-Bird limits: outgoing is the greater of his prior salary or 50% of his new first-year salary. Poison pill: a player traded after a rookie extension but before it starts counts incoming at the average of the whole contract."},
+    {"h": "Team bonuses and Apron Salary", "body": "Team bonuses are judged Likely or Unlikely separately for each team. Likely counts, Unlikely doesn't. Trade Salary tests the TPE limit. Apron Salary decides whether the TPE is available at all. Jovic's 2026 incoming Trade Salary was $13,369,083, but his Apron Salary was $4,445,417."}
+  ],
+  "analogy": "Trade Salary is like a currency exchange: the same contract converts to a different number depending on which side of the trade you stand on.",
+  "numbers": [
+    ["Picks, rights, cash, Two-Ways", "$0", "rule"],
+    ["Non-guaranteed, Jan 8 to season end", "Full salary counts", "rule"],
+    ["Bird S&T outgoing", "Greater of prior salary or 50% of new year 1", "rule"],
+    ["Jovic poison-pill incoming Trade Salary", "$13,369,083", "before 2026-27"]
+  ],
+  "example": "Max Strus signed a Bird sign-and-trade in 2023 starting at $14,487,684. His prior salary was $1,815,677. Miami's outgoing Trade Salary was the greater figure: 50% x $14,487,684 = $7,243,842. Dillon Brooks's $1M playoff bonus was Likely for Houston but Unlikely for Phoenix, so he counted $22,124,110 leaving Houston and $21,124,110 entering Phoenix.",
+  "agentAngle": "Before your client signs a rookie extension, know the poison pill. It can make him hard to trade until the extension starts. When teams pitch a trade, rerun the Trade Salary yourself. A guarantee change or bonus test can rescue or kill the deal.",
+  "myth": ["A player's Trade Salary is just his cap number.", "Trade Salary is adjusted for guarantees, minimum deals, bonuses, sign-and-trades and rookie extensions, and can differ for each team."],
+  "keys": [
+    "Picks, rights, cash and Two-Ways count $0; minimum deals count $0 incoming only.",
+    "Non-guaranteed outgoing salary: guaranteed only pre-season, prorated to Jan 7, full from Jan 8.",
+    "Poison pill: incoming at the full contract's average; team bonuses tested team by team."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A player on a Minimum Exception contract is traded. How does he count?", "o": ["$0 both ways", "Full value both ways", "$0 incoming, full value outgoing", "Full value incoming, $0 outgoing"], "a": 2, "w": "Minimum Exception deals count $0 for the receiver but still count as Outgoing Trade Salary for the sender."},
+    {"type": "tf", "q": "On January 20, a player's non-guaranteed salary counts in full as Outgoing Trade Salary.", "o": ["True", "False"], "a": 0, "w": "From January 8 through the end of the regular season, the salary is treated as fully protected."},
+    {"type": "mcq", "q": "A player re-signed via Bird rights for $20,000,000 (above Non-Bird limits) in a sign-and-trade. His prior salary was $6,000,000. What's the outgoing Trade Salary?", "o": ["$6,000,000", "$10,000,000", "$16,000,000", "$20,000,000"], "a": 1, "w": "The greater of $6,000,000 or 50% x $20,000,000 = $10,000,000."},
+    {"type": "tf", "q": "A team bonus that is Likely for the sending team is automatically Likely for the receiving team.", "o": ["True", "False"], "a": 1, "w": "The test runs separately for each team, based on each team's prior performance, as Brooks showed."},
+    {"type": "mcq", "q": "What decides whether a team can use a TPE at all, as opposed to the TPE's salary limit?", "o": ["Trade Salary", "Apron Team Salary", "Cap holds", "Tax Salary"], "a": 1, "w": "Trade Salary tests the limit. Apron Team Salary decides whether the team is below the apron that makes the TPE available."}
+  ],
+  "cloze": {"s": "A player traded after signing a rookie extension but before it starts counts incoming at the contract's ___ salary.", "a": ["average", "average annual", "average annual salary"]},
+  "flash": [
+    {"front": "Poison pill", "back": "Traded after a rookie extension, before it starts: incoming Trade Salary = average salary of the whole contract."},
+    {"front": "Non-guaranteed outgoing salary, start of season to Jan 7", "back": "Prorated: full salary times the percentage of the season remaining."},
+    {"front": "Trade Salary vs Apron Salary", "back": "Trade Salary tests the TPE limit; Apron Salary decides if the TPE is available."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A player earns $5,000,000 this season, then starts a rookie scale extension worth $80,000,000 over 4 years. He's traded before the extension begins. What is his incoming Trade Salary, in millions of dollars?",
+    "answer": 17,
+    "tolerance": 0.01,
+    "unit": "$M",
+    "w": "Average of the whole contract: ($5,000,000 + $80,000,000) / 5 seasons = $17,000,000. Same method as Jovic: ($4,445,417 + $62,400,000) / 5 = $13,369,083."
+  },
+  "related": ["expanded-and-aggregated-tpe", "standard-and-room-tpe", "trade-bonus", "sign-and-trade", "rookie-scale-extensions", "likely-vs-unlikely"]
+}

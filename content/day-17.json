@@ -1,0 +1,110 @@
+{
+  "id": "incentive-basics",
+  "day": 17,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "title": "Incentive Bonuses 101",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/",
+    "https://cbaguide.com/contractanatomy/terms/compensation/"
+  ],
+  "hook": "Incentives let you close a gap when the team won't raise base pay. Write them wrong and the league rejects them.",
+  "tldr": "Incentives max 20% of Regular Salary. Performance bonuses need positive, numerical, NBA.com-based criteria, not roster status.",
+  "chunks": [
+    {
+      "h": "Three types, one cap",
+      "body": "Incentive Compensation covers Performance Bonuses, Physical/Academic Achievements and Promotional Appearances. Total incentives can't exceed 20% of Regular Salary in a season. The criteria must stay the same year to year. Minimum and Two-Way contracts can't include incentives."
+    },
+    {
+      "h": "What a performance bonus needs",
+      "body": "It must reward a positive achievement. It must use numerical benchmarks or generally recognized League honors. It must use official stats on NBA.com. It can't depend on being on the roster by a date or active for a number of games. In-Season Tournament Finals and Play-In stats don't count."
+    },
+    {
+      "h": "Good vs. bad examples",
+      "body": "OK: a bonus for shooting above 80% from the free-throw line. Not OK: a bonus for improving free-throw percentage over last season. Roster-status conditions belong in compensation protection, not bonuses."
+    },
+    {
+      "h": "Adding incentives later",
+      "body": "Veteran Extensions can't add incentives that weren't in the original contract. Rookie Scale Extensions can, but they're only earnable in the extended term. Renegotiations may add Performance Bonuses."
+    }
+  ],
+  "analogy": "A performance bonus is like a video game achievement: a clear, positive, measurable target, tracked by the official scoreboard, not 'do better than last time.'",
+  "numbers": [
+    ["Incentive Compensation cap", "20% of Regular Salary", "rule"],
+    ["Unlikely Bonus cap (original contract)", "15% of Regular Salary", "rule"],
+    ["Incentives in Minimum or Two-Way deals", "Not allowed", "rule"]
+  ],
+  "example": "Your client's Regular Salary is $12,000,000. Max incentives: 20% x $12,000,000 = $2,400,000. You propose $1,000,000 for 80%+ free throws and $1,000,000 for All-Defensive Team: total $2,000,000, under the cap. A third $1,000,000 bonus for being on the roster March 1 fails twice: it's roster status, and it would push the total to $3,000,000.",
+  "agentAngle": "Build bonuses around stats your client already controls and NBA.com tracks. Before you propose, run the 20% test and drop anything tied to roster status; push that into guarantee conditions instead.",
+  "myth": [
+    "A bonus for 'improving' a stat over last season is a normal incentive.",
+    "Bonuses must hit fixed numerical benchmarks; 'improve FT%' isn't allowed, '80%+ FT' is."
+  ],
+  "keys": [
+    "Three types: Performance, Physical/Academic, Promotional; total max 20% of Regular Salary.",
+    "Performance bonuses: positive, numerical or League honor, NBA.com stats, no roster status.",
+    "Vet Extensions can't add new incentives; Rookie Scale Extensions can, for the extended term."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Regular Salary is $8,000,000. What's the most total Incentive Compensation allowed?",
+      "o": ["$1,200,000", "$800,000", "$2,000,000", "$1,600,000"],
+      "a": 3,
+      "w": "20% x $8,000,000 = $1,600,000. $1,200,000 is the 15% Unlikely Bonus cap."
+    },
+    {
+      "type": "tf",
+      "q": "A bonus for being active in 60 games is a valid performance bonus.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Performance bonuses can't depend on roster status or being active for a number of games."
+    },
+    {
+      "type": "mcq",
+      "q": "Which stats don't count toward performance benchmarks?",
+      "o": ["In-Season Tournament Finals and Play-In", "Regular Season stats", "Stats on NBA.com", "League honors like All-NBA"],
+      "a": 0,
+      "w": "In-Season Tournament Finals and Play-In statistics are excluded."
+    },
+    {
+      "type": "mcq",
+      "q": "Which deal can add new incentives that weren't in the original contract?",
+      "o": ["A Veteran Extension", "A Two-Way conversion", "A Rookie Scale Extension", "A minimum contract"],
+      "a": 2,
+      "w": "Rookie Scale Extensions can add incentives for the extended term. Veteran Extensions can't."
+    },
+    {
+      "type": "tf",
+      "q": "Incentive criteria can change from year to year in the same contract.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "The criteria must stay unchanged year to year."
+    }
+  ],
+  "cloze": {
+    "s": "Performance bonuses must be based on official statistics published on ___.",
+    "a": ["NBA.com", "nba.com", "NBA dot com"]
+  },
+  "flash": [
+    {"front": "Three kinds of incentives", "back": "Performance Bonuses, Physical/Academic Achievements, Promotional Appearances."},
+    {"front": "Allowed FT bonus?", "back": "Above 80% FT: yes. Improving FT% over last season: no."},
+    {"front": "Incentives in a minimum contract?", "back": "Not allowed. Also banned in Two-Way contracts."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Would each bonus be allowed in a standard (non-minimum) contract?",
+    "buckets": ["Allowed", "Not allowed"],
+    "items": [
+      {"t": "$500K for shooting above 80% from the line", "b": 0},
+      {"t": "$500K for improving FT% over last season", "b": 1},
+      {"t": "$500K for making an All-Defensive Team", "b": 0},
+      {"t": "$500K for being on the roster on March 1", "b": 1},
+      {"t": "$500K for averages that include Play-In games", "b": 1},
+      {"t": "$500K for 150+ made threes per NBA.com", "b": 0},
+      {"t": "New $500K bonus added in a Veteran Extension", "b": 1}
+    ]
+  },
+  "related": ["compensation-types", "likely-vs-unlikely", "conditional-guarantees", "minimum-salary", "rookie-scale-extensions", "renegotiations"]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "draft-rights-tender",
+  "day": 30,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "Draft Rights and Required Tender",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/eligibility/draftrules/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "If a team misses its tender deadline, your drafted client becomes a free agent. Track those dates.",
+  "tldr": "Drafting gives exclusive rights; the team keeps them only by tendering by July 15 (1st round) or August 5 (2nd).",
+  "chunks": [
+    {"h": "Draft Rights", "body": "Drafting gives a team exclusive negotiating rights to your client. Four outcomes follow: he signs (most common), the team makes a Required Tender, the team fails to tender and he becomes a Rookie Free Agent, or he signs a non-NBA contract, which extends the rights."},
+    {"h": "The Required Tender", "body": "Deadlines: July 15 for first-rounders, August 5 for second-rounders. A signed contract makes a tender unnecessary. A first-round tender stays open until the first day of the next regular season. A second-round tender is one season at least at the minimum, open until the earlier of 4 days before the season or October 15."},
+    {"h": "No tender", "body": "No tender and no signed deal (NBA or non-NBA)? Your client becomes a Rookie Free Agent the day after the deadline. A team can renounce rights before tendering. After tendering, withdrawing needs his written consent, unless he fails a physical the tender was contingent on."},
+    {"h": "Holds and waived picks", "body": "Unsigned first-round rights carry a cap hold of 120% of the scale amount, added at selection. If a second-rounder signs his tender and is waived, the team keeps his rights and can still sign him or convert him to a Two-Way for that season."}
+  ],
+  "analogy": "Draft Rights are a reservation. The Required Tender is the deposit that keeps the reservation alive; skip it and the table goes back to the public.",
+  "numbers": [
+    ["First-round tender deadline", "July 15", "rule"],
+    ["Second-round tender deadline", "August 5", "rule"],
+    ["2nd-round tender acceptance cutoff", "Earlier of 4 days pre-season or Oct 15", "rule"],
+    ["First-round pick cap hold", "120% of scale amount", "rule"],
+    ["Physical-fail withdrawal window", "2 business days", "rule"]
+  ],
+  "example": "Your client goes 45th in June. By August 5, his team hasn't signed or tendered him. On August 6 he's a Rookie Free Agent and can sign anywhere. Had the team tendered him on August 1, he could accept until the earlier of 4 days before the season or October 15, on a one-season deal at least at the minimum.",
+  "agentAngle": "For a second-rounder, the tender sets the floor: one season at the minimum. If the team won't offer better, ask whether it will skip tendering so your client becomes a free agent. Once tendered, the team can't pull it without his written consent, which is leverage.",
+  "myth": ["Once a team drafts a player, it owns his rights forever.", "The team must make a Required Tender by July 15 (1st round) or August 5 (2nd round), or he becomes a Rookie Free Agent."],
+  "keys": [
+    "Required Tender deadlines: July 15 for first-rounders, August 5 for second-rounders.",
+    "No tender and no deal: Rookie Free Agent the day after the deadline; withdrawing a tender needs his written consent.",
+    "Unsigned first-round rights carry a 120%-of-scale cap hold; a waived second-rounder who signed his tender stays Two-Way-signable by that team."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the Required Tender deadline for a second-round pick?", "o": ["June 30", "July 15", "August 5", "October 15"], "a": 2, "w": "Second-round tenders are due August 5 after the draft. First-round tenders are due July 15."},
+    {"type": "tf", "q": "A team can withdraw a Required Tender any time without the player's consent.", "o": ["True", "False"], "a": 1, "w": "Withdrawal needs the player's written consent, except within two business days of a failed physical the tender was contingent on."},
+    {"type": "mcq", "q": "When does an untendered, unsigned draftee become a Rookie Free Agent?", "o": ["The day after the tender deadline", "Immediately after the draft", "On July 1", "At the start of the regular season"], "a": 0, "w": "Rookie Free Agent status begins the day after the Required Tender deadline."},
+    {"type": "mcq", "q": "How big is the cap hold for an unsigned first-round pick?", "o": ["100% of the scale amount", "80% of the scale amount", "The 0-YOS minimum", "120% of the scale amount"], "a": 3, "w": "First-round pick holds are 120% of the Rookie Scale amount, added at selection."},
+    {"type": "tf", "q": "A second-round Required Tender must be for one season at no less than the minimum salary.", "o": ["True", "False"], "a": 0, "w": "A second-round tender has a one-season term and pays at least the applicable minimum."}
+  ],
+  "cloze": {"s": "First-round picks must receive a Required Tender by July ___ after the draft.", "a": ["15", "15th"]},
+  "flash": [
+    {"front": "Draft Rights", "back": "A drafting team's exclusive right to negotiate with the draftee."},
+    {"front": "Second-round tender terms", "back": "One season, at least the minimum, open until the earlier of 4 days before the season or October 15."},
+    {"front": "Waived second-rounder who signed tender", "back": "Team keeps his rights and can re-sign him or convert him to a Two-Way that season."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put these draft-summer dates in calendar order.",
+    "steps": [
+      "The NBA Draft (team gains Draft Rights)",
+      "July 15: first-round Required Tender deadline",
+      "August 5: second-round Required Tender deadline",
+      "August 6: an untendered second-rounder becomes a Rookie Free Agent",
+      "October 15: latest a second-rounder can accept his tender"
+    ]
+  },
+  "related": ["draft-eligibility", "draft-and-stash", "rookie-scale-contracts", "second-round-and-undrafted", "other-holds-and-renouncing"]
+}

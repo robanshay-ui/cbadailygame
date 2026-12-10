@@ -1,0 +1,66 @@
+{
+  "id": "two-way-contracts",
+  "day": 22,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Two-Way Contracts",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/",
+    "https://cbaguide.com/eligibility/rosters/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Your first clients will often sign Two-Ways. Know the limits so you can tell a good one from a dead end.",
+  "tldr": "A Two-Way lets a young player split time between NBA and G League without a standard roster spot.",
+  "chunks": [
+    {"h": "What it is", "body": "A Two-Way lets a player work for an NBA team and its G League affiliate without using a Standard Contract roster spot. The NBA team holds exclusive rights to him. Only players with 3 or fewer Years of Service (YOS) qualify. A team can carry at most three Two-Ways at once."},
+    {"h": "Pay and terms", "body": "Your client earns 50% of the 0-YOS minimum: $678,882 in 2026-27, prorated if he signs after the season starts. The deal can run at most 2 years. No options, no ETOs. No loans, bonuses, incentives, deferred pay or special pay schedules."},
+    {"h": "The limits", "body": "He can be on the Active List for at most 50 games (prorated if signed mid-season). No Two-Way can be signed after March 4. A team can't sign, convert or acquire a player who spent parts of more than 3 Cap Years on Two-Ways with that same team."},
+    {"h": "Cap impact", "body": "Two-Way contracts don't count toward Team Salary. That makes them cheap roster depth for any team, even one pressed against a tax or apron line."}
+  ],
+  "analogy": "A Two-Way is like a paid apprenticeship with a guaranteed shot at the main office, but a cap on how many days you can spend there.",
+  "numbers": [
+    ["Two-Way salary", "$678,882", "2026-27"],
+    ["0-YOS minimum (the base it halves)", "$1,357,763", "2026-27"],
+    ["Max Two-Ways per team", "3", "rule"],
+    ["Active List game limit", "50", "rule"],
+    ["Signing deadline", "March 4", "rule"]
+  ],
+  "example": "Your client has 1 YOS and gets a Two-Way offer for the full 2026-27 season. Pay: 50% x $1,357,763 = about $678,882. His team already has two Two-Way players, so a third fits. He can dress for up to 50 NBA games. If the same team offered him a third straight Two-Way year later, check the 3-Cap-Year limit first.",
+  "agentAngle": "Use the 50-game cap and the 3-Cap-Year limit as leverage. A team that keeps activating your client is burning games. Push for a conversion or a standard deal before he hits the wall. Two-Ways cost no Team Salary, so the team's 'we have no room' line doesn't apply here.",
+  "myth": ["Two-Way players count against the salary cap like everyone else.", "Two-Way contracts don't count toward Team Salary at all."],
+  "keys": [
+    "Two-Ways are for players with 3 or fewer YOS and pay 50% of the 0-YOS minimum ($678,882 in 2026-27).",
+    "Max 2 years, no options or bonuses, max three per team, 50 Active List games, no signings after March 4.",
+    "Two-Ways don't count toward Team Salary."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What does a full-season Two-Way pay in 2026-27?", "o": ["$1,357,763", "$678,882", "$91,000", "$2,449,421"], "a": 1, "w": "Two-Ways pay 50% of the 0-YOS minimum. Half of $1,357,763 is about $678,882."},
+    {"type": "tf", "q": "A Two-Way contract can include a team option for year 3.", "o": ["True", "False"], "a": 1, "w": "Two-Ways max out at 2 years and can't include options or ETOs."},
+    {"type": "mcq", "q": "What is the last day a team can sign a Two-Way contract?", "o": ["January 10", "February trade deadline", "March 4", "The last regular-season game"], "a": 2, "w": "No Two-Way can be signed after March 4."},
+    {"type": "mcq", "q": "How many Two-Way contracts can a team carry at one time?", "o": ["Three", "Two", "Five", "No limit"], "a": 0, "w": "A team can't have more than three Two-Way contracts on its roster at once."},
+    {"type": "tf", "q": "A Two-Way player's salary is added to his team's Team Salary.", "o": ["True", "False"], "a": 1, "w": "Two-Way contracts don't count toward Team Salary."}
+  ],
+  "cloze": {"s": "A Two-Way player can be on the Active List for no more than ___ games.", "a": ["50", "fifty"]},
+  "flash": [
+    {"front": "Two-Way YOS limit", "back": "3 or fewer Years of Service (with a narrow exception for some 4-YOS players)."},
+    {"front": "Two-Way salary formula", "back": "50% of the 0-YOS minimum, prorated if signed after the season starts. $678,882 in 2026-27."},
+    {"front": "3-Cap-Year rule", "back": "A team can't sign, convert or acquire a player who was on a Two-Way with it for parts of more than 3 Cap Years."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Sort each Two-Way term: allowed or not allowed?",
+    "buckets": ["Allowed", "Not allowed"],
+    "items": [
+      {"t": "Signing a player with 2 YOS", "b": 0},
+      {"t": "A 2-year term", "b": 0},
+      {"t": "A team option in year 2", "b": 1},
+      {"t": "A signing bonus", "b": 1},
+      {"t": "Signing the deal on March 10", "b": 1},
+      {"t": "A team's third Two-Way player", "b": 0},
+      {"t": "Incentive bonuses for games played", "b": 1},
+      {"t": "Prorated pay for a mid-season signing", "b": 0}
+    ]
+  },
+  "related": ["two-way-conversion", "exhibit-10", "roster-rules", "minimum-salary", "contract-types-map"]
+}

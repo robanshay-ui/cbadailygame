@@ -1,0 +1,57 @@
+{
+  "id": "rookie-scale-extensions",
+  "day": 57,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "Rookie Scale Extensions",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/extensions/",
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Your first-round client's biggest early decision: extend before year 4 or head to restricted free agency.",
+  "tldr": "Extend in the 4th rookie year, before the season starts: up to 25% of cap, 30% with Higher Max Criteria.",
+  "chunks": [
+    {"h": "Eligibility and window", "body": "Only first-rounders on rookie scale deals, after both team options are exercised. Signed during the second option year: from 12:01 PM ET on the Moratorium's last day to 6:00 PM ET the day before the regular season. Miss it and he's an RFA next summer, like Bennedict Mathurin and Jaden Ivey in 2025."},
+    {"h": "How much", "body": "Up to 25% of the cap. Up to 30% if he meets Higher Max Criteria: All-NBA or DPOY in the prior season or 2 of the last 3, or MVP in 1 of the last 3. If he hasn't met them yet, the jump to 30% can be conditioned on hitting them in year 4. Tiers are allowed too."},
+    {"h": "Length and raises", "body": "Up to six seasons from signing, including the current season. At least five if salary is above 25%. Raises or cuts up to 8%. Second-rounders and undrafted players coming off rookie deals use Veteran Extension rules instead."}
+  ],
+  "analogy": "Like renewing a lease early: lock in a price now, with a clause that bumps the rent if you win an award this year.",
+  "numbers": [
+    ["25% of cap", "$41,240,250", "2026-27"],
+    ["30% of cap", "$49,488,300", "2026-27"],
+    ["Max length", "6 seasons incl. current", "rule"],
+    ["Raises", "Up to 8%", "rule"]
+  ],
+  "example": "Evan Mobley (2024) signed for 25% of the cap rising to 30% if he won DPOY. He did. Year 1 was fixed at $46,394,100 on July 1, 2025, so each 8% raise is $3,711,528. Trae Young made All-NBA only in year 4, so his conditional deal jumped to 30%. Luka Doncic made All-NBA in years 2 and 3, so he got 30% with no conditions.",
+  "agentAngle": "If your client might make All-NBA or DPOY in year 4, insist on conditional language, even tiered steps. If the team won't go near his value, skipping the extension leads to RFA, where offer sheets can set the price.",
+  "myth": ["A player can sign a rookie scale extension any time during his fourth season.", "The window closes at 6:00 PM ET the day before the regular season starts."],
+  "keys": [
+    "Eligible after both options are picked up; window closes the day before the season.",
+    "25% of cap, or 30% with Higher Max Criteria; 30% can be conditional on year 4.",
+    "Up to 6 seasons; at least 5 if above 25%; 8% raises."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A first-rounder doesn't extend before the regular season starts. Next summer he's:", "o": ["A UFA", "An RFA", "Locked into a 5th rookie year", "Ineligible to sign elsewhere"], "a": 1, "w": "Players who don't extend by the season's start become RFAs (Mathurin and Ivey)."},
+    {"type": "tf", "q": "A rookie scale extension above 25% of the cap can be 4 seasons long.", "o": ["True", "False"], "a": 1, "w": "Above 25%, the minimum length is five seasons."},
+    {"type": "mcq", "q": "Ja Morant made All-NBA in year 3 but not year 4. His conditional extension started at:", "o": ["35%", "30%", "27.5%", "25%"], "a": 3, "w": "cbaguide notes his starting salary stayed at 25% because he didn't meet the criteria in year 4."},
+    {"type": "tf", "q": "Conditional language can use tiers, like 27.5% for Second Team All-NBA and 30% for First Team.", "o": ["True", "False"], "a": 0, "w": "cbaguide gives exactly this tiered example."},
+    {"type": "mcq", "q": "Who uses Veteran Extension rules instead of rookie scale extension rules?", "o": ["Second-rounders coming off rookie deals", "Lottery picks", "Players who made All-NBA", "First-rounders with both options exercised"], "a": 0, "w": "Rookie scale extension rules cover first-rounders only."}
+  ],
+  "cloze": {"s": "A rookie scale extension can be up to ___% of the cap if Higher Max Criteria are met.", "a": ["30"]},
+  "flash": [
+    {"front": "Rookie extension window", "back": "12:01 PM ET last day of Moratorium to 6:00 PM ET day before regular season, in year 4."},
+    {"front": "Higher Max Criteria", "back": "All-NBA or DPOY last season or 2 of last 3, or MVP in 1 of last 3."},
+    {"front": "Rookie extension length", "back": "Max 6 seasons incl. current; min 5 if salary above 25% of cap."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client is entering year 4 of his rookie deal. He made Third Team All-NBA in year 3, nothing before. His team offers an extension at 25% of the cap rising to 30% if he makes All-NBA in year 4. He doesn't make All-NBA in year 4.",
+    "q": "What does his extension start at?",
+    "o": ["30%, because he made All-NBA in year 3", "27.5%, splitting the difference", "25%, because the condition wasn't met in year 4", "35%, the next tier up"],
+    "a": 2,
+    "w": "This is the Ja Morant case. The condition required meeting criteria in year 4. One All-NBA in year 3 alone isn't 2 of the last 3 seasons, so he stays at 25%."
+  },
+  "related": ["rookie-scale-contracts", "maximum-salary", "games-played-requirement", "rfa-who-and-process", "max-qo-and-two-way-qo", "designated-veteran-supermax"]
+}

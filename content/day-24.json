@@ -1,0 +1,60 @@
+{
+  "id": "exhibit-10",
+  "day": 24,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Exhibit 10 Deals",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "An Exhibit 10 can be worth up to $91,000 to a camp player, even if he's cut. Know how he earns it.",
+  "tldr": "An Exhibit 10 is a one-year minimum deal that can become a Two-Way or pay a G League bonus.",
+  "chunks": [
+    {"h": "The basics", "body": "An Exhibit 10 is a Standard contract the team can convert to a Two-Way. It must be one season at the minimum salary. The only bonus allowed is the Exhibit 10 Bonus. A team can hold at most six at once. Conversion must happen before the first day of the regular season."},
+    {"h": "The bonus", "body": "The Exhibit 10 Bonus can be $5,000 to $91,000 in 2026-27. It rises with the cap and doesn't count toward Team Salary. To earn it, your client must be waived before the season, sign with the team's G League affiliate, report on time, and give 60 consecutive days of service. Injury doesn't stop the clock."},
+    {"h": "If he's converted", "body": "Conversion to a Two-Way rescinds the bonus. It triggers Conversion Protection instead ($5,000 to $91,000). If the deal has both, the two amounts must match."},
+    {"h": "Returning Rights trap", "body": "If a different team's affiliate holds your client's Returning Rights (he played there last season), they beat the camp team's Affiliate Rights. If that other team signs him, he loses the bonus. The contract must warn him."}
+  ],
+  "analogy": "An Exhibit 10 is a tryout with a parachute: make the team, get a Two-Way; get cut, the parachute pays if you land at the right G League club.",
+  "numbers": [
+    ["Exhibit 10 Bonus (max)", "$91,000", "2026-27"],
+    ["Exhibit 10 Bonus (min)", "$5,000", "rule"],
+    ["Max Exhibit 10s per team", "6", "rule"],
+    ["G League service to earn bonus", "60 consecutive days", "rule"]
+  ],
+  "example": "Your client signs a 2026-27 Exhibit 10 with the max $91,000 bonus. He's waived in camp, signs with the team's G League affiliate, and reports on time. After 60 straight days, he earns $91,000, with no Team Salary hit to the team. In 2025-26, Olivier Sarr's Exhibit 10 carried an $85,300 bonus, that season's max.",
+  "agentAngle": "Always ask for the max bonus. It costs the team no Team Salary. Before signing, check whether another affiliate holds your client's Returning Rights. If so, the bonus may be unreachable, so weigh competing camp offers on that basis.",
+  "myth": ["An Exhibit 10 bonus is paid as soon as the player is cut in camp.", "He must also sign with the team's affiliate, report on time and give 60 consecutive days of G League service."],
+  "keys": [
+    "Exhibit 10 = one-season minimum Standard deal convertible to a Two-Way before the season; max six per team.",
+    "Bonus is $5,000-$91,000 (2026-27), outside Team Salary, earned via waiver + affiliate signing + reporting + 60 days.",
+    "Converting rescinds the bonus and triggers Conversion Protection; another affiliate's Returning Rights cost him the bonus."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the maximum Exhibit 10 Bonus in 2026-27?", "o": ["$85,300", "$50,000", "$91,000", "$678,882"], "a": 2, "w": "The amounts table lists $91,000 for 2026-27. $85,300 was the 2025-26 max."},
+    {"type": "tf", "q": "The Exhibit 10 Bonus counts toward Team Salary.", "o": ["True", "False"], "a": 1, "w": "The Exhibit 10 Bonus doesn't count toward Team Salary."},
+    {"type": "mcq", "q": "How long must the player serve with the affiliate to earn the bonus?", "o": ["30 days", "60 consecutive days", "The full G League season", "10 games"], "a": 1, "w": "He must provide 60 consecutive days of service. Injury doesn't stop the clock."},
+    {"type": "mcq", "q": "What happens to the bonus if the team converts the Exhibit 10 to a Two-Way?", "o": ["It's rescinded and Conversion Protection kicks in", "It's paid immediately", "It doubles", "It becomes a signing bonus"], "a": 0, "w": "Conversion rescinds the Exhibit 10 Bonus and triggers Conversion Protection."},
+    {"type": "tf", "q": "A team can carry up to six Exhibit 10 contracts at one time.", "o": ["True", "False"], "a": 0, "w": "No more than six Exhibit 10 contracts at one time."}
+  ],
+  "cloze": {"s": "An Exhibit 10 must be converted to a Two-Way before the first day of the ___ season.", "a": ["regular"]},
+  "flash": [
+    {"front": "Exhibit 10 required terms", "back": "One season, minimum salary, no bonus except the Exhibit 10 Bonus, no protection except Conversion Protection."},
+    {"front": "Conversion Protection", "back": "$5,000-$91,000 (2026-27). Triggers if the deal isn't terminated by season start, or it's converted to a Two-Way."},
+    {"front": "Returning Rights", "back": "Held by the team whose affiliate he played for last season. They beat Affiliate Rights and can cost him the Exhibit 10 Bonus."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the steps your client must complete to earn his Exhibit 10 Bonus in order.",
+    "steps": [
+      "Sign an Exhibit 10 contract with the NBA team",
+      "Get waived before the regular season",
+      "Sign with the team's G League affiliate before the affiliate-player deadline",
+      "Get assigned to the affiliate and report on time",
+      "Complete 60 consecutive days of service"
+    ]
+  },
+  "related": ["two-way-contracts", "two-way-conversion", "exhibit-9-and-summer", "minimum-salary"]
+}

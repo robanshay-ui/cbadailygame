@@ -1,0 +1,56 @@
+{
+  "id": "non-bird-rights",
+  "day": 38,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "Non-Bird Rights",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/contractanatomy/terms/salary/"
+  ],
+  "hook": "Non-Bird rights are the smallest Bird tool. Knowing its 120% ceiling stops you over-asking a capped team.",
+  "tldr": "After one season: start up to the greater of 120% of prior salary or the minimum, 4 years, 5% raises.",
+  "chunks": [
+    {"h": "Non-Bird terms", "body": "Non-Bird (Non-Qualifying Veteran Free Agent) needs 1 season and a completed contract. The starting salary can be up to the greater of 120% of prior salary and bonuses, or the minimum salary. Up to 4 years. Raises up to 5% of year 1."},
+    {"h": "All three side by side", "body": "Full Bird: 3+ seasons, up to max, 5 years, 8%. Early Bird: 2 seasons, greater of 175% or 105% of average salary, 2-4 years, 8%. Non-Bird: 1 season, greater of 120% or minimum, up to 4 years, 5%."},
+    {"h": "When it matters", "body": "Non-Bird is mostly for role players and minimum guys. A client who outplayed a cheap deal after one season can't get a big raise this way. His team needs cap space or another exception to pay more than 120%."}
+  ],
+  "analogy": "Non-Bird is a cost-of-living raise: your old employer can bump you 20%, but a real promotion needs a different budget.",
+  "numbers": [
+    ["Seasons required", "1", "rule"],
+    ["Starting salary ceiling", "Greater of 120% prior or minimum", "rule"],
+    ["Max length", "4 years", "rule"],
+    ["Max raise", "5% of year 1", "rule"]
+  ],
+  "example": "Your client earned $8,000,000 on a one-year deal. Non-Bird max start: 120% x $8,000,000 = $9,600,000. Raise: 5% x $9,600,000 = $480,000 per year. Four years: $9,600,000, $10,080,000, $10,560,000, $11,040,000. With Early Bird the start could be $15,235,500; with Full Bird, up to his max.",
+  "agentAngle": "If your client has only Non-Bird rights and wants a big raise, his current team needs cap space or an exception. That often makes a rival team with space the real bidder. Don't waste time demanding 150% from an over-cap team on Non-Bird.",
+  "myth": ["Non-Bird rights let a team give its free agent any raise it wants.", "Non-Bird caps the start at the greater of 120% of prior salary or the minimum, with 5% raises."],
+  "keys": [
+    "Non-Bird: 1 season, start up to the greater of 120% of prior salary or the minimum.",
+    "Up to 4 years with 5% raises (fixed off year 1).",
+    "Full Bird (3, max, 5 yrs, 8%) > Early Bird (2, 175%/105% avg, 2-4 yrs, 8%) > Non-Bird (1, 120%/min, 4 yrs, 5%)."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the Non-Bird starting salary ceiling?", "o": ["Greater of 120% of prior salary or the minimum", "175% of prior salary", "The NTMLE", "The player's max"], "a": 0, "w": "Non-Bird lets the team start at the greater of 120% of prior salary or the minimum."},
+    {"type": "tf", "q": "Non-Bird contracts get 8% raises.", "o": ["True", "False"], "a": 1, "w": "Non-Bird raises are capped at 5%. Only Full and Early Bird get 8%."},
+    {"type": "mcq", "q": "Match the level: 2 seasons, 2-4 years, 8% raises.", "o": ["Full Bird", "Non-Bird", "Early Bird", "Room exception"], "a": 2, "w": "That's Early Bird. Full Bird is 3+ seasons and up to 5 years; Non-Bird is 1 season, 5%."},
+    {"type": "mcq", "q": "Prior salary $5,000,000, Non-Bird. Max starting salary?", "o": ["$5,250,000", "$8,750,000", "$15,235,500", "$6,000,000"], "a": 3, "w": "120% x $5,000,000 = $6,000,000, which beats the minimum."},
+    {"type": "tf", "q": "A Non-Bird deal can run 4 years.", "o": ["True", "False"], "a": 0, "w": "Non-Bird contracts can run up to 4 years."}
+  ],
+  "cloze": {"s": "Non-Bird contracts allow raises of up to ___% per year.", "a": ["5", "five"]},
+  "flash": [
+    {"front": "Non-Bird (technical name)", "back": "Non-Qualifying Veteran Free Agent."},
+    {"front": "Non-Bird terms", "back": "1 season; greater of 120% of prior salary or minimum; up to 4 years; 5% raises."},
+    {"front": "Bird levels by seasons", "back": "1 season = Non-Bird. 2 = Early Bird. 3+ = Full Bird."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client earned $8,000,000. His team re-signs him for 4 years with Non-Bird rights at the highest start and maximum raises. What is his year-3 salary?",
+    "answer": 10560000,
+    "tolerance": 0,
+    "unit": "$",
+    "w": "Start: 120% x $8,000,000 = $9,600,000. Raise: 5% x $9,600,000 = $480,000 (fixed). Year 3 = $9,600,000 + 2 x $480,000 = $10,560,000."
+  },
+  "related": ["full-bird-rights", "early-bird-rights", "bird-clock", "free-agent-cap-holds", "raises-and-length", "minimum-salary"]
+}

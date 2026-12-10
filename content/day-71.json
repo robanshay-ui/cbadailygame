@@ -1,0 +1,162 @@
+{
+  "id": "trade-bonus",
+  "day": 71,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "Trade Kickers",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/trades/tradebonus/",
+    "https://cbaguide.com/contractanatomy/upc/"
+  ],
+  "hook": "A trade kicker pays your client if he's moved, and it can also make him harder to trade. You negotiate both effects.",
+  "tldr": "A trade bonus pays up to 15% of base compensation, once, when the player is traded.",
+  "chunks": [
+    {
+      "h": "What it is",
+      "body": "Exhibit 4 of the UPC lists Trade Payments, often called a trade bonus or trade kicker. Any contract can include one. It's capped at 15% of base compensation. It can be a fixed dollar amount, a percentage of base comp still to be earned, or the lesser of the two."
+    },
+    {
+      "h": "Paid once",
+      "body": "It pays only on the first trade. A second trade triggers nothing. In a sign-and-trade or extend-and-trade, the immediate trade doesn't trigger it; the next trade does. The sending team pays it, but the receiving team adds it to Team Salary and counts it as Incoming Trade Salary."
+    },
+    {
+      "h": "Percentage math",
+      "body": "Start with Total Base Compensation Owed: guaranteed base still owed, excluding option years. Before the season, count 100% of this year. During the season, prorate this year by the share of regular-season days left (cbaguide uses 174 days for 2025-26). After the season, this year counts 0%. Multiply by the percentage. Then spread it like a signing bonus over remaining guaranteed seasons."
+    },
+    {
+      "h": "Limits and changes",
+      "body": "If this season's slice pushes salary past the player's max, it's cut. Donovan Mitchell's $14.6M kicker was cut to $1,685,910. A player can waive part during a trade, but then can't renegotiate for six months. Otherwise the kicker can only be added or changed through an extension."
+    }
+  ],
+  "analogy": "A trade kicker is like a relocation bonus from your employer, except the old boss pays it and the new boss carries it on their books.",
+  "numbers": [
+    [
+      "Trade bonus cap",
+      "15% of base compensation",
+      "rule"
+    ],
+    [
+      "Regular-season days in cbaguide's proration example",
+      "174",
+      "2025-26"
+    ],
+    [
+      "Times it can be paid",
+      "Once",
+      "rule"
+    ],
+    [
+      "Mitchell kicker after max cut",
+      "$1,685,910 (from $14.6M)",
+      "2022-23"
+    ]
+  ],
+  "example": "cbaguide's sample contract: 4 years, $25M a year, 2025-26 through 2028-29. He's traded exactly halfway through 2026-27. Owed: 50% x $25M = $12.5M, plus $25M + $25M = $62.5M. With a 15% kicker: $62.5M x 15% = $9.375M. Spread over the 3 remaining seasons, that's $3.125M added each year.",
+  "agentAngle": "Push for a kicker when your client might be moved. It pays him and makes the move cost the buyer more. But warn him it adds Incoming Trade Salary. Near the aprons, that can block a trade he wants unless he waives part of it.",
+  "myth": [
+    "A trade kicker pays every time the player is traded.",
+    "It pays only once, on the first qualifying trade. A second trade triggers nothing."
+  ],
+  "keys": [
+    "Up to 15% of base comp; fixed, percentage, or the lesser of both; paid once.",
+    "Sending team pays; receiving team counts it in Team Salary and Incoming Trade Salary.",
+    "It's cut if it pushes salary past the max; only an extension can add or change it."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Who pays the trade bonus?",
+      "o": [
+        "The sending team",
+        "The receiving team",
+        "The league",
+        "Split 50/50"
+      ],
+      "a": 0,
+      "w": "The sending team pays it, though the receiving team adds it to Team Salary and Incoming Trade Salary."
+    },
+    {
+      "type": "tf",
+      "q": "Option years count toward Total Base Compensation Owed for a percentage kicker.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Total Base Compensation Owed covers guaranteed base still owed and excludes option years."
+    },
+    {
+      "type": "mcq",
+      "q": "A player in a sign-and-trade has a trade kicker. When does it trigger?",
+      "o": [
+        "On the sign-and-trade itself",
+        "On the next trade after that",
+        "Never",
+        "Only at the deadline"
+      ],
+      "a": 1,
+      "w": "It isn't triggered by the immediate trade after signing. It triggers on a later trade."
+    },
+    {
+      "type": "tf",
+      "q": "A trade bonus counts as Outgoing Trade Salary for the sending team.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "It counts only as Incoming Trade Salary for the receiving team, not as outgoing for the sender."
+    },
+    {
+      "type": "mcq",
+      "q": "A player's 15% kicker would push him over his max salary this season. What happens?",
+      "o": [
+        "The trade is void",
+        "The receiving team pays the excess in tax",
+        "The kicker moves to next season",
+        "The kicker is reduced so salary fits under the max"
+      ],
+      "a": 3,
+      "w": "The current-season bonus is cut to fit, and future slices shrink by the same percentage. Mitchell's fell from $14.6M to $1,685,910."
+    }
+  ],
+  "cloze": {
+    "s": "A trade bonus can't exceed ___ of the player's base compensation.",
+    "a": [
+      "15%",
+      "15 percent",
+      "fifteen percent"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Total Base Compensation Owed",
+      "back": "Guaranteed base comp still owed at the trade date, excluding option years; this season prorated by days left."
+    },
+    {
+      "front": "Waiving part of a kicker in a trade",
+      "back": "Allowed, but the contract then can't be renegotiated for six months from the trade."
+    },
+    {
+      "front": "How a kicker is allocated",
+      "back": "Like a signing bonus, pro rata over the remaining guaranteed seasons."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client has 3 guaranteed seasons left at $20,000,000 each, plus a team option year after that. He's traded before the regular season starts. His trade bonus is 15%. What is the total trade bonus, in millions of dollars?",
+    "answer": 9,
+    "tolerance": 0.01,
+    "unit": "$M",
+    "w": "Before the season, 100% of this year counts. Owed = 3 x $20,000,000 = $60,000,000; the option year is excluded. Bonus = $60,000,000 x 15% = $9,000,000."
+  },
+  "related": [
+    "trade-salary-adjustments",
+    "signing-bonuses",
+    "cash-and-bonus-payments",
+    "extend-and-trade",
+    "no-trade-clauses",
+    "maximum-salary"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "bird-clock",
+  "day": 39,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "The Bird Clock",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "hook": "One trade, waiver or short deal can wipe out your client's Bird rights. Know what resets the clock.",
+  "tldr": "Bird years come from completed contracts; waivers in the latest deal reset them; trades usually carry them.",
+  "chunks": [
+    {"h": "How years build", "body": "Your client must complete a contract with his prior team. Ten-Day contracts don't count. A completed Two-Way contract can. Seasons also count if he changed teams by trade or waiver claim. If he signed with the team in the first season of the stretch, that counts too."},
+    {"h": "What resets it", "body": "If he was waived during his most recent contract, the clock resets. Waived during an earlier contract? The years still count. Renouncing doesn't reset it: if the team re-signs him with room or the minimum, the clock keeps running."},
+    {"h": "Trades and claims", "body": "Bird rights usually travel with a traded player. A waiver claim keeps Full Bird only if made in the first of the three seasons. The trap: a 1-year deal (excluding options) that would earn Early or Full Bird drops to Non-Bird if he's traded. So he gets an automatic no-trade clause."}
+  ],
+  "analogy": "The Bird clock is like a loyalty-points account: points follow you through trades, but getting cut mid-contract can zero the balance.",
+  "numbers": [
+    ["Ten-Day contracts count toward Bird?", "No", "rule"],
+    ["Completed Two-Way can count toward Bird?", "Yes", "rule"],
+    ["Waiver claim keeps Full Bird if made in", "First of three seasons", "rule"]
+  ],
+  "example": "Year 1: your client signs, is waived mid-season, and goes unsigned. Year 2: he re-signs with that team, is waived again. Year 3: he plays G League until February, then signs a Rest-of-Season deal with the team and completes it. Result: Full Bird. His latest contract was completed, so the earlier waivers don't reset the clock.",
+  "agentAngle": "Before a client signs a one-year deal that would earn Bird rights, decide whether to keep or waive the automatic no-trade clause. Keeping it protects his Bird rights. Cam Thomas took his $5.9M qualifying offer in 2025 rather than waive it for a bigger 1-year deal. Waiving it can be worth more money.",
+  "myth": ["Renouncing a player resets his Bird clock to zero.", "Renouncing doesn't reset the clock; it keeps running if the team re-signs him with room or the minimum."],
+  "keys": [
+    "Bird years come from completed contracts with the team; Ten-Days don't count, Two-Ways can.",
+    "Only a waiver during the most recent contract resets the clock; renouncing doesn't.",
+    "Bird rights usually travel in trades, but a traded 1-year deal that would earn Early/Full Bird drops to Non-Bird, hence the automatic no-trade clause."
+  ],
+  "quiz": [
+    {"type": "tf", "q": "A completed Two-Way contract can satisfy the completed-contract requirement for Bird rights.", "o": ["True", "False"], "a": 0, "w": "cbaguide excludes 10-Day contracts but says a completed contract can include a Two-Way."},
+    {"type": "mcq", "q": "Which event resets the Bird clock?", "o": ["Being traded", "Being renounced", "Being waived during his most recent contract", "Signing a Two-Way"], "a": 2, "w": "Only a waiver during the most recent contract resets it. Trades carry rights; renouncing doesn't reset."},
+    {"type": "mcq", "q": "When does a waiver claim preserve Full Bird rights?", "o": ["Any time", "Only if made in the first of the three seasons", "Only in the third season", "Never"], "a": 1, "w": "To keep Full Bird after a waiver claim, he must be claimed during the first of the three counted seasons."},
+    {"type": "tf", "q": "A player on a 1-year deal that would give his team Early Bird rights has an automatic no-trade clause.", "o": ["True", "False"], "a": 0, "w": "Because a trade would drop him to Non-Bird, he gets an automatic no-trade clause he can waive."},
+    {"type": "mcq", "q": "Indiana re-signed Pascal Siakam at the max in 2024 after trading for him. Why could they go over the cap?", "o": ["They used the MLE", "Full Bird rights travel with a traded player", "They had cap space", "Siakam signed a Two-Way"], "a": 1, "w": "Toronto's Full Bird rights transferred to Indiana in the trade."}
+  ],
+  "cloze": {"s": "A ___ contract does not count toward Bird rights, but a Two-Way can.", "a": ["Ten-Day", "10-Day", "ten day"]},
+  "flash": [
+    {"front": "Bird clock reset", "back": "Only if the player was waived during his most recent contract."},
+    {"front": "Bird rights in trades", "back": "Usually transfer to the acquiring team, except a 1-year deal (excluding option years) that would earn Early/Full Bird."},
+    {"front": "Automatic no-trade clause", "back": "On 1-year deals that would earn Early/Full Bird. Player can waive it; exercising an option can remove it."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client is on his second straight season with his team on a 1-year deal, no option. When it ends, his team would hold Early Bird rights. At the deadline, the team asks him to waive his no-trade clause so it can trade him to a contender.",
+    "q": "What happens to his Bird rights if he waives it and is traded?",
+    "o": ["The contender gets Early Bird rights", "The contender gets Full Bird rights", "His rights drop to Non-Bird with the new team", "Nothing; trades never affect Bird rights"],
+    "a": 2,
+    "w": "A 1-year deal that would earn Early or Full Bird resets to Non-Bird if traded. That's why the automatic no-trade clause exists."
+  },
+  "related": ["full-bird-rights", "early-bird-rights", "non-bird-rights", "other-holds-and-renouncing", "no-trade-clauses", "ten-day-and-rest-of-season"]
+}

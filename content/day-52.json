@@ -1,0 +1,192 @@
+{
+  "id": "max-qo-and-two-way-qo",
+  "day": 52,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "Max QO and Two-Way QOs",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/",
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "A Max QO can hand your star client a five-year max he can simply sign. Two-Way clients get their own QO rules.",
+  "tldr": "A Max QO is a 5-year, fully protected max with 8% raises. Two-Way QOs are minimum or Two-Way deals.",
+  "chunks": [
+    {
+      "h": "Maximum QO",
+      "body": "A team can make it to a rookie-scale finisher alongside his regular QO. Salary: his max, all Base Compensation, no bonuses. Terms: 5 seasons, 8% raises, full protection for skill, injury and illness, no options or ETOs. He can accept either QO."
+    },
+    {
+      "h": "Max QO strings",
+      "body": "The team can withdraw the Max QO only if it also withdraws the regular QO. It also changes offer sheets: if a Max QO was made, any offer sheet must run at least 3 seasons, excluding options, instead of 2."
+    },
+    {
+      "h": "Two-Way QOs",
+      "body": "After a 2-year Two-Way, or two straight seasons on a Two-Way with the same team: a minimum-salary deal with protection set at $102,000 in 2025-26, rising with the cap. Other Two-Ways: the Two-Way salary with max Two-Way protection, unless he's no longer Two-Way eligible."
+    }
+  ],
+  "analogy": "The Max QO is like a landlord offering a five-year lease at top rent: if you sign it, the deal is done.",
+  "numbers": [
+    [
+      "Max QO length / raises",
+      "5 seasons / 8%",
+      "rule"
+    ],
+    [
+      "Max salary, 0-6 YOS (25%)",
+      "$41,240,250",
+      "2026-27"
+    ],
+    [
+      "Two-Way QO protection (2-year)",
+      "$102,000",
+      "2025-26"
+    ],
+    [
+      "Two-Way salary",
+      "$678,882",
+      "2026-27"
+    ],
+    [
+      "Offer sheet min length if Max QO made",
+      "3 seasons",
+      "rule"
+    ]
+  ],
+  "example": "Say your client's max is 25% of the 2026-27 cap: $41,240,250. The 8% raise is fixed off Year 1: $3,299,220. Years: $41,240,250, $44,539,470, $47,838,690, $51,137,910, $54,437,130. Five-year total: $239,193,450, fully protected.",
+  "agentAngle": "If your client gets a Max QO, he can lock in five max years himself. For a Two-Way client, know which QO applies: a minimum deal with set protection, or another Two-Way. That shapes whether testing the market is worth it.",
+  "myth": [
+    "A team can quietly pull a Max QO while keeping its regular QO in place.",
+    "The Max QO can only be withdrawn if the regular QO is withdrawn too."
+  ],
+  "keys": [
+    "Max QO: max salary as Base Comp, 5 years, 8% raises, fully protected, no options/ETOs.",
+    "The player can accept either QO; Max QO withdrawal requires withdrawing both.",
+    "Two-Way QOs: minimum deal with set protection after 2 Two-Way years; otherwise a Two-Way deal."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "How long is a Maximum QO?",
+      "o": [
+        "1 season",
+        "4 seasons",
+        "5 seasons",
+        "6 seasons"
+      ],
+      "a": 2,
+      "w": "The Max QO must be exactly 5 seasons."
+    },
+    {
+      "type": "tf",
+      "q": "A Max QO can include a player option in the final season.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "No options or ETOs are allowed in a Max QO."
+    },
+    {
+      "type": "mcq",
+      "q": "If a Max QO was made, an offer sheet must run at least:",
+      "o": [
+        "3 seasons, excluding options",
+        "2 seasons",
+        "4 seasons",
+        "5 seasons"
+      ],
+      "a": 0,
+      "w": "Offer sheets need 2 seasons normally, 3 if a Max QO was made."
+    },
+    {
+      "type": "tf",
+      "q": "When a team makes a Max QO, the player can still choose the regular QO instead.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "The player may accept either the Max QO or the standard QO."
+    },
+    {
+      "type": "mcq",
+      "q": "A player finished two straight Two-Way seasons with the same team. His QO is:",
+      "o": [
+        "Another Two-Way at the Two-Way salary",
+        "A Max QO",
+        "A rookie scale deal",
+        "A minimum-salary deal with set protection"
+      ],
+      "a": 3,
+      "w": "After two straight Two-Way seasons with the same team, the QO is a minimum deal with protection ($102,000 in 2025-26)."
+    }
+  ],
+  "cloze": {
+    "s": "A Maximum QO carries annual raises of ___%.",
+    "a": [
+      "8"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Max QO terms",
+      "back": "Max salary as Base Comp, no bonuses, 5 years, 8% raises, full protection, no options/ETOs."
+    },
+    {
+      "front": "Max QO withdrawal",
+      "back": "Only allowed if the regular QO is withdrawn too."
+    },
+    {
+      "front": "2-year Two-Way QO",
+      "back": "Minimum-salary deal; protection $102,000 in 2025-26, rising with the cap."
+    }
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Sort each term into the QO it describes.",
+    "buckets": [
+      "Standard QO",
+      "Maximum QO",
+      "Two-Way QO"
+    ],
+    "items": [
+      {
+        "t": "1 season, fully protected",
+        "b": 0
+      },
+      {
+        "t": "Amount built from the Starter Criteria table",
+        "b": 0
+      },
+      {
+        "t": "5 seasons with 8% raises",
+        "b": 1
+      },
+      {
+        "t": "Max salary as Base Compensation, no bonuses",
+        "b": 1
+      },
+      {
+        "t": "No options or ETOs allowed",
+        "b": 1
+      },
+      {
+        "t": "Minimum salary with $102,000 protection (2025-26)",
+        "b": 2
+      },
+      {
+        "t": "Two-Way salary with max Two-Way protection",
+        "b": 2
+      }
+    ]
+  },
+  "related": [
+    "qualifying-offers",
+    "two-way-contracts",
+    "offer-sheets",
+    "maximum-salary",
+    "rookie-scale-extensions"
+  ]
+}

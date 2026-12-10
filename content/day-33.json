@@ -1,0 +1,165 @@
+{
+  "id": "rookie-scale-contracts",
+  "day": 33,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "First-Round Rookie Scale",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/draftpicks/"
+  ],
+  "hook": "Rookie Scale deals are mostly fixed. Your edge is the 80-120% band and knowing where the options lead.",
+  "tldr": "First-rounders sign four-year scale deals: two guaranteed years, then two team options.",
+  "chunks": [
+    {
+      "h": "Structure",
+      "body": "Every first-rounder signs a 4-year Rookie Scale contract. Years 1 and 2 are guaranteed; the deal must protect 80% of the scale amount in those years. Years 3 and 4 are team options. Each must be exercised by October 31 of the season before the option year."
+    },
+    {
+      "h": "Pay band",
+      "body": "Pay is tied to the draft slot's Rookie Scale Amount. Base Compensation must be at least 80%. Salary plus unlikely bonuses can go up to 120%. Teams usually pay 120%. No signing bonus (except the EIPPA) and no loans. If signed after January 10, salary is prorated daily from January 10."
+    },
+    {
+      "h": "Where it leads",
+      "body": "Both options exercised: your client becomes a restricted free agent before year 5 (unless he signs an extension first). Either option declined: he becomes an unrestricted free agent. His old team can still re-sign him over the cap, but his starting salary is limited to the declined option amount."
+    }
+  ],
+  "analogy": "A Rookie Scale deal is like a union pay grade: your slot sets the range, and the only bargaining is where you land between 80% and 120%.",
+  "numbers": [
+    [
+      "Contract length",
+      "4 years",
+      "rule"
+    ],
+    [
+      "Pay band",
+      "80%-120% of scale amount",
+      "rule"
+    ],
+    [
+      "Protection in years 1-2",
+      "80% of scale amount",
+      "rule"
+    ],
+    [
+      "Team option deadline",
+      "October 31 of prior season",
+      "rule"
+    ],
+    [
+      "Late-signing proration starts",
+      "January 10",
+      "rule"
+    ]
+  ],
+  "example": "In 2024 the Knicks signed Pacome Dadiet at 80% of his scale amount instead of the usual 120%. Later that offseason they traded for Karl-Anthony Towns and needed every dollar to stay under the First Apron. The 80% deal saved over $900,000. Your client's slot sets the scale; the team picks where in the band he lands.",
+  "agentAngle": "Expect 120% and ask why if the team offers less. Dadiet's 80% deal shows teams will squeeze rookies for apron room. Watch the October 31 option deadlines; a declined option makes your client a UFA earlier, but caps what his old team can pay.",
+  "myth": [
+    "Rookie Scale contracts are fully guaranteed for four years.",
+    "Only years 1 and 2 are guaranteed. Years 3 and 4 are team options due by October 31 of the prior season."
+  ],
+  "keys": [
+    "Four years: years 1-2 guaranteed (80% protection minimum), years 3-4 team options due October 31 of the prior season.",
+    "Pay is 80%-120% of the slot's scale amount; teams usually pay 120%; no signing bonus (except EIPPA) or loans.",
+    "Both options exercised leads to RFA; a declined option makes him a UFA whose old team can pay no more than the declined option."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "By when must a team exercise a Rookie Scale team option?",
+      "o": [
+        "June 29 before the option year",
+        "October 31 of the season before the option year",
+        "The trade deadline",
+        "July 1 of the option year"
+      ],
+      "a": 1,
+      "w": "Each option must be exercised by October 31 of the season before the option year."
+    },
+    {
+      "type": "tf",
+      "q": "A Rookie Scale deal can pay 130% of the scale amount if the team agrees.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Salary and unlikely bonuses are capped at 120% of the scale amount."
+    },
+    {
+      "type": "mcq",
+      "q": "A team declines your client's year-4 option. What's his status?",
+      "o": [
+        "Unrestricted free agent; old team limited to the declined option amount",
+        "Restricted free agent",
+        "His deal converts to a Two-Way",
+        "He's waived"
+      ],
+      "a": 0,
+      "w": "A declined option makes him a UFA. His old team can re-sign him over the cap, but his starting salary is limited to the declined option."
+    },
+    {
+      "type": "mcq",
+      "q": "What can a Rookie Scale contract include?",
+      "o": [
+        "A signing bonus up to 10%",
+        "A loan",
+        "A more favorable payment schedule",
+        "A player option in year 4"
+      ],
+      "a": 2,
+      "w": "No signing bonus (except EIPPA) or loans, but a more favorable payment schedule is allowed."
+    },
+    {
+      "type": "tf",
+      "q": "If a first-rounder signs after January 10, his salary is prorated.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Salary is prorated daily from January 10 if he signs after that date."
+    }
+  ],
+  "cloze": {
+    "s": "Rookie Scale Base Compensation must be at least ___% of the slot's scale amount.",
+    "a": [
+      "80"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Rookie Scale pay band",
+      "back": "80% to 120% of the draft slot's Rookie Scale Amount. 120% is common."
+    },
+    {
+      "front": "Both options exercised",
+      "back": "Player becomes a restricted free agent entering year 5, unless he signs a rookie extension first."
+    },
+    {
+      "front": "Dadiet example",
+      "back": "Knicks paid 80% in 2024 to save over $900,000 and stay under the First Apron after the Towns trade."
+    }
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client is in year 3 of his Rookie Scale deal. It's late October. His team says it will decline his year-4 option. Another team has told you it values him highly. His current team says it still wants to 're-sign him for big money' next summer.",
+    "q": "What should you tell your client?",
+    "o": [
+      "He'll be a restricted free agent next summer",
+      "He'll be a UFA next summer, and his current team can only offer a starting salary up to the declined option amount",
+      "His current team can't re-sign him at all",
+      "The declined option is still guaranteed"
+    ],
+    "a": 1,
+    "w": "A declined Rookie Scale option makes him a UFA. His prior team can still re-sign him over the cap, but his starting salary is limited to the declined option, so 'big money' from them is capped."
+  },
+  "related": [
+    "draft-rights-tender",
+    "options-and-etos",
+    "international-buyouts",
+    "second-round-and-undrafted",
+    "rookie-scale-extensions",
+    "free-agent-cap-holds"
+  ]
+}

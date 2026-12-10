@@ -1,0 +1,111 @@
+{
+  "id": "likely-vs-unlikely",
+  "day": 18,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "title": "Likely vs Unlikely Bonuses",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/",
+    "https://cbaguide.com/thresholds/apron/",
+    "https://cbaguide.com/thresholds/luxurytax/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "Labeling a bonus Unlikely can keep it off a team's cap number. That label can be what makes your client's deal fit.",
+  "tldr": "Likely = achieved last season. Likely counts in Team Salary; Unlikely doesn't, but counts for Aprons, the max, and Tax if earned.",
+  "chunks": [
+    {
+      "h": "The test",
+      "body": "A bonus is Likely if the team or player achieved it in the prior Salary Cap Year. Otherwise it's Unlikely. With no prior season, the NBPA and League try to agree; if not, an Expert decides."
+    },
+    {
+      "h": "Appeals",
+      "body": "A Basketball Expert judges the bonus as of signing. To make it Likely, the League must show it's more likely than not to be earned. To make it Unlikely, the NBPA must show it's very likely not to be earned. The ruling is final. While pending, the full bonus counts in Team Salary."
+    },
+    {
+      "h": "Where each counts",
+      "body": "Team Salary: Likely yes, Unlikely no. Apron Team Salary: adds Unlikely. Max salary: Salary plus Unlikely. Tax: earned Unlikely bonuses are added; unearned Likely bonuses are removed."
+    },
+    {
+      "h": "Limits and trades",
+      "body": "In an original contract, Unlikely Bonuses can't exceed 15% of Regular Salary. They also can't be used if they'd push the team past its Room. After a trade, team bonuses are re-tested for the new team. Dinwiddie's Dallas playoff bonuses were Likely; after the trade to Brooklyn, a first-round loser, they became Unlikely."
+    }
+  ],
+  "analogy": "Likely vs Unlikely is last year's report card. If you already got the A, the A is 'likely' and gets counted now.",
+  "numbers": [
+    ["Unlikely Bonus cap (original contract)", "15% of Regular Salary", "rule"],
+    ["League's burden to prove Likely", "More likely than not", "rule"],
+    ["NBPA's burden to prove Unlikely", "Very likely not earned", "rule"]
+  ],
+  "example": "Regular Salary $10,000,000, plus a $1,000,000 Likely and a $1,500,000 Unlikely bonus. Unlikely cap: 15% x $10M = $1.5M, so it fits. Team Salary: $10M + $1M = $11,000,000. Apron Salary adds Unlikely: $12,500,000. He misses the Likely bonus but earns the Unlikely one. Tax: $10M + $1.5M = $11,500,000.",
+  "agentAngle": "For a team near the Cap, frame upside as Unlikely Bonuses: they don't hit Team Salary. For a team near an Apron, that trick doesn't work, since Apron Salary counts them. Re-check team bonuses if your client gets traded.",
+  "myth": [
+    "Unlikely Bonuses never count for anything until they're earned.",
+    "They don't count in Team Salary, but they're added to Apron Salary and the max calculation right away."
+  ],
+  "keys": [
+    "Likely = achieved in the prior season; otherwise Unlikely.",
+    "Likely counts in Team Salary; Unlikely counts for Aprons and the max; Tax uses what's actually earned.",
+    "Unlikely capped at 15% of Regular Salary; team bonuses re-tested after a trade."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Your client shot 41% from three last season. His new bonus pays for 40%+. What is it?",
+      "o": ["Unlikely", "Likely", "Decided by the team", "Not allowed"],
+      "a": 1,
+      "w": "He achieved it in the prior season, so it's Likely."
+    },
+    {
+      "type": "tf",
+      "q": "Unlikely Bonuses are added when calculating Apron Team Salary.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Apron Team Salary adds Unlikely Bonuses, which Team Salary leaves out."
+    },
+    {
+      "type": "mcq",
+      "q": "What must the NBPA show to have a bonus ruled Unlikely?",
+      "o": ["It's more likely than not to be earned", "It wasn't earned last season", "It's very likely not to be earned", "The team agrees"],
+      "a": 2,
+      "w": "The NBPA must show it's very likely not to be earned. The League's Likely standard is 'more likely than not.'"
+    },
+    {
+      "type": "mcq",
+      "q": "A player misses a Likely bonus. How is it treated in Tax Salary?",
+      "o": ["It's still counted", "It's doubled", "It counts at 50%", "It's removed"],
+      "a": 3,
+      "w": "Tax Salary removes Likely Bonuses that weren't earned."
+    },
+    {
+      "type": "tf",
+      "q": "After a trade, a player's team-performance bonuses keep the same Likely/Unlikely label as before.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Team bonuses are reassessed for the new team, as in Dinwiddie's move from Dallas to Brooklyn."
+    }
+  ],
+  "cloze": {
+    "s": "In an original contract, Unlikely Bonuses can't exceed ___% of Regular Salary.",
+    "a": ["15", "15%", "fifteen"]
+  },
+  "flash": [
+    {"front": "Likely Bonus", "back": "A bonus the team or player achieved in the prior Salary Cap Year."},
+    {"front": "Pending appeal: how much counts?", "back": "The full bonus counts toward Team Salary while the appeal is pending."},
+    {"front": "Room limit on Unlikely Bonuses", "back": "Can't be included if Salary plus all roster Unlikely Bonuses would exceed the team's Room."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Classify each bonus at signing as Likely or Unlikely.",
+    "buckets": ["Likely", "Unlikely"],
+    "items": [
+      {"t": "40%+ 3PT bonus; he shot 41% last season", "b": 0},
+      {"t": "All-NBA bonus; he has never made All-NBA", "b": 1},
+      {"t": "Team wins 50 games; it won 48 last season", "b": 1},
+      {"t": "Team reaches Round 2; it made the Conference Finals last season", "b": 0},
+      {"t": "Dinwiddie's Conference Finals bonus after his trade to first-round loser Brooklyn", "b": 1},
+      {"t": "McDaniels' All-Defense bonus for 2024-25, after he made All-Defense in 2023-24", "b": 0}
+    ]
+  },
+  "related": ["incentive-basics", "which-salary-counts", "maximum-salary", "apron-team-salary", "luxury-tax", "trade-basics"]
+}

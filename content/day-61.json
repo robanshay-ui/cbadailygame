@@ -1,0 +1,62 @@
+{
+  "id": "games-played-requirement",
+  "day": 61,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "The 65-Game Rule",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/governance/conduct/",
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/"
+  ],
+  "hook": "Awards drive higher max and supermax pay. If your client misses 65 games, he can't win them, and that can cost him tens of millions.",
+  "tldr": "MVP, DPOY, All-NBA, All-Defensive and MIP need 65 games of 20+ minutes, with narrow exceptions.",
+  "chunks": [
+    {"h": "Which awards", "body": "MVP, DPOY, All-NBA, All-Defensive and Most Improved Player. Miss the threshold and he can't win them. These honors feed Higher Max Criteria, so they can raise his max salary."},
+    {"h": "What counts", "body": "65 regular season games. Or: 62 games, a season-ending injury, and 85% of games played before it. A game counts at 20+ minutes. Up to 2 games at 15+ minutes also count. In-Season Tournament games count, including the Finals game."},
+    {"h": "Season-ending injury", "body": "A doctor picked jointly by the league and NBPA must find he's substantially more likely than not out through May 31."},
+    {"h": "Two escape valves", "body": "Award Eligibility Grievance: prove by clear and convincing evidence the team willfully limited his games to block eligibility. Only for players who could hit a Higher Max criterion. Extraordinary Circumstances Challenge: prove circumstances made playing impracticable and exclusion would be unjust. He can't use both in one season."}
+  ],
+  "analogy": "Like a perfect-attendance rule for honor roll: great grades don't count if you missed too many days.",
+  "numbers": [
+    ["Games needed", "65", "rule"],
+    ["Injury alternative", "62 games + 85% before injury", "rule"],
+    ["Minutes for a game to count", "20+ (up to 2 games at 15+)", "rule"],
+    ["Injury standard: out through", "May 31", "rule"]
+  ],
+  "example": "Your client logs 20+ minutes in 63 games. He also has three games of 16-18 minutes. Only two 15+ minute games can count: 63 + 2 = 65. He's eligible. Had he played just 62 games of 20+ minutes plus those three, he'd reach only 64 and be ineligible, unless an exception applies.",
+  "agentAngle": "Track your client's countable games all season, especially in a contract year with a possible supermax or higher max. If a team seems to be sitting him to block eligibility, the grievance clock is short: file within 2 days of falling out of reach.",
+  "myth": ["Any appearance in a game counts toward the 65.", "Only games of 20+ minutes count, plus at most 2 games of 15+ minutes."],
+  "keys": [
+    "65 games for MVP, DPOY, All-NBA, All-Defensive, MIP (or 62 + season-ending injury + 85%).",
+    "A game counts at 20+ minutes; up to 2 at 15+. In-Season Tournament games count.",
+    "Escape valves: Award Eligibility Grievance or Extraordinary Circumstances Challenge, not both."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "Which award is NOT covered by the games-played rule?", "o": ["MVP", "All-Defensive", "Sixth Man of the Year", "Most Improved Player"], "a": 2, "w": "The five covered honors are MVP, DPOY, All-NBA, All-Defensive and MIP."},
+    {"type": "tf", "q": "In-Season Tournament games count toward the 65.", "o": ["True", "False"], "a": 0, "w": "All In-Season Tournament games count, including the extra Finals game."},
+    {"type": "mcq", "q": "What standard of proof applies to an Award Eligibility Grievance?", "o": ["Preponderance of evidence", "Beyond a reasonable doubt", "No proof needed", "Clear and convincing evidence"], "a": 3, "w": "The player must show willful limiting by clear and convincing evidence."},
+    {"type": "tf", "q": "A player can file both an Award Eligibility Grievance and an Extraordinary Circumstances Challenge in the same season.", "o": ["True", "False"], "a": 1, "w": "He can't use both routes in the same season."},
+    {"type": "mcq", "q": "The injury alternative requires a season-ending injury plus:", "o": ["62 games and 85% of games before the injury", "60 games and 75% before the injury", "65 games of 15+ minutes", "50 games and a doctor's note"], "a": 0, "w": "At least 62 games, and 85% of the games played before the injury."}
+  ],
+  "cloze": {"s": "A game counts toward the threshold if the player logs ___ or more minutes.", "a": ["20", "twenty"]},
+  "flash": [
+    {"front": "65-game awards", "back": "MVP, DPOY, All-NBA, All-Defensive, Most Improved Player."},
+    {"front": "Near-miss games", "back": "Up to 2 games of 15+ minutes count as played."},
+    {"front": "Award Eligibility Grievance", "back": "Team willfully limited games to block eligibility; clear and convincing evidence; System Arbitrator."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client finishes the season with 61 games of 20+ minutes and 4 games of 15-19 minutes. He had no season-ending injury and no unusual circumstances.",
+    "q": "Is he eligible for All-NBA?",
+    "o": [
+      "Yes. 61 + 4 = 65 games.",
+      "No. Only 2 of the 15+ minute games count, so he has 63.",
+      "Yes. Any appearance counts.",
+      "No. He needed 65 games of 20+ minutes, with no exceptions."
+    ],
+    "a": 1,
+    "w": "Up to 2 games at 15+ minutes count: 61 + 2 = 63, short of 65. He'd need an exception to qualify."
+  },
+  "related": ["designated-veteran-supermax", "rookie-scale-extensions", "maximum-salary", "veteran-extension-140", "circumvention-and-collusion"]
+}

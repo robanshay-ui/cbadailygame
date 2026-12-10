@@ -1,0 +1,160 @@
+{
+  "id": "veteran-extension-140",
+  "day": 59,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "The 140% Rule",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/extensions/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "The 140% rule decides whether your underpaid client should extend or walk into free agency.",
+  "tldr": "Year 1 of an extension can be the greater of 140% of last salary or 140% of EAPS, up to the max.",
+  "chunks": [
+    {
+      "h": "The ceiling",
+      "body": "Year 1 of the extension can be the greater of 140% of his Regular Salary in the deal's final year, or 140% of EAPS for the year signed. In 2026-27, 140% of EAPS ($15,163,000) is $21,228,200. If 140% tops his max salary, it's cut to the max."
+    },
+    {
+      "h": "Incentives, length, raises",
+      "body": "If the final season had incentives, Year 1 of the extension can carry 140% of those Likely and Unlikely bonuses. Length: 2 to 5 seasons from signing. Raises or cuts: up to 8%."
+    },
+    {
+      "h": "Ten-Year Veteran rule",
+      "body": "Played 10+ seasons for his current team and his salary dropped in the final year? He can use the greater of 107.5% of his average salary over the deal, or 107.5% of his final salary, or the 140% rule if that's better."
+    },
+    {
+      "h": "Options and ETOs",
+      "body": "An option can be exercised or declined as part of the extension. If declined, the extension must add at least 2 seasons, excluding options. An unexercised ETO must be removed. A deal shortened by an ETO can't be extended."
+    }
+  ],
+  "analogy": "Like a raise cap at work: your next salary can be at most 40% above your current one, or above a company-wide baseline, whichever is bigger.",
+  "numbers": [
+    [
+      "EAPS",
+      "$15,163,000",
+      "2026-27"
+    ],
+    [
+      "140% of EAPS",
+      "$21,228,200",
+      "2026-27"
+    ],
+    [
+      "Length",
+      "2-5 seasons",
+      "rule"
+    ],
+    [
+      "Raises",
+      "Up to 8%",
+      "rule"
+    ]
+  ],
+  "example": "Aaron Gordon (October 2024 extension). Final-year base: $22,841,455. Times 1.4 = $31,978,037 for 2026-27. Incentives: $1,200,000 x 1.4 = $1,680,000. Then 8% raises of $2,558,243 per year: $34,536,280 in 2027-28 and $37,094,523 in 2028-29.",
+  "agentAngle": "If your client is badly underpaid, 140% may sit far below his market value. Then free agency, where his team can use Full Bird Rights, often pays more. For a cheap young player, the 140%-of-EAPS path ($21,228,200) can make extending attractive.",
+  "myth": [
+    "An extension can only be 140% of the player's own salary.",
+    "It's the greater of 140% of his salary or 140% of EAPS, capped at his max."
+  ],
+  "keys": [
+    "Year 1: greater of 140% of final salary or 140% of EAPS ($21,228,200 in 2026-27), up to the max.",
+    "2-5 seasons, 8% raises; incentives up to 140% of last year's.",
+    "Declining an option requires 2+ added seasons; unexercised ETOs are removed."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Your client earns $10,000,000 in his final year. Signed in 2026-27, his extension's Year 1 max is:",
+      "o": [
+        "$14,000,000",
+        "$15,163,000",
+        "$21,228,200",
+        "$10,800,000"
+      ],
+      "a": 2,
+      "w": "140% of $10M is $14M, less than 140% of EAPS ($21,228,200), so the greater amount applies."
+    },
+    {
+      "type": "tf",
+      "q": "A standard veteran extension can run 6 seasons from signing.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Standard veteran extensions run 2 to 5 seasons. Six is the supermax."
+    },
+    {
+      "type": "mcq",
+      "q": "A player declines his player option as part of an extension. The extension must add at least:",
+      "o": [
+        "1 season",
+        "3 seasons",
+        "4 seasons",
+        "2 seasons, excluding options"
+      ],
+      "a": 3,
+      "w": "If an option is declined, the extension must cover at least two seasons excluding option years."
+    },
+    {
+      "type": "tf",
+      "q": "If 140% of his salary exceeds his max salary, Year 1 is reduced to the max.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Doncic's 2025 extension landed at his 30% max for this reason."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens to an unexercised ETO when a player extends?",
+      "o": [
+        "It must be eliminated",
+        "It moves to the extension's last year",
+        "It becomes a player option",
+        "Nothing changes"
+      ],
+      "a": 0,
+      "w": "If an extension is signed before the ETO is exercised, the ETO must be removed."
+    }
+  ],
+  "cloze": {
+    "s": "Year 1 of a veteran extension is capped at ___% of final-year salary or of EAPS, whichever is greater.",
+    "a": [
+      "140"
+    ]
+  },
+  "flash": [
+    {
+      "front": "140% rule",
+      "back": "Year 1 up to greater of 140% of final Regular Salary or 140% of EAPS, capped at max."
+    },
+    {
+      "front": "Ten-Year Veteran rule",
+      "back": "10+ seasons with team and pay fell: 107.5% of average or final salary, or 140% if better."
+    },
+    {
+      "front": "Veteran extension length",
+      "back": "2 to 5 seasons from signing, 8% raises."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27. Your client's final-year Regular Salary is $16,000,000. He signs the biggest veteran extension allowed (non-supermax, below his max), with the maximum 8% raise based on Year 1. What is the salary in the extension's Year 2? Answer in $M.",
+    "answer": 24.192,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "140% x $16,000,000 = $22,400,000, which beats 140% of EAPS ($21,228,200). Year 2 = $22,400,000 + 8% ($1,792,000) = $24,192,000 = 24.192 $M."
+  },
+  "related": [
+    "veteran-extension-eligibility",
+    "designated-veteran-supermax",
+    "maximum-salary",
+    "full-bird-rights",
+    "options-and-etos",
+    "renegotiations"
+  ]
+}

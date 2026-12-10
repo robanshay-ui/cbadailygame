@@ -1,0 +1,54 @@
+{
+  "id": "draft-pick-trading",
+  "day": 65,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Trading Picks: Stepien and 7 Years",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/transactions/trades/traderules/", "https://cbaguide.com/transactions/trades/tradesalary/"],
+  "hook": "Picks are the sweetener in most trades for your clients, so you need to know which picks a team can actually offer.",
+  "tldr": "Picks trade up to seven drafts out, and a team can never risk no first in back-to-back years.",
+  "chunks": [
+    {"h": "The 7-Year Rule", "body": "Teams can trade first- and second-round picks no later than the 7th draft after the trade date. A new year opens when each draft ends. After the 2026 Draft, teams can trade their 2033 picks. The team must already hold the pick and name the specific year."},
+    {"h": "The Stepien Rule", "body": "A team must never have the possibility of lacking a first-round pick in two straight seasons. Protections that create that possibility are banned. Owning another team's first that year satisfies the rule. The Suns covered 2026 by owning the least favorable first of Utah, Cleveland and Minnesota."},
+    {"h": "Protections and deferrals", "body": "Conveyance can depend on where a pick lands, with a fallback to another named pick. A team can add protections to an acquired pick only if it held that pick unconditionally. A one-time, one-year deferral option is allowed, but not on the same pick as protections."},
+    {"h": "Draft day and salary", "body": "Current-year picks can't be traded after 2:00 PM ET on draft day. Once the draft starts, teams trade the rights to drafted players instead. Picks, swaps and draft rights count as $0 in Trade Salary, so they never help match salary."}
+  ],
+  "analogy": "Stepien is like a parent who lets you trade away dessert, but never two nights in a row.",
+  "numbers": [
+    ["Furthest pick a team can trade", "7th draft after the trade", "rule"],
+    ["Current-year pick trade cutoff", "2:00 PM ET on draft day", "rule"],
+    ["Deferral option", "One time, one year only", "rule"],
+    ["Trade Salary of picks and draft rights", "$0", "rule"]
+  ],
+  "example": "The Warriors trade their 2030 first, protected 1-20. If it lands in the top 20, it turns into their 2030 second. That works only if it never leaves them possibly without a first in back-to-back years. Now picture a team that already owes its 2028 first unprotected. It can't send out its 2029 first with any chance of conveying, unless it owns another team's 2029 first.",
+  "agentAngle": "When a team says it will 'add picks' to land your client, ask which picks it can legally move. Stepien and the 7-Year Rule often limit the offer. That tells you how serious and how big the bid can be.",
+  "myth": ["A top-10 protection gets around the Stepien Rule, because the pick might stay home.", "Stepien bans even the possibility of no first in consecutive years, so a protected pick that could convey still counts."],
+  "keys": [
+    "Picks trade no later than the 7th draft out, and the year must be named.",
+    "Stepien: never a possible gap in firsts two years running; owning another team's first fixes it.",
+    "Picks and draft rights count $0 in Trade Salary; current-year picks lock at 2 PM ET draft day."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "Right after the 2026 Draft ends, what is the furthest-out pick a team can trade?", "o": ["2030", "2031", "2032", "2033"], "a": 3, "w": "The window runs to the 7th draft. After the 2026 Draft concludes, 2033 picks become tradeable."},
+    {"type": "tf", "q": "A team can satisfy the Stepien Rule by owning another team's first-round pick in that year.", "o": ["True", "False"], "a": 0, "w": "Yes. The Suns did this by owning the least favorable first of Utah, Cleveland and Minnesota in 2026."},
+    {"type": "mcq", "q": "When can a team add protections to a pick it acquired?", "o": ["Never", "Only if it holds the pick unconditionally", "Only during the offseason", "Only if the original team agrees"], "a": 1, "w": "A team can add protections only if it holds the pick unconditionally, or held it that way before a separate trade added protections."},
+    {"type": "tf", "q": "A pick can carry both a one-year deferral option and lottery protection at the same time.", "o": ["True", "False"], "a": 1, "w": "Deferral and protections cannot be used on the same pick at the same time."},
+    {"type": "mcq", "q": "How much does a draft pick count toward salary matching?", "o": ["$0", "The rookie scale for that slot", "$110,000", "10% of the cap"], "a": 0, "w": "Picks, swaps and draft rights count as $0 in Trade Salary."}
+  ],
+  "cloze": {"s": "The ___ Rule bans any chance of a team lacking a first-round pick in consecutive years.", "a": ["Stepien"]},
+  "flash": [
+    {"front": "7-Year Rule", "back": "Picks can be traded no later than the 7th draft after the trade date; a new year opens when each draft ends."},
+    {"front": "Draft-day pick trade cutoff", "back": "Current-year picks can't be traded after 2:00 PM ET on draft day."},
+    {"front": "Deferral option", "back": "A one-time option to delay a pick by one year; can't be combined with protections on that pick."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client's team already traded away its 2028 first-round pick, unprotected. To land your client, it offers its own 2029 first, top-10 protected. It owns no other team's 2029 first.",
+    "q": "Can the team make this offer?",
+    "o": ["Yes, the top-10 protection keeps it safe", "No, the pick might convey, leaving a possible gap in 2028 and 2029", "Yes, Stepien only applies to the lottery", "No, picks can't be protected in trades"],
+    "a": 1,
+    "w": "If the 2029 pick lands outside the top 10, it conveys. That creates a possible no-first gap two years running. Owning another team's 2029 first would fix it."
+  },
+  "related": ["trade-basics", "trade-salary-adjustments", "second-apron-pick-penalties", "trade-mechanics", "draft-rights-tender"]
+}

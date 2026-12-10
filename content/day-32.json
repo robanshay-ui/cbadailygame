@@ -1,0 +1,58 @@
+{
+  "id": "international-buyouts",
+  "day": 32,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "FIBA Clearance and Buyouts",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/eligibility/international/",
+    "https://cbaguide.com/contractanatomy/terms/salary/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "International clients often need a buyout to come over. Every dollar above $900,000 comes out of their pocket.",
+  "tldr": "Teams can pay FIBA buyouts up to $900,000 (2026-27) cap-free; excess is deducted from the player's pay.",
+  "chunks": [
+    {"h": "FIBA contracts block signings", "body": "The NBA and FIBA honor each other's contracts. An NBA team, or its G League affiliate, can't sign a player under a FIBA contract. Being drafted doesn't count as holding an NBA contract. The rule covers drafted and undrafted players."},
+    {"h": "Letter of Clearance", "body": "If your client last played for a FIBA team, he must request a Letter of Clearance before signing. He gets it; the NBA team checks. The FIBA team has 7 days to say whether he's still under contract. If he signs first, he can't play until the letter is executed."},
+    {"h": "The buyout", "body": "If he's still under a binding FIBA deal, a buyout releases him. The NBA team can pay up to the Excluded International Player Payment Amount (EIPPA) with no Team Salary impact: $900,000 in 2026-27. Anything above that is deducted from his pay and treated as a signing bonus."},
+    {"h": "The one-year catch", "body": "Once a team agrees to make an International Player Payment Amount (IPPA) for your client, that team can't sign him to a Two-Way or Exhibit 10 for one year."}
+  ],
+  "analogy": "The EIPPA is like an employer covering your relocation costs up to a limit. Anything past that limit comes out of your paycheck.",
+  "numbers": [
+    ["EIPPA (buyout paid cap-free)", "$900,000", "2026-27"],
+    ["EIPPA", "$875,000", "2025-26"],
+    ["FIBA team's clearance response", "7 days", "rule"],
+    ["Two-Way/Ex.10 ban with the IPPA team", "1 year", "rule"]
+  ],
+  "example": "2025: Brooklyn drafted Nolan Traore 19th while he was under contract with Saint-Quentin in France. The Nets paid a buyout to get his Letter of Clearance so he could sign his Rookie Scale deal. The amount wasn't reported; cbaguide says it was likely the 2025-26 max EIPPA, $875,000. Rookie Scale deals ban signing bonuses, except the EIPPA.",
+  "agentAngle": "Negotiate the buyout down with the FIBA club, and push the NBA team to cover it up to $900,000. Every dollar over that is your client's money. Remember: once a team agrees to an IPPA, Two-Way and Exhibit 10 fallbacks with that team are off the table for a year.",
+  "myth": ["An NBA team can pay any buyout amount for a player at no cost to him.", "Only up to the EIPPA ($900,000 in 2026-27) is cap-free; any excess is deducted from the player's pay as a signing bonus."],
+  "keys": [
+    "NBA teams can't sign a player under a FIBA contract; the FIBA team has 7 days to answer a clearance request.",
+    "The NBA team can pay up to the EIPPA ($900,000 in 2026-27) with no Team Salary impact; excess comes out of the player's pay as a signing bonus.",
+    "After an IPPA agreement, that team can't sign him to a Two-Way or Exhibit 10 for one year."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the 2026-27 EIPPA?", "o": ["$875,000", "$900,000", "$1,357,763", "$91,000"], "a": 1, "w": "The amounts table lists $900,000 for 2026-27. $875,000 was the 2025-26 figure."},
+    {"type": "tf", "q": "Being drafted by an NBA team counts as holding an NBA contract under the FIBA agreement.", "o": ["True", "False"], "a": 1, "w": "Draft status alone doesn't count as an NBA contract."},
+    {"type": "mcq", "q": "How long does a FIBA team have to respond to a Letter of Clearance request?", "o": ["48 hours", "30 days", "14 days", "7 days"], "a": 3, "w": "The FIBA team has 7 days to confirm whether the player is under contract."},
+    {"type": "mcq", "q": "A buyout exceeds the EIPPA. How is the excess treated?", "o": ["Deducted from the player's pay and treated as a signing bonus", "Added to Team Salary as base salary", "Paid by the league", "Ignored"], "a": 0, "w": "Any amount above the EIPPA comes out of the player's paycheck and is treated as a signing bonus."},
+    {"type": "tf", "q": "After a team agrees to make an IPPA, that same team can sign him to an Exhibit 10 the same summer.", "o": ["True", "False"], "a": 1, "w": "For one year after agreeing to an IPPA, that team can't sign him to a Two-Way or Exhibit 10."}
+  ],
+  "cloze": {"s": "A player who last played for a FIBA team must request a Letter of ___ before signing an NBA contract.", "a": ["Clearance"]},
+  "flash": [
+    {"front": "EIPPA", "back": "Excluded International Player Payment Amount: buyout an NBA team can pay with no Team Salary impact. $900,000 in 2026-27."},
+    {"front": "Letter of Clearance", "back": "Confirms a player is free of his FIBA contract. FIBA team has 7 days to respond."},
+    {"front": "Buyout above EIPPA", "back": "Excess is deducted from the player's pay and treated as a signing bonus."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27: your client's FIBA buyout is $1,250,000. The NBA team pays the maximum it can without Team Salary impact. How much is deducted from your client's pay?",
+    "answer": 350000,
+    "tolerance": 0,
+    "unit": "$",
+    "w": "EIPPA = $900,000. $1,250,000 - $900,000 = $350,000, deducted from his pay and treated as a signing bonus."
+  },
+  "related": ["draft-and-stash", "signing-bonuses", "rookie-scale-contracts", "exhibit-10", "two-way-contracts"]
+}

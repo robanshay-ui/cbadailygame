@@ -1,0 +1,109 @@
+{
+  "id": "which-salary-counts",
+  "day": 3,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "Team vs Apron vs Tax Salary",
+  "level": "refresh",
+  "sources": [
+    "https://cbaguide.com/",
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/thresholds/apron/",
+    "https://cbaguide.com/thresholds/luxurytax/"
+  ],
+  "hook": "A team can be under one line and over another at the same time, because each line is measured with a different number.",
+  "tldr": "Cap uses Team Salary. Aprons use Apron Team Salary. Minimum Team Salary and Tax use Total Salaries.",
+  "chunks": [
+    {
+      "h": "Three measuring sticks",
+      "body": "The Salary Cap is tested with Team Salary. The First and Second Aprons are tested with Apron Team Salary. The Minimum Team Salary and Luxury Tax use Total Salaries, the audit figure. For the Tax, Tax Salary starts from Total Salaries and is set at the start of the team's last Regular Season game."
+    },
+    {
+      "h": "What's in Team Salary",
+      "body": "Player salaries. Waived (dead) salary. Retired players under contract. Settlements and grievances. Pending contracts. Outstanding offer sheets. Cap holds. Assigned contracts. And a Minimum Team Salary adjustment if the team is below the floor."
+    },
+    {
+      "h": "What's left out",
+      "body": "Renounced cap holds. Long-Term Injury Exclusions. Summer and Two-Way contracts. The subsidized part of 1-year minimum deals. Exhibit 10 bonuses. Second Round Pick Exception signings, until July 30."
+    },
+    {
+      "h": "Apron Salary preview",
+      "body": "Apron Team Salary starts from Team Salary, removes applicable cap holds, then adds items. The big one: Unlikely Bonuses, which Team Salary leaves out. Full detail comes in Week 12."
+    }
+  ],
+  "analogy": "Like weighing luggage three ways: the gate scale, the checked-bag scale and customs. Same suitcase, different rules on what counts.",
+  "numbers": [
+    ["Cap is tested with", "Team Salary", "rule"],
+    ["Aprons are tested with", "Apron Team Salary", "rule"],
+    ["Minimum Team Salary and Tax use", "Total Salaries", "rule"]
+  ],
+  "example": "Your client's deal pays $10,000,000 a year plus a $1,000,000 Unlikely Bonus. Team Salary counts $10,000,000, since Unlikely Bonuses are left out. Apron Team Salary counts $11,000,000, since it adds Unlikely Bonuses. For the Tax, the $1,000,000 counts only if he actually earns it. One contract, three different numbers.",
+  "agentAngle": "When a team says it's 'out of room,' ask: room under which line? A team pressed against an Apron may balk at Unlikely Bonuses that don't touch its cap number at all.",
+  "myth": [
+    "Team Salary is the one number used for every threshold.",
+    "Only the Cap uses Team Salary. Aprons use Apron Team Salary; the Tax and Minimum use Total Salaries."
+  ],
+  "keys": [
+    "Cap = Team Salary; Aprons = Apron Team Salary; Minimum and Tax = Total Salaries.",
+    "Team Salary includes cap holds, dead salary and offer sheets.",
+    "Team Salary excludes Two-Way, Summer, Exhibit 10 bonuses, renounced holds and LTIE."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which number is tested against the First Apron?",
+      "o": ["Team Salary", "Total Salaries", "Regular Salary", "Apron Team Salary"],
+      "a": 3,
+      "w": "Both Aprons are tested with Apron Team Salary."
+    },
+    {
+      "type": "tf",
+      "q": "Cap holds count in Team Salary.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Cap holds are on the included list. Only renounced cap holds are excluded."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these is excluded from Team Salary?",
+      "o": ["Waived salary", "Two-Way contracts", "Outstanding offer sheets", "Pending contracts"],
+      "a": 1,
+      "w": "Two-Way contracts are an excluded contract type. The others are all included."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the Luxury Tax test use?",
+      "o": ["Team Salary", "Apron Team Salary", "Total Salaries (Tax Salary)", "Base Compensation"],
+      "a": 2,
+      "w": "The Minimum Team Salary and Tax use Total Salaries; Tax Salary adjusts it as of the last Regular Season game."
+    },
+    {
+      "type": "tf",
+      "q": "Unlikely Bonuses count in Team Salary but not in Apron Team Salary.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "It's the reverse. Team Salary leaves them out; Apron Team Salary adds them."
+    }
+  ],
+  "cloze": {
+    "s": "The Salary Cap is tested using ___ Salary.",
+    "a": ["Team", "team"]
+  },
+  "flash": [
+    {"front": "Apron Team Salary", "back": "Team Salary minus applicable cap holds, plus items like Unlikely Bonuses."},
+    {"front": "Total Salaries", "back": "The audit salary figure used for the Minimum Team Salary and Luxury Tax."},
+    {"front": "Two excluded contract types", "back": "Any two of: Summer, Two-Way, Exhibit 10 bonuses, subsidized 1-year minimum portion."}
+  ],
+  "interactive": {
+    "kind": "match",
+    "prompt": "Match each threshold or item to the right salary measure or rule.",
+    "pairs": [
+      ["Salary Cap", "Team Salary"],
+      ["First and Second Aprons", "Apron Team Salary"],
+      ["Luxury Tax", "Total Salaries, adjusted into Tax Salary"],
+      ["Unlikely Bonus", "Out of Team Salary, added to Apron Salary"],
+      ["Renounced cap hold", "Excluded from Team Salary"]
+    ]
+  },
+  "related": ["five-thresholds", "likely-vs-unlikely", "minimum-salary", "apron-team-salary", "luxury-tax", "free-agent-cap-holds"]
+}

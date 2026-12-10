@@ -1,0 +1,54 @@
+{
+  "id": "stretch-provision",
+  "day": 87,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "The Stretch Provision",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/waivers/", "https://cbaguide.com/resources/amounts/"],
+  "hook": "A team stretching a big contract can suddenly free cap space, and that space might be your client's next deal.",
+  "tldr": "Teams can spread dead salary over twice the remaining seasons plus one.",
+  "chunks": [
+    {"h": "How it works", "body": "Stretching spreads Dead Salary equally over twice the remaining seasons, plus one. Payments to the player are stretched automatically. For the cap, the team chooses: stretch it, or keep the original yearly amounts."},
+    {"h": "Timing matters", "body": "Elect from July 1 to August 31, and the current season is included in the stretch. Elect from September 1 to June 30, and this season's Dead Salary stays as is. Only future seasons are stretched, over twice those seasons plus one."},
+    {"h": "Delayed stretch and the limit", "body": "A team can elect to stretch any time up to September 1 of the contract's last season. Stretched salary can't exceed 15% of the cap in any season. For 2026-27, that's $24,744,150."},
+    {"h": "Real cases", "body": "In 2025, Milwaukee waived Damian Lillard with $112,583,216 owed over two seasons and stretched it over five, through 2029-30. cbaguide lists $22,516,603 a year. That space helped the Bucks sign Myles Turner. Phoenix used a buyout so Bradley Beal's stretch fit under the 15% limit."}
+  ],
+  "analogy": "Stretching is like refinancing a loan: smaller payments now, but you're paying for years longer.",
+  "numbers": [
+    ["Stretch length", "2 x remaining seasons + 1", "rule"],
+    ["Stretched salary limit (15% of cap)", "$24,744,150", "2026-27"],
+    ["Lillard stretch per year (cbaguide figure)", "$22,516,603", "2025-26 to 2029-30"],
+    ["Delayed stretch deadline", "September 1 of the last season", "rule"]
+  ],
+  "example": "Waived August 1 with $5M owed in each of two seasons: $10M over 2 x 2 + 1 = 5 seasons = $2M a year. Waited until the next offseason instead, before September 1: the last $5M is stretched over 2 x 1 + 1 = 3 seasons, about $1.66M a year.",
+  "agentAngle": "Watch for big stretch candidates in July. A stretch can open real cap space just as free agency starts, and that creates suitors for your client. For a waived client, payments are spread out, so plan his cash flow.",
+  "myth": ["Stretching changes how much the player is paid in total.", "He gets the same total; it's paid over more years. The team only chooses how its cap hit is spread."],
+  "keys": [
+    "Stretch = twice remaining seasons plus one, in equal amounts.",
+    "July 1-Aug 31: current season included; Sept 1-June 30: current season untouched, future years stretched.",
+    "Delayed stretch allowed until Sept 1 of the final season; stretched total capped at 15% of the cap."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A player with 2 seasons left is waived and stretched in July. Over how many seasons is it spread?", "o": ["2", "3", "4", "5"], "a": 3, "w": "Twice the remaining seasons plus one: 2 x 2 + 1 = 5, including the current season."},
+    {"type": "tf", "q": "If a team stretches in October, the current season's Dead Salary is spread too.", "o": ["True", "False"], "a": 1, "w": "From September 1 to June 30, this season stays as is. Only future seasons are stretched."},
+    {"type": "mcq", "q": "What's the most stretched salary a team can carry in 2026-27?", "o": ["$15,044,000", "$24,744,150", "$32,992,200", "No limit"], "a": 1, "w": "15% of the $164,961,000 cap = $24,744,150."},
+    {"type": "tf", "q": "A team can elect a delayed stretch up to September 1 of the contract's last season.", "o": ["True", "False"], "a": 0, "w": "The delayed stretch can be elected any time until September 1 of the last season."},
+    {"type": "mcq", "q": "Through what season did the Bucks stretch Lillard's dead money?", "o": ["2026-27", "2027-28", "2029-30", "2031-32"], "a": 2, "w": "Two seasons left, stretched over 2 x 2 + 1 = 5 seasons, through 2029-30."}
+  ],
+  "cloze": {"s": "The stretch spreads dead salary over twice the remaining seasons plus ___.", "a": ["one", "1"]},
+  "flash": [
+    {"front": "Stretch formula", "back": "Dead Salary spread equally over (2 x remaining seasons) + 1."},
+    {"front": "Stretch elected Sept 1-June 30", "back": "Current season stays as is; only future seasons are stretched."},
+    {"front": "Stretch limit", "back": "Stretched salary can't exceed 15% of the cap in a season ($24,744,150 in 2026-27)."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "On July 15, 2026, a team waives a player owed $30,000,000 fully guaranteed over three seasons (2026-27 through 2028-29) and elects to stretch. What is the yearly stretched cap hit, in millions of dollars?",
+    "answer": 4.2857,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "July election includes the current season: 2 x 3 + 1 = 7 seasons. $30,000,000 / 7 = $4,285,714 per season, under the $24,744,150 limit."
+  },
+  "related": ["dead-salary", "buyouts-and-set-off", "waivers-process", "room-mle-and-cap-space", "free-agent-cap-holds"]
+}

@@ -1,0 +1,199 @@
+{
+ "season": "2026-27",
+ "source": "https://cbaguide.com/resources/amounts/",
+ "note": "Page title and table are labeled 2026-27, but the page's intro sentence says amounts are 'set for the 2025-26 season'. Other cbaguide pages (salarycap, traderules, tpe) independently label these same figures (e.g., $164,961,000 cap, $15,044,000 NTMLE, $8,495,000 cash) as 2026-27, and the max tiers equal exactly 25/30/35% of $164,961,000, so treat them as 2026-27. Max-salary percentages are not on the amounts page; they come from /contractanatomy/terms/contractlimitations/. The rookie-scale and minimum-scale resource tables load dynamically and could not be read, so no pick-by-pick scale numbers are recorded.",
+ "amounts": [
+  {
+   "label": "Salary Cap",
+   "value": "$164,961,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Team Salary",
+   "value": "$148,465,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Luxury Tax",
+   "value": "$200,428,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "First Apron",
+   "value": "$209,015,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Second Apron",
+   "value": "$221,686,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Non-Taxpayer Mid-Level Exception (NTMLE)",
+   "value": "$15,044,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Taxpayer Mid-Level Exception (MLE/TMLE)",
+   "value": "$6,064,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Room Mid-Level Exception",
+   "value": "$9,366,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Bi-Annual Exception (BAE)",
+   "value": "$5,477,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Early Bird amount (105% of average salary)",
+   "value": "$15,235,500",
+   "season": "2026-27"
+  },
+  {
+   "label": "Estimated Average Player Salary (EAPS)",
+   "value": "$15,163,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Max Salary, 0-6 YOS (25%)",
+   "value": "$41,240,250",
+   "season": "2026-27"
+  },
+  {
+   "label": "Max Salary, 7-9 YOS (30%)",
+   "value": "$49,488,300",
+   "season": "2026-27"
+  },
+  {
+   "label": "Max Salary, 10+ YOS (35%)",
+   "value": "$57,736,350",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Salary, 0 YOS (yearly)",
+   "value": "$1,357,763",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Salary, 2 YOS (yearly)",
+   "value": "$2,449,421",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Salary, 10+ YOS (yearly)",
+   "value": "$3,876,529",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Salary per day, 0 YOS",
+   "value": "$7,803",
+   "season": "2026-27"
+  },
+  {
+   "label": "Minimum Salary per day, 2 YOS",
+   "value": "$14,077",
+   "season": "2026-27"
+  },
+  {
+   "label": "10-Day Salary, 0 YOS minimum",
+   "value": "$78,032",
+   "season": "2026-27"
+  },
+  {
+   "label": "10-Day Salary, 2 YOS minimum",
+   "value": "$140,771",
+   "season": "2026-27"
+  },
+  {
+   "label": "Two-Way Salary",
+   "value": "$678,882",
+   "season": "2026-27"
+  },
+  {
+   "label": "Exhibit 10 Bonus (max)",
+   "value": "$91,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Below-Average Extension, Year 1 max (140% of EAPS)",
+   "value": "$21,228,200",
+   "season": "2026-27"
+  },
+  {
+   "label": "Cash-in-Trade limit (5.15% of cap)",
+   "value": "$8,495,000",
+   "season": "2026-27"
+  },
+  {
+   "label": "Excluded IPPA amount (international buyout)",
+   "value": "$900,000",
+   "season": "2026-27"
+  }
+ ],
+ "otherAmounts": [
+  {
+   "label": "Expanded TPE tier 1 ceiling (outgoing; 200% + $250K)",
+   "value": "$8,846,000",
+   "season": "2026-27",
+   "source": "https://cbaguide.com/transactions/trades/tpe/"
+  },
+  {
+   "label": "Expanded TPE tier 2 range top (outgoing; 100% + cushion)",
+   "value": "$35,384,000",
+   "season": "2026-27",
+   "source": "https://cbaguide.com/transactions/trades/tpe/"
+  },
+  {
+   "label": "Expanded TPE tier 2 cushion",
+   "value": "$9,096,000",
+   "season": "2026-27",
+   "source": "https://cbaguide.com/transactions/trades/tpe/"
+  },
+  {
+   "label": "TPE cushion (Standard/Aggregated/Room/Expanded tiers 1 & 3)",
+   "value": "$250,000",
+   "season": "rule",
+   "source": "https://cbaguide.com/transactions/trades/tpe/"
+  },
+  {
+   "label": "Luxury tax bracket size (projected)",
+   "value": "$6,064,000",
+   "season": "2026-27 (projected)",
+   "source": "https://cbaguide.com/thresholds/luxurytax/"
+  },
+  {
+   "label": "Tax example: non-repeater at $233,000,000 Tax Salary owes",
+   "value": "$108,457,000",
+   "season": "2026-27 (projected brackets)",
+   "source": "https://cbaguide.com/thresholds/luxurytax/"
+  },
+  {
+   "label": "Trade minimum cash as qualifying asset (2-team / 3+ team)",
+   "value": "$110,000 / $1,100,000",
+   "season": "rule",
+   "source": "https://cbaguide.com/transactions/trades/traderules/"
+  },
+  {
+   "label": "Trade deadline",
+   "value": "February 11, 2027",
+   "season": "2026-27",
+   "source": "https://cbaguide.com/transactions/trades/traderules/"
+  },
+  {
+   "label": "Stretched dead salary limit",
+   "value": "15% of cap",
+   "season": "rule",
+   "source": "https://cbaguide.com/transactions/waivers/"
+  },
+  {
+   "label": "Max fine for publicly demanding a trade",
+   "value": "$150,000",
+   "season": "rule",
+   "source": "https://cbaguide.com/transactions/trades/traderules/"
+  }
+ ]
+}

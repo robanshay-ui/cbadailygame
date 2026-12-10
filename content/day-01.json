@@ -1,0 +1,112 @@
+{
+  "id": "five-thresholds",
+  "day": 1,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "The Five Thresholds",
+  "level": "refresh",
+  "sources": [
+    "https://cbaguide.com/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/thresholds/luxurytax/",
+    "https://cbaguide.com/thresholds/apron/",
+    "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "hook": "Every offer a team can make depends on where its payroll sits against five lines. Know the lines, know the offer.",
+  "tldr": "Five thresholds, low to high: Minimum Team Salary, Cap, Tax, First Apron, Second Apron.",
+  "chunks": [
+    {
+      "h": "The ladder, low to high",
+      "body": "For 2026-27: Minimum Team Salary $148,465,000. Salary Cap $164,961,000. Luxury Tax $200,428,000. First Apron $209,015,000. Second Apron $221,686,000. Picture a ladder. Each rung changes what a team is allowed to do or what it pays."
+    },
+    {
+      "h": "Two are pegged to the Cap",
+      "body": "The Minimum Team Salary is 90% of the Salary Cap. The Luxury Tax line is 121.5% of the Salary Cap. So when the Cap moves, those two move with it automatically."
+    },
+    {
+      "h": "The Aprons scale from 2023-24",
+      "body": "Each Apron starts from its 2023-24 amount. That amount is multiplied by this year's Cap divided by the 2023-24 Cap. Same idea: the Aprons grow in step with the Cap."
+    },
+    {
+      "h": "Tax vs. Aprons",
+      "body": "The Luxury Tax is a cash penalty meant to discourage spending. The Aprons work differently. Crossing them brings limits on how a team can build its roster, like using a sign-and-trade (First Apron) or sending cash in a trade (Second Apron)."
+    }
+  ],
+  "analogy": "Think of highway speed zones. The Tax is a speeding ticket: you pay and keep driving. The Aprons are lane closures: certain routes are simply blocked.",
+  "numbers": [
+    ["Minimum Team Salary (90% of Cap)", "$148,465,000", "2026-27"],
+    ["Salary Cap", "$164,961,000", "2026-27"],
+    ["Luxury Tax (121.5% of Cap)", "$200,428,000", "2026-27"],
+    ["First Apron", "$209,015,000", "2026-27"],
+    ["Second Apron", "$221,686,000", "2026-27"]
+  ],
+  "example": "Check the formulas with 2026-27 numbers. Minimum: $164,961,000 x 90% = $148,464,900, shown as $148,465,000. Tax: $164,961,000 x 121.5% = $200,427,615, shown as $200,428,000. Gaps matter too. Cap to Tax: $200,428,000 - $164,961,000 = $35,467,000. Tax to First Apron: $8,587,000. First to Second Apron: $12,671,000. A team between the Aprons has only about $12.7M of room before the strictest limits.",
+  "agentAngle": "Before you pitch a number, place the team on the ladder. A team near an Apron may not be able to use certain tools at all, however much it likes your client. A team over the Tax may just be weighing cost.",
+  "myth": [
+    "The Luxury Tax line is the hardest limit a team can hit.",
+    "The Tax is a cash penalty. The Aprons sit above it and bring roster-building limits, so they bite harder."
+  ],
+  "keys": [
+    "Order: Minimum Team Salary, Salary Cap, Luxury Tax, First Apron, Second Apron.",
+    "Minimum = 90% of the Cap; Tax = 121.5% of the Cap; Aprons = 2023-24 amounts scaled by the Cap.",
+    "The Tax costs money; the Aprons limit roster moves."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which threshold is the highest?",
+      "o": ["Luxury Tax", "First Apron", "Second Apron", "Salary Cap"],
+      "a": 2,
+      "w": "The Second Apron ($221,686,000 in 2026-27) sits above the First Apron, the Tax and the Cap."
+    },
+    {
+      "type": "mcq",
+      "q": "How is the Luxury Tax line set?",
+      "o": ["121.5% of the Salary Cap", "110% of the Salary Cap", "The 2023-24 Tax scaled by the Cap", "90% of the Salary Cap"],
+      "a": 0,
+      "w": "The Tax threshold always equals 121.5% of the Cap. 90% is the Minimum Team Salary."
+    },
+    {
+      "type": "tf",
+      "q": "The Aprons are set by taking the 2023-24 Apron amounts and scaling them by the change in the Salary Cap.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Apron = 2023-24 Apron amount x (current Cap / 2023-24 Cap)."
+    },
+    {
+      "type": "mcq",
+      "q": "In 2026-27, about how far is the Salary Cap above the Minimum Team Salary?",
+      "o": ["$35.5M", "$12.7M", "$8.6M", "$16.5M"],
+      "a": 3,
+      "w": "$164,961,000 - $148,465,000 = $16,496,000."
+    },
+    {
+      "type": "tf",
+      "q": "The Luxury Tax mainly works by blocking certain transactions.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "The Tax is a cash penalty. Blocking transactions is what the Aprons do."
+    }
+  ],
+  "cloze": {
+    "s": "The Minimum Team Salary equals ___% of the Salary Cap.",
+    "a": ["90", "90%", "ninety"]
+  },
+  "flash": [
+    {"front": "2026-27 Salary Cap", "back": "$164,961,000."},
+    {"front": "How is the Tax line set?", "back": "121.5% of the Salary Cap ($200,428,000 in 2026-27)."},
+    {"front": "Tax vs. Aprons in one line", "back": "Tax = cash penalty. Aprons = limits on roster-building moves."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the 2026-27 thresholds in order from lowest to highest.",
+    "steps": [
+      "Minimum Team Salary ($148,465,000)",
+      "Salary Cap ($164,961,000)",
+      "Luxury Tax ($200,428,000)",
+      "First Apron ($209,015,000)",
+      "Second Apron ($221,686,000)"
+    ]
+  },
+  "related": ["soft-cap-exception-rules", "which-salary-counts", "where-the-cap-comes-from", "apron-limitations", "luxury-tax", "minimum-team-salary"]
+}

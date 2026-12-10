@@ -1,0 +1,55 @@
+{
+  "id": "circumvention-and-collusion",
+  "day": 90,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "Side Deals, Tampering, Collusion",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/governance/circumvention/", "https://cbaguide.com/governance/anticollusion/", "https://cbaguide.com/calendar/"],
+  "hook": "A wink-and-nod side deal can void your client's contract and cost you your agent license for at least a year.",
+  "tldr": "No side deals or promised future extensions; tampering and collusion carry heavy penalties.",
+  "chunks": [
+    {"h": "No unauthorized agreements", "body": "Teams and players can't have any side agreement for value beyond what the CBA allows, including business opportunities. They can't agree on a future extension or renegotiation. Both certify at signing that none exist. Trying to make one is itself a violation, and circumstantial evidence can prove it."},
+    {"h": "Penalties", "body": "Teams: fines up to $7.5M, multiple first-round picks forfeited, contracts voided and staff suspended up to a year. Players: fines up to $350,000. Agents: after a System Arbitrator finding upheld on appeal, the NBPA must suspend the agent's license for at least one year."},
+    {"h": "Tampering", "body": "Negotiating outside the windows is tampering. Free agents can talk to any team from June 30 at 6:00 PM ET. From June 29 at 6:00 PM, teams may only schedule meetings. The Commissioner can fine a team up to $2M, take picks and suspend staff. The 76ers lost two seconds in 2022."},
+    {"h": "Collusion", "body": "Teams and the league can't agree to refuse to negotiate, sign or offer-sheet players. A player or the NBPA can bring a claim to the System Arbitrator. The standard is a clear preponderance of the evidence, and a player must also show economic injury."}
+  ],
+  "analogy": "A side deal is like a handshake promise to skip the house rules. If it's discovered, everyone at the table pays, including the dealer: you.",
+  "numbers": [
+    ["Team fine, unauthorized agreement", "Up to $7.5M", "rule"],
+    ["Player fine, unauthorized agreement", "Up to $350,000", "rule"],
+    ["Agent license suspension", "Minimum 1 year", "rule"],
+    ["Team fine, tampering", "Up to $2M", "rule"],
+    ["Free agent negotiations open", "June 30, 6:00 PM ET", "rule"]
+  ],
+  "example": "In 1999, Minnesota signed Joe Smith to a one-year, $1.75M deal. Secretly, the sides agreed on three one-year deals to build Full Bird rights, then a long-term deal worth up to $86M. Once caught: a $3.5M fine, five firsts forfeited (later three), Smith's contract voided and his Bird rights wiped out.",
+  "agentAngle": "Never take a verbal promise of a future extension as part of a deal, and never offer one. Put every term in the contract. If a team hints at a side deal, walk away. Your license and your client's contract are on the line.",
+  "myth": ["An unwritten promise of a future extension is fine as long as nothing is signed.", "Any agreement on a future extension is barred, written or oral. Even trying to make one is a violation."],
+  "keys": [
+    "No side deals or future extension promises; both sides certify none exist at signing.",
+    "Penalties: team up to $7.5M, player up to $350K, picks, voided deals; agents a minimum 1-year suspension.",
+    "Tampering: team fines up to $2M; collusion: clear preponderance plus economic injury before the System Arbitrator."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the minimum license suspension for an agent found to have made an unauthorized agreement?", "o": ["30 days", "6 months", "One year", "Lifetime ban"], "a": 2, "w": "After a System Arbitrator finding upheld on appeal, the NBPA must suspend the agent's license for at least one year."},
+    {"type": "tf", "q": "A player and team can agree now on an extension to be signed next year, as long as it isn't written down.", "o": ["True", "False"], "a": 1, "w": "Any express or implied agreement on a future extension, oral or written, is barred."},
+    {"type": "mcq", "q": "When can free agents start negotiating with any team?", "o": ["July 1 at 12:01 AM ET", "June 30 at 6:00 PM ET", "After the NBA Finals", "July 6 at noon"], "a": 1, "w": "June 30 at 6:00 PM ET. Their own team can talk to them after the Finals."},
+    {"type": "tf", "q": "To win a collusion claim, a player must show a clear preponderance of evidence and economic injury.", "o": ["True", "False"], "a": 0, "w": "That's the player's burden before the System Arbitrator. The NBPA can seek a declaration without proving economic injury."},
+    {"type": "mcq", "q": "Why were the 2015 Clippers fined $250,000?", "o": ["Tampering in June", "A pitch to DeAndre Jordan that included a third-party sponsor opportunity", "Colluding on offer sheets", "Late trade paperwork"], "a": 1, "w": "Offering a free agent an outside business opportunity is an unauthorized agreement."}
+  ],
+  "cloze": {"s": "At signing, the team and player must ___ that no separate agreements exist.", "a": ["certify", "certify in writing"]},
+  "flash": [
+    {"front": "Joe Smith, 1999", "back": "Secret plan for Bird rights then up to $86M: $3.5M fine, firsts forfeited, contract voided, Bird rights wiped."},
+    {"front": "Tampering penalties", "back": "Team fine up to $2M, forfeited picks, suspended staff; issued by the Commissioner."},
+    {"front": "Collusion standard of proof", "back": "Clear preponderance of the evidence; a player must also show economic injury."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "A GM tells you: 'Have your client sign a one-year deal below market now. Next summer, we'll take care of him with a big extension. Nothing in writing, just trust us.' Your client is tempted.",
+    "q": "What's the right move?",
+    "o": ["Accept; oral promises aren't covered", "Decline the side promise; it's an unauthorized agreement that risks a voided contract and your license", "Accept, but get it in a separate letter", "Accept if the extension is under the max"],
+    "a": 1,
+    "w": "Future-extension agreements are barred, written or oral. Penalties include voided contracts, fines up to $7.5M and $350K, and a minimum one-year license suspension for you."
+  },
+  "related": ["ufa-timing-and-tampering", "renegotiations", "veteran-extension-eligibility", "full-bird-rights", "offer-sheets"]
+}

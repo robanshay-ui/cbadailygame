@@ -1,0 +1,161 @@
+{
+  "id": "matching-rofr",
+  "day": 55,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "Matching and Its Consequences",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "Once your RFA client signs an offer sheet, the clock is short and a match locks him in for a year.",
+  "tldr": "The prior team matches by a tight deadline using room, Bird Rights or the minimum; a matched player can't be freely traded.",
+  "chunks": [
+    {
+      "h": "Match deadlines",
+      "body": "Sheet received during the Moratorium: match by 11:59 PM ET July 7. After the Moratorium, received before noon ET: by 11:59 PM ET the next day. Received after noon: by 11:59 PM ET the second day. The prior team can match using room, Bird Rights or the Minimum Exception."
+    },
+    {
+      "h": "If matched",
+      "body": "For one year: no amending the contract, no trading him without his consent, and no trading him to the offering team even with consent. Matching can't be part of a sign-and-trade. In 2022 Phoenix matched Indiana's 4-year, $132M sheet for Deandre Ayton, who then couldn't be dealt to Indiana."
+    },
+    {
+      "h": "If not matched, or never signed",
+      "body": "Unmatched: he and the offering team have a contract on the sheet's terms once the deadline passes or the prior team declines. An RFA who signs neither the QO nor a sheet stays restricted next season if the team issues a new QO by June 29. Teams can't publicly promise to match."
+    }
+  ],
+  "analogy": "Like a right of first refusal on a house: the owner can keep it by matching, but then can't flip it to the buyer who made the offer.",
+  "numbers": [
+    [
+      "Match deadline, Moratorium sheet",
+      "11:59 PM ET July 7",
+      "rule"
+    ],
+    [
+      "Post-Moratorium, before noon",
+      "11:59 PM ET next day",
+      "rule"
+    ],
+    [
+      "Post-Moratorium, after noon",
+      "11:59 PM ET second day",
+      "rule"
+    ],
+    [
+      "Trade limits after match",
+      "1 year",
+      "rule"
+    ]
+  ],
+  "example": "Your client signs a sheet that reaches his team at 10:00 AM ET on July 15. The match deadline is 11:59 PM ET July 16. Had it arrived at 2:00 PM, the deadline would be 11:59 PM ET July 17. A sheet signed July 3, during the Moratorium, must be matched by 11:59 PM ET July 7.",
+  "agentAngle": "Time the sheet's delivery to control the prior team's decision window. Warn your client a match means a year with no trade unless he consents, and never to the team that wanted him. If the team won't commit, the QO keeps his options open.",
+  "myth": [
+    "A matched player can be traded right away to the team that signed the offer sheet.",
+    "He can't be traded to the offering team for one year, even with his consent."
+  ],
+  "keys": [
+    "Moratorium sheets: match by 11:59 PM ET July 7; otherwise next day or second day.",
+    "Match with room, Bird Rights or the Minimum Exception; not via sign-and-trade.",
+    "Matched: no trade for a year without consent, never to the offering team."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "An offer sheet arrives at 3:00 PM ET on July 20. When is the match deadline?",
+      "o": [
+        "11:59 PM ET July 20",
+        "11:59 PM ET July 21",
+        "11:59 PM ET July 22",
+        "July 27"
+      ],
+      "a": 2,
+      "w": "Received after noon outside the Moratorium: 11:59 PM ET on the second day after receipt."
+    },
+    {
+      "type": "tf",
+      "q": "A prior team can match an offer sheet using its Bird Rights.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Room, Bird Rights or the Minimum Exception can all be used to match."
+    },
+    {
+      "type": "mcq",
+      "q": "After Phoenix matched Indiana's sheet for Ayton, which was true for one year?",
+      "o": [
+        "He could be traded anywhere freely",
+        "He could be traded to Indiana with consent",
+        "His contract could be renegotiated",
+        "He couldn't be traded to Indiana even with consent"
+      ],
+      "a": 3,
+      "w": "A matched player can't go to the offering team for one year, consent or not."
+    },
+    {
+      "type": "tf",
+      "q": "A prior team may announce it will match any offer sheet for its RFA.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "The prior team cannot publicly state it will match any offer sheet."
+    },
+    {
+      "type": "mcq",
+      "q": "Your RFA client signs neither the QO nor a sheet all season. Next summer:",
+      "o": [
+        "He stays restricted if the team makes a new QO by June 29",
+        "He's automatically a UFA",
+        "He must sign his old QO",
+        "He can only sign a minimum deal"
+      ],
+      "a": 0,
+      "w": "The prior team keeps matching rights if it issues a new QO by June 29, on the same terms."
+    }
+  ],
+  "cloze": {
+    "s": "A sheet received during the Moratorium must be matched by 11:59 PM ET on July ___.",
+    "a": [
+      "7",
+      "7th",
+      "seventh"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Ways to match",
+      "back": "Cap room, Bird Rights, or the Minimum Exception, covering salary plus Unlikely Bonuses."
+    },
+    {
+      "front": "After a match",
+      "back": "No amendments for a year; no trade without consent; never to offering team."
+    },
+    {
+      "front": "Unmatched sheet",
+      "back": "Becomes his contract with the offering team when the deadline passes or prior team declines."
+    }
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Order the events in a matched RFA case.",
+    "steps": [
+      "Prior team makes a QO by 5:00 PM June 29",
+      "Player signs an offer sheet on July 3, during the Moratorium",
+      "Match deadline: 11:59 PM ET July 7",
+      "Prior team matches using Bird Rights",
+      "One year with no trade without consent, never to the offering team"
+    ]
+  },
+  "related": [
+    "offer-sheets",
+    "full-bird-rights",
+    "arenas-provision",
+    "qualifying-offers",
+    "sign-and-trade",
+    "free-agent-cap-holds"
+  ]
+}
