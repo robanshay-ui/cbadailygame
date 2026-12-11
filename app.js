@@ -148,6 +148,8 @@ const BADGES = [
   ['rotation', 'Rotation', '25 concepts mastered', () => masteredN() >= 25],
   ['hof', 'Hall of Famer', 'First Hall of Fame card', () => !!S.badges.hof],
   ['light', 'Lightning Hands', 'Perfect timed Lightning Round', () => C('lightPerfect') >= 1],
+  ['voice', 'Locker Room Voice', 'Post 5 replies', () => C('replies') >= 5],
+  ['mentor', 'Mentor', '3 best answers', () => C('bestCredited') >= 3],
   ['book', 'Whole Book', 'All lessons complete', () => LESSONS.length > 0 && lessonsDone() >= LESSONS.length],
   ['certified', 'Certified', 'All bosses defeated', () => BOSSES.length > 0 && bossesWon() >= BOSSES.length],
 ];
@@ -476,9 +478,11 @@ function showFinish(L, mode) {
    <p class="px" style="font-size:14px;margin:0">${mode === 'quick' ? 'Rookie card added' : 'New card for your collection'}</p>
    <div class="stack" style="margin-top:6px">
     <a class="btn wide" href="#today" style="text-decoration:none">Back to the arena</a>
+    ${MODE === 'cloud' ? `<button class="btn alt wide" id="askL">Ask the league about this</button>` : ''}
     ${nxt && nxt.id !== L.id ? `<button class="btn ghost wide" id="goNext">Keep going: Day ${esc(nxt.day)} · ${esc(nxt.title)}</button>` : ''}
    </div></div>`;
   const gn = $('goNext'); if (gn) gn.onclick = () => startLesson(nxt.id);
+  const ak = $('askL'); if (ak) ak.onclick = () => composeThread(L.id);
   window.scrollTo(0, 0); header();
 }
 
@@ -653,12 +657,13 @@ function openCard(id) {
   let k = owned.indexOf(id), flipped = false;
   const draw = (focusSel) => {
     const L = LES[owned[k]];
-    modal(`<div class="viewer"><button class="arrow" id="cvP" aria-label="Previous card">◀</button><div>${flipped ? `<div class="back" tabindex="0" role="button" aria-label="Card back. Activate to flip"><h4>${esc(L.title)}</h4><p style="margin:0 0 8px">${esc(L.tldr)}</p><h4>Key points</h4><ul style="padding-left:18px;margin:0 0 10px">${(L.keys || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul><button class="btn wide" id="cvQ" style="font-size:14px">Quiz me (2)</button></div>` : cardHTML(L)}</div><button class="arrow" id="cvN" aria-label="Next card">▶</button></div><p class="px" style="text-align:center;color:#F6F7EA;font-size:13px">Tap the card to flip</p>`, true);
+    modal(`<div class="viewer"><button class="arrow" id="cvP" aria-label="Previous card">◀</button><div>${flipped ? `<div class="back" tabindex="0" role="button" aria-label="Card back. Activate to flip"><h4>${esc(L.title)}</h4><p style="margin:0 0 8px">${esc(L.tldr)}</p><h4>Key points</h4><ul style="padding-left:18px;margin:0 0 10px">${(L.keys || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul><button class="btn wide" id="cvQ" style="font-size:14px">Quiz me (2)</button>${MODE === 'cloud' ? `<button class="btn ghost wide" id="cvD" style="font-size:14px;margin-top:8px;color:#0B0E20;box-shadow:0 0 0 3px #0B0E20">Discuss in locker room</button>` : ''}</div>` : cardHTML(L)}</div><button class="arrow" id="cvN" aria-label="Next card">▶</button></div><p class="px" style="text-align:center;color:#F6F7EA;font-size:13px">Tap the card to flip</p>`, true);
     const face = $('mbox').querySelector('.tc,.back');
-    if (face) { face.onclick = e => { if (e.target.id === 'cvQ') return; flipped = !flipped; draw('.tc,.back'); }; if (face.classList.contains('back')) face.onkeydown = e => { if (e.target === face && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); face.click(); } }; }
+    if (face) { face.onclick = e => { if (e.target.id === 'cvQ' || e.target.id === 'cvD') return; flipped = !flipped; draw('.tc,.back'); }; if (face.classList.contains('back')) face.onkeydown = e => { if (e.target === face && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); face.click(); } }; }
     $('cvP').onclick = () => { k = (k - 1 + owned.length) % owned.length; flipped = false; draw('#cvP'); };
     $('cvN').onclick = () => { k = (k + 1) % owned.length; flipped = false; draw('#cvN'); };
     if (focusSel) { const f = $('mbox').querySelector(focusSel); if (f) f.focus(); }
+    const dq = $('cvD'); if (dq) dq.onclick = () => { closeModal(); leaguePane = 'locker'; LK.open = null; LK.lesson = L.id; LK.filter = 'all'; location.hash = '#league'; };
     const q = $('cvQ'); if (q) q.onclick = () => { const wasRookie = cardState(L.id) === 'rookie'; closeModal(); runner({ steps: reviewSteps(pickItems(L.id, 2), 'Card quiz', { noCap: true, noGrade: true, extra: true }), mode: 'card', onDone: () => { questDone('card'); location.hash = '#cards'; route(); } }); };
   };
   draw();
@@ -790,23 +795,118 @@ function viewProfile() {
 }
 
 /* ================= league ================= */
-let leagueTab = 'week';
+let leagueTab = 'week', leaguePane = 'standings';
 async function viewLeague() {
-  APP.innerHTML = `<div class="stack"><h1 class="h1">League</h1><div id="lg"></div></div>`;
+  APP.innerHTML = `<div class="stack"><h1 class="h1">League</h1><div class="seg" role="tablist"><button data-p="standings" class="${leaguePane === 'standings' ? 'on' : ''}">Standings</button><button data-p="locker" class="${leaguePane === 'locker' ? 'on' : ''}">Locker room</button></div><div id="lg"></div></div>`;
+  APP.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { leaguePane = b.dataset.p; LK.open = null; viewLeague(); });
   const box = $('lg');
   const invite = `<div class="row"><button class="btn ghost" id="inv" style="font-size:13px">Copy invite link</button><span class="mute" id="invM" style="font-size:14px"></span></div>`;
   const wire = () => { const b = $('inv'); if (b) b.onclick = async () => { const u = location.origin + location.pathname; try { await navigator.clipboard.writeText(u); $('invM').textContent = 'Copied: ' + u; } catch (e) { $('invM').textContent = u; } }; };
-  if (MODE !== 'cloud') { box.innerHTML = `<div class="panel"><p class="big" style="margin:0">The friends league lives on the public site.</p><p class="mute">Open CBA Daily on the web, make an account, and invite friends to compete on weekly XP.</p></div>`; return; }
-  if (!ME) { box.innerHTML = `<div class="panel stack"><p class="big" style="margin:0">Make an account to join the league.</p><p class="mute" style="margin:0">Compete with friends on weekly XP. Streaks and mastery show too. Anything you've done as a guest carries over.</p><div class="row"><button class="btn" id="lgS">Create account</button><button class="btn ghost" id="lgL">Log in</button></div>${invite}</div>`; $('lgS').onclick = () => openAuth('signup'); $('lgL').onclick = () => openAuth('login'); wire(); return; }
+  if (MODE !== 'cloud') { box.innerHTML = `<div class="panel"><p class="big" style="margin:0">The friends league and locker room live on the public site.</p><p class="mute">Open CBA Daily on the web, make an account, and invite friends to compete and trade answers.</p></div>`; return; }
+  if (!ME) { box.innerHTML = `<div class="panel stack"><p class="big" style="margin:0">Make an account to join the league.</p><p class="mute" style="margin:0">Compete with friends on weekly XP, and post questions in the locker room for the group to answer. Anything you've done as a guest carries over.</p><div class="row"><button class="btn" id="lgS">Create account</button><button class="btn ghost" id="lgL">Log in</button></div>${invite}</div>`; $('lgS').onclick = () => openAuth('signup'); $('lgL').onclick = () => openAuth('login'); wire(); return; }
+  if (leaguePane === 'locker') return viewLocker(box);
   box.innerHTML = `<div class="seg"><button data-t="week" class="${leagueTab === 'week' ? 'on' : ''}">This week</button><button data-t="all" class="${leagueTab === 'all' ? 'on' : ''}">All-time</button></div><div class="panel" style="margin-top:12px" id="lgT"><p class="mute">Loading…</p></div>${invite}`;
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { leagueTab = b.dataset.t; viewLeague(); });
   wire();
   let data = null, error = null; try { ({ data, error } = await SB.rpc('league', { wk: weekKey() })); } catch (e) { error = e; }
-  if (!$('lgT')) return; // user navigated away while loading
+  if (!$('lgT')) return;
   if (error) { $('lgT').innerHTML = '<p class="mute">Could not load the league. Try again in a moment.</p>'; return; }
   let rows = (data || []).slice();
   if (leagueTab === 'all') rows.sort((a, b) => (b.mastered - a.mastered) || (b.xp - a.xp));
   $('lgT').innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Agent</th><th class="n">${leagueTab === 'week' ? 'Week XP' : 'Mastered'}</th><th class="n hide-sm">Streak</th><th class="n hide-sm">Acc.</th></tr></thead><tbody>${rows.map((r, i) => `<tr class="${r.username === ME.username ? 'me' : ''}"><td class="px">${i + 1}</td><td><span class="av" style="display:inline-block">${PX.avatar(String(r.avatar || 's1h0c0k0'), Number(r.level) || 1, '')}</span>@${esc(r.username)} <span class="tag hide-sm">LV ${Number(r.level) || 1}</span></td><td class="n px">${leagueTab === 'week' ? Number(r.xp_week) || 0 : Number(r.mastered) || 0}</td><td class="n hide-sm">${Number(r.streak) || 0}</td><td class="n hide-sm">${r.accuracy == null ? '–' : Number(r.accuracy) + '%'}</td></tr>`).join('') || '<tr><td colspan="5" class="mute">No agents yet. Invite a friend.</td></tr>'}</tbody></table></div><p class="mute" style="font-size:13px;margin:10px 0 0">Weekly XP counts up to 300 per day and resets Monday. Accuracy is shown, not ranked.</p>`;
+}
+
+/* ================= locker room (discussion) ================= */
+const LK = { filter: 'all', lesson: '', open: null, admin: null, poll: null };
+const ago = iso => { const s = Math.max(0, (Date.now() - new Date(iso)) / 1000); if (s < 60) return 'just now'; if (s < 3600) return Math.floor(s / 60) + 'm ago'; if (s < 86400) return Math.floor(s / 3600) + 'h ago'; return Math.floor(s / 86400) + 'd ago'; };
+const who = p => { p = p || {}; return `<span class="who"><span class="av">${PX.avatar(String(p.avatar || 's1h0c0k0').replace(/[^a-z0-9]/g, ''), Math.min(12, Math.max(1, Number(p.level) || 1)), '')}</span><b>@${esc(p.username || 'agent')}</b><span class="tag">LV ${Math.min(12, Math.max(1, Number(p.level) || 1))}</span></span>`; };
+const lessonLabel = id => { const L = LES[id]; return L ? `Day ${esc(L.day)} · ${esc(L.title)}` : ''; };
+function forumDay() { const t = today(); if (!S.forum || S.forum.date !== t) S.forum = { date: t, q: 0, r: 0 }; return S.forum; }
+async function creditBest() {
+  try { const { data } = await SB.rpc('my_best_answers'); const n = Number(data) || 0; const had = C('bestCredited'); if (n > had) { S.counters.bestCredited = n; addXP(20 * (n - had)); banner(`<div class="p2" style="font-size:16px">BEST ANSWER</div><p class="px" style="font-size:18px">A friend marked your reply as the best answer. +${20 * (n - had)} XP</p>`); checkBadges(); } } catch (e) {}
+}
+async function lockerDot() {
+  if (MODE !== 'cloud' || !ME) return;
+  try { const since = S.lastLocker || '1970-01-01T00:00:00Z'; const { count } = await SB.from('threads').select('id', { count: 'exact', head: true }).gt('last_activity', since); const d = $('lgDot'); if (d) { d.hidden = !count; d.textContent = count > 9 ? '9+' : count; } } catch (e) {}
+}
+async function viewLocker(box) {
+  clearInterval(LK.poll);
+  if (LK.admin == null) { try { const { data } = await SB.rpc('is_admin'); LK.admin = !!data; } catch (e) { LK.admin = false; } }
+  if (LK.open) return viewThread(box, LK.open);
+  const opts = LESSONS.map(l => `<option value="${esc(l.id)}" ${LK.lesson === l.id ? 'selected' : ''}>Day ${esc(l.day)} · ${esc(l.title)}</option>`).join('');
+  box.innerHTML = `<div class="stack"><div class="panel stack" style="gap:10px"><p class="big" style="margin:0">Stuck on a rule? Ask the league.</p><p class="mute" style="margin:0;font-size:15px">Explaining a rule to someone else is one of the best ways to lock it in. Best answers earn the answerer +20 XP.</p><button class="btn" id="lkNew">Ask a question</button></div>
+   <div class="row" style="justify-content:space-between"><div class="seg">${[['all', 'All'], ['open', 'Unanswered'], ['mine', 'Mine']].map(([k, t]) => `<button data-f="${k}" class="${LK.filter === k ? 'on' : ''}">${t}</button>`).join('')}</div><button class="btn ghost" id="lkRef" style="font-size:12px;min-height:44px;padding:8px 12px">Refresh</button></div>
+   <select class="inp" id="lkLes" aria-label="Filter by lesson"><option value="">All lessons</option>${opts}</select>
+   <div id="lkList" class="stack" style="gap:10px"><p class="mute">Loading…</p></div></div>`;
+  $('lkNew').onclick = () => composeThread(LK.lesson);
+  $('lkRef').onclick = () => viewLocker(box);
+  $('lkLes').onchange = e => { LK.lesson = e.target.value; viewLocker(box); };
+  box.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { LK.filter = b.dataset.f; viewLocker(box); });
+  let q = SB.from('threads').select('id,title,body,lesson_id,best_reply,reply_count,created_at,last_activity,user_id,profiles(username,avatar,level)').order('last_activity', { ascending: false }).limit(60);
+  if (LK.lesson) q = q.eq('lesson_id', LK.lesson);
+  if (LK.filter === 'open') q = q.is('best_reply', null);
+  if (LK.filter === 'mine') q = q.eq('user_id', ME.id);
+  const { data, error } = await q;
+  if (!$('lkList')) return;
+  if (error) { $('lkList').innerHTML = '<p class="mute">Could not load the locker room. Try Refresh.</p>'; return; }
+  S.lastLocker = new Date().toISOString(); saveLocal(); lockerDot(); creditBest();
+  $('lkList').innerHTML = (data || []).map(t => `<button class="thread" data-id="${Number(t.id)}"><div class="row" style="justify-content:space-between;gap:6px">${who(t.profiles)}<span class="mute" style="font-size:13px">${ago(t.last_activity)}</span></div><p class="tt">${esc(t.title)}</p>${t.lesson_id && LES[t.lesson_id] ? `<span class="tag">${lessonLabel(t.lesson_id)}</span>` : ''}<div class="row" style="gap:12px;margin-top:6px"><span class="px" style="font-size:12px">${Number(t.reply_count) || 0} repl${Number(t.reply_count) === 1 ? 'y' : 'ies'}</span>${t.best_reply ? '<span class="px" style="font-size:12px;color:var(--ok)">✓ Answered</span>' : '<span class="px" style="font-size:12px;color:var(--salmon)">Open</span>'}</div></button>`).join('') || `<div class="panel"><p class="mute" style="margin:0">${LK.filter === 'all' && !LK.lesson ? 'No questions yet. Be the first: what rule tripped you up?' : 'Nothing here yet.'}</p></div>`;
+  $('lkList').querySelectorAll('[data-id]').forEach(b => b.onclick = () => { LK.open = +b.dataset.id; viewLocker(box); });
+}
+function composeThread(lessonId) {
+  if (MODE !== 'cloud') return;
+  if (!ME) return openAuth('signup');
+  const opts = LESSONS.map(l => `<option value="${esc(l.id)}" ${lessonId === l.id ? 'selected' : ''}>Day ${esc(l.day)} · ${esc(l.title)}</option>`).join('');
+  modal(`<h2 class="h2">Ask the league</h2><form id="fT"><label class="fld"><span>Question</span><input class="inp" id="tT" maxlength="140" required placeholder="e.g. Does a sign-and-trade hard-cap the sending team too?"></label><label class="fld"><span>Details (optional)</span><textarea id="tB" maxlength="2000" placeholder="What you think the answer is, or what confused you"></textarea></label><label class="fld"><span>Lesson (optional)</span><select class="inp" id="tL"><option value="">No specific lesson</option>${opts}</select></label><div class="err" id="tE" role="alert"></div><button class="btn wide" type="submit">Post question</button></form><p class="mute" style="font-size:13px">Keep it about the CBA and be kind. Posts are visible to everyone with an account.</p>`);
+  $('fT').onsubmit = async e => {
+    e.preventDefault(); const btn = $('fT').querySelector('button[type=submit]'); btn.disabled = true;
+    const title = $('tT').value.trim(), body = $('tB').value.trim(), lesson_id = $('tL').value || null;
+    if (title.length < 3) { $('tE').textContent = 'Give your question a few more words.'; btn.disabled = false; return; }
+    const { data, error } = await SB.from('threads').insert({ title, body, lesson_id }).select('id').single();
+    if (error) { $('tE').textContent = /Slow down/.test(error.message) ? error.message : 'Could not post. Try again.'; btn.disabled = false; return; }
+    const f = forumDay(); if (f.q < 3) { f.q++; addXP(5); } inc('questions'); save(); checkBadges();
+    closeModal(); leaguePane = 'locker'; LK.open = data.id; if (location.hash !== '#league') location.hash = '#league'; else route();
+  };
+}
+async function viewThread(box, id) {
+  box.innerHTML = `<div class="stack"><button class="link" id="lkBack" style="text-align:left">◀ Locker room</button><div id="th"><p class="mute">Loading…</p></div></div>`;
+  $('lkBack').onclick = () => { LK.open = null; clearInterval(LK.poll); viewLocker(box); };
+  const [tr, rr] = await Promise.all([
+    SB.from('threads').select('id,title,body,lesson_id,best_reply,reply_count,created_at,user_id,profiles(username,avatar,level)').eq('id', id).maybeSingle(),
+    SB.from('replies').select('id,body,created_at,user_id,profiles(username,avatar,level),assists(user_id)').eq('thread_id', id).order('created_at', { ascending: true }),
+  ]);
+  if (!$('th')) return;
+  const t = tr.data;
+  if (tr.error || !t) { $('th').innerHTML = '<p class="mute">This question was removed or could not load.</p>'; return; }
+  const reps = (rr.data || []).slice();
+  const mineQ = t.user_id === ME.id;
+  const best = reps.find(r => r.id === t.best_reply);
+  const ordered = best ? [best, ...reps.filter(r => r !== best)] : reps;
+  const repHTML = r => { const n = (r.assists || []).length, gave = (r.assists || []).some(a => a.user_id === ME.id), mine = r.user_id === ME.id;
+    return `<div class="reply ${r.id === t.best_reply ? 'best' : ''}">${r.id === t.best_reply ? '<p class="px" style="margin:0 0 6px;font-size:12px;color:var(--ok)">✓ Best answer</p>' : ''}<div class="row" style="justify-content:space-between;gap:6px">${who(r.profiles)}<span class="mute" style="font-size:13px">${ago(r.created_at)}</span></div><p class="body">${esc(r.body)}</p><div class="row" style="gap:8px">
+      <button class="btn ghost sm ${gave ? 'on' : ''}" data-as="${Number(r.id)}" ${mine ? 'disabled title="You can\'t assist your own reply"' : ''} aria-pressed="${gave}">🏀 Assist${n ? ' · ' + n : ''}</button>
+      ${mineQ && !mine && r.id !== t.best_reply ? `<button class="btn ghost sm" data-best="${Number(r.id)}">Mark best answer</button>` : ''}
+      ${mine || LK.admin ? `<button class="btn ghost sm" data-del="${Number(r.id)}">Delete</button>` : ''}</div></div>`; };
+  $('th').innerHTML = `<div class="panel stack" style="gap:10px"><div class="row" style="justify-content:space-between;gap:6px">${who(t.profiles)}<span class="mute" style="font-size:13px">${ago(t.created_at)}</span></div><h2 class="h2" style="text-transform:none;letter-spacing:0;font-family:'Atkinson Hyperlegible',sans-serif">${esc(t.title)}</h2>${t.body ? `<p class="body">${esc(t.body)}</p>` : ''}
+    ${t.lesson_id && LES[t.lesson_id] ? `<div class="row"><span class="tag">${lessonLabel(t.lesson_id)}</span><button class="link" id="thStudy" style="min-height:44px">Study this lesson</button></div>` : ''}
+    ${mineQ || LK.admin ? `<div class="row"><button class="btn ghost sm" id="thDel">Delete question</button></div>` : ''}</div>
+   <p class="px" style="margin:6px 0 0;font-size:14px">${reps.length} repl${reps.length === 1 ? 'y' : 'ies'}${mineQ && reps.length && !best ? ' · tap "Mark best answer" on the one that helped' : ''}</p>
+   <div class="stack" style="gap:10px">${ordered.map(repHTML).join('') || '<p class="mute">No replies yet. Know the rule? Explain it.</p>'}</div>
+   <form id="fR" class="panel stack" style="gap:8px"><label class="fld" style="margin:0"><span>Your answer</span><textarea id="rB" maxlength="2000" required placeholder="Explain it like you're telling a client. Cite the lesson or cbaguide.com if you can."></textarea></label><div class="err" id="rE" role="alert"></div><button class="btn" type="submit">Post reply</button></form>`;
+  const reload = () => viewThread(box, id);
+  const st = $('thStudy'); if (st) st.onclick = () => startLesson(t.lesson_id);
+  const td = $('thDel'); if (td) { let armed = false; td.onclick = async () => { if (!armed) { armed = true; td.textContent = 'Tap again to delete'; return; } const { error } = await SB.from('threads').delete().eq('id', id); if (!error) { LK.open = null; viewLocker(box); } }; }
+  $('th').querySelectorAll('[data-del]').forEach(b => { let armed = false; b.onclick = async () => { if (!armed) { armed = true; b.textContent = 'Tap again'; return; } await SB.from('replies').delete().eq('id', +b.dataset.del); reload(); }; });
+  $('th').querySelectorAll('[data-as]').forEach(b => b.onclick = async () => { b.disabled = true; const rid = +b.dataset.as; if (b.getAttribute('aria-pressed') === 'true') await SB.from('assists').delete().eq('reply_id', rid).eq('user_id', ME.id); else await SB.from('assists').insert({ reply_id: rid }); reload(); });
+  $('th').querySelectorAll('[data-best]').forEach(b => b.onclick = async () => { b.disabled = true; const { error } = await SB.from('threads').update({ best_reply: +b.dataset.best }).eq('id', id); if (error) { b.disabled = false; return; } reload(); });
+  $('fR').onsubmit = async e => {
+    e.preventDefault(); const btn = $('fR').querySelector('button[type=submit]'); const body = $('rB').value.trim(); if (!body) return; btn.disabled = true;
+    const { error } = await SB.from('replies').insert({ thread_id: id, body });
+    if (error) { $('rE').textContent = /Slow down/.test(error.message) ? error.message : 'Could not post. Try again.'; btn.disabled = false; return; }
+    const f = forumDay(); if (f.r < 5) { f.r++; addXP(5); } inc('replies'); save(); checkBadges(); reload();
+  };
+  clearInterval(LK.poll);
+  LK.poll = setInterval(async () => { if (!$('fR') || document.hidden) { if (!$('fR')) clearInterval(LK.poll); return; } if ($('rB').value) return; const { count } = await SB.from('replies').select('id', { count: 'exact', head: true }).eq('thread_id', id); if (count !== reps.length && $('fR') && !$('rB').value) reload(); }, 20000);
 }
 
 /* ================= sync ================= */
@@ -874,7 +974,7 @@ async function onSession(session) {
   let uname = null; try { const { data } = await SB.from('profiles').select('username').eq('id', session.user.id).maybeSingle(); uname = data && data.username; } catch (e) {}
   ME = { id: session.user.id, username: uname || 'agent', email: session.user.email }; acctBtn();
   if (/access_token|error_description|type=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search + '#today');
-  await pull(); refresh();
+  await pull(); refresh(); lockerDot();
 }
 async function logout() { await SB.auth.signOut(); ME = null; ready = false; const keep = S.profile; S = fresh(); S.profile = keep; saveLocal(); closeModal(); location.hash = '#today'; route(); }
 function acctBtn() { const b = $('acctBtn'); if (b) b.textContent = ME ? '@' + ME.username : 'Log in'; }
@@ -923,7 +1023,8 @@ function route() {
   let h = location.hash.slice(1) || 'today'; if (!VIEWS[h]) h = 'today';
   document.body.classList.remove('focus'); if (!$('modal').hidden) closeModal();
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === TAB[h]));
-  VIEWS[h](); header(); window.scrollTo(0, 0);
+  if (h !== 'league') clearInterval(LK.poll);
+  VIEWS[h](); header(); window.scrollTo(0, 0); if (h === 'today') lockerDot();
 }
 window.addEventListener('hashchange', () => { if (RUN) { const o = RUN; RUN = null; document.body.classList.remove('focus'); o.onExit && o.onExit(o); } route(); });
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href^="#"]'); if (a && a.getAttribute('href') === (location.hash || '#today') && !RUN) { e.preventDefault(); route(); } });
