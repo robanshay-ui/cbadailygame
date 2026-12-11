@@ -24,7 +24,7 @@ const reduceMotion = () => window.matchMedia && matchMedia('(prefers-reduced-mot
 /* ================= state ================= */
 const KEY = 'cbaDaily.v2';
 const NOTE_MAX = 400; // explain-it-back notes are synced inside progress.state (DB limit: < 200000 bytes)
-const fresh = () => ({ v: 2, xp: 0, xpDay: {}, lessons: {}, concepts: {}, bosses: {}, badges: {}, counters: {}, quests: null, notes: {}, stats: { right: 0, total: 0 }, streak: { count: 0, last: '', best: 0, freezes: 2, days: 0, note: '' }, rev: { date: '', n: 0, extra: 0 }, profile: { look: 's1h0c0k0', theme: 'dark', timer: false, hide: false }, lastActive: '', away: 0 });
+const fresh = () => ({ v: 2, xp: 0, xpDay: {}, lessons: {}, concepts: {}, bosses: {}, badges: {}, counters: {}, quests: null, notes: {}, stats: { right: 0, total: 0 }, streak: { count: 0, last: '', best: 0, freezes: 2, days: 0, note: '' }, rev: { date: '', n: 0, extra: 0 }, profile: { look: 'v100000000', theme: 'dark', timer: false, hide: false, music: 'title', sfx: true }, vc: 0, vcTotal: 0, owned: {}, tokens: 1, tokenDay: '', hoops: { best: 0, plays: 0 }, gameVC: { date: '', n: 0 }, lastSeen: 0, lastActive: '', away: 0 });
 let S = fresh();
 try {
   const raw = localStorage.getItem(KEY);
@@ -35,6 +35,16 @@ const saveLocal = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } 
 const save = () => { saveLocal(); queuePush(); };
 const C = c => S.counters[c] || 0;
 const inc = (c, n = 1) => { S.counters[c] = C(c) + n; };
+/* ---- VC economy ---- */
+let COMBO = 0;
+function addVC(n, label) { n = Math.max(0, Math.round(n)); if (!n) return 0; S.vc = (S.vc || 0) + n; S.vcTotal = (S.vcTotal || 0) + n; vcChip('+' + n + ' VC' + (label ? ' · ' + label : '')); return n; }
+function spendVC(n) { if ((S.vc || 0) < n) return false; S.vc -= n; save(); return true; }
+function vcChip(t) { const c = document.createElement('div'); c.className = 'xpchip vc'; c.textContent = t; document.body.appendChild(c); setTimeout(() => c.remove(), 950); }
+function scoreAns(ok) { S.stats.total++; if (ok) S.stats.right++; if (ok) { COMBO++; addVC(2); if (COMBO % 3 === 0) { addVC(5, 'COMBO x' + COMBO); try { AR.sfx('coin'); } catch (e) {} } } else COMBO = 0; }
+function grantToken() { S.tokens = Math.min(5, (S.tokens || 0) + 1); }
+function useToken() { if ((S.tokens || 0) <= 0) return false; S.tokens--; save(); header(); return true; }
+function gameVCLeft() { const t = today(); if (!S.gameVC || S.gameVC.date !== t) S.gameVC = { date: t, n: 0 }; return Math.max(0, 40 - S.gameVC.n); }
+function gameVC(n) { const left = gameVCLeft(); const got = Math.min(left, Math.max(0, n)); S.gameVC.n += got; if (got) addVC(got, 'Shootaround'); save(); return got; }
 
 /* ================= levels / xp ================= */
 const LEVELS = [[1, 'Intern', 0], [2, 'Agency Assistant', 300], [3, 'Associate', 800], [4, 'Cap Analyst', 1500], [5, 'Recruiting Coordinator', 2400], [6, 'Junior Agent', 3600], [7, 'Agent', 5000], [8, 'Senior Agent', 6800], [9, 'NBPA Candidate', 9000], [10, 'Certified Agent', 12000], [11, 'Agency Partner', 15000], [12, 'Super-Agent', 18500]];
@@ -72,7 +82,7 @@ function creditDay() {
   save(); checkBadges();
 }
 function shownStreak() { const st = S.streak; if (!st.last) return 0; const gap = dayDiff(st.last, today()); if (gap <= 1) return st.count; return st.freezes >= gap - 1 ? st.count : 0; }
-function touchActive() { const t = today(); if (S.lastActive && S.lastActive !== t) { const gap = dayDiff(S.lastActive, t); if (gap >= 5) S.away = gap; if (gap >= 3) breakReset(); } S.lastActive = t; }
+function touchActive() { const t = today(); if (S.tokenDay !== t) { S.tokenDay = t; grantToken(); if (S.lastActive) addVC(10, 'daily'); } if (S.lastActive && S.lastActive !== t) { const gap = dayDiff(S.lastActive, t); if (gap >= 5) S.away = gap; if (gap >= 3) breakReset(); } S.lastActive = t; }
 
 /* ================= spaced repetition (Leitner-6) ================= */
 const INT = [1, 3, 7, 14, 30, 60];
@@ -150,6 +160,9 @@ const BADGES = [
   ['light', 'Lightning Hands', 'Perfect timed Lightning Round', () => C('lightPerfect') >= 1],
   ['voice', 'Locker Room Voice', 'Post 5 replies', () => C('replies') >= 5],
   ['mentor', 'Mentor', '3 best answers', () => C('bestCredited') >= 3],
+  ['shopper', 'First Drip', 'Buy your first item', () => Object.keys(S.owned || {}).length >= 1],
+  ['drip', 'Fit Check', 'Own 10 items', () => Object.keys(S.owned || {}).length >= 10],
+  ['baller', 'Baller', 'Score 40+ in a ranked Shootaround', () => (S.hoops && S.hoops.best) >= 40],
   ['book', 'Whole Book', 'All lessons complete', () => LESSONS.length > 0 && lessonsDone() >= LESSONS.length],
   ['certified', 'Certified', 'All bosses defeated', () => BOSSES.length > 0 && bossesWon() >= BOSSES.length],
 ];
@@ -164,13 +177,13 @@ function quests() {
   if (!S.quests || S.quests.date !== t) { const keys = Object.keys(QUESTS); const r = PX.rng(PX.hash(t)); const pickd = []; while (pickd.length < 3) { const k = keys[Math.floor(r() * keys.length)]; if (!pickd.includes(k)) pickd.push(k); } S.quests = { date: t, list: pickd.map(id => ({ id, done: false })), bonus: false }; save(); }
   return S.quests;
 }
-function questDone(id) { const q = quests(); const it = q.list.find(x => x.id === id); if (!it || it.done) return; it.done = true; addXP(15); if (q.list.every(x => x.done) && !q.bonus) { q.bonus = true; addXP(20); } save(); }
+function questDone(id) { const q = quests(); const it = q.list.find(x => x.id === id); if (!it || it.done) return; it.done = true; addXP(15); addVC(10); if (q.list.every(x => x.done) && !q.bonus) { q.bonus = true; addXP(20); } save(); }
 const sessionDoneToday = () => S.streak.last === today() || Object.values(S.lessons).some(l => l.doneDate === today() || l.quickDate === today()) || Object.values(S.bosses).some(b => b.lastDate === today());
 
 /* ================= header ================= */
 function header() {
   const lv = levelOf(S.xp), nxt = LEVELS[lv[0]] || null;
-  $('hStreak').textContent = shownStreak(); $('hFreeze').textContent = S.streak.freezes; $('hLevel').textContent = lv[0];
+  $('hStreak').textContent = shownStreak(); $('hFreeze').textContent = S.streak.freezes; $('hLevel').textContent = lv[0]; const hv = $('hVC'); if (hv) hv.textContent = (S.vc || 0).toLocaleString();
   const pct = nxt ? (S.xp - lv[2]) / (nxt[2] - lv[2]) : 1;
   $('xpbar').innerHTML = Array.from({ length: 20 }, (_, i) => `<i class="${i < Math.round(pct * 20) ? 'on' : ''}"></i>`).join('');
   $('xpbar').title = nxt ? `${S.xp - lv[2]} / ${nxt[2] - lv[2]} XP to ${nxt[1]}` : 'Max level';
@@ -360,7 +373,7 @@ function renderRef(api, L, ref, cb, o = {}) {
   if (ref === 'in') return renderInteractive(api, L.interactive, cb, L);
 }
 function onAnswer(api, r, xpFirst, opts = {}) {
-  S.stats.total++; if (r.correct) S.stats.right++;
+  scoreAns(r.correct);
   let xp = r.correct ? (r.hinted ? 2 : xpFirst) : (opts.missXP || 0);
   if (opts.retry && r.correct) xp = 2;
   if (xp) addXP(xp, opts.extra); else save();
@@ -392,7 +405,7 @@ function lessonSteps(L, mode) {
     const draw = () => { api.el.innerHTML = `<p class="tag">Worked example</p><div class="panel" style="margin-top:10px"><div class="prose">${sents.slice(0, shown).map(s => `<p style="font-size:18px;${/\d/.test(s) ? 'font-weight:700' : ''}">${esc(s.trim())}</p>`).join('')}</div></div>${src()}`; api.main(shown < sents.length ? 'Next line' : 'Got it', shown < sents.length ? () => { shown++; draw(); } : api.next); };
     draw();
   });
-  if (L.interactive) add('in', api => { api.el.innerHTML = `<div class="row" style="margin-bottom:8px"><span class="tag" style="background:var(--salmon);color:#0B0E20">Your turn</span></div>`; renderInteractive(api, L.interactive, r => { RUN.results.in = r.correct; if (r.correct || r.solved) addXP(10); S.stats.total++; if (r.correct) S.stats.right++; save(); api.main('Next', api.next); }, L); });
+  if (L.interactive) add('in', api => { api.el.innerHTML = `<div class="row" style="margin-bottom:8px"><span class="tag" style="background:var(--salmon);color:#0B0E20">Your turn</span></div>`; renderInteractive(api, L.interactive, r => { RUN.results.in = r.correct; if (r.correct || r.solved) addXP(10); scoreAns(r.correct); save(); api.main('Next', api.next); }, L); });
   if (L.myth && L.myth.length >= 2) add('myth', api => {
     api.el.innerHTML = `<p class="tag">Myth or fact?</p>`;
     renderMCQ(api, { type: 'tf', q: L.myth[0], o: ['True', 'False'], a: 1, w: '' }, r => {
@@ -454,12 +467,12 @@ function finishLesson(id, mode, o) {
   if (mode === 'quick') {
     rec.quick = true; rec.quickDate = t; inc('quick');
     rec.seen = rec.seen || []; if (!rec.seen.includes('pre')) rec.seen.push('pre'); // the full lesson resumes at chunk 2 (no warm guess after learning the rule)
-    startConcept(id, 1); addXP(20); creditDay();
+    startConcept(id, 1); addXP(20); addVC(10); creditDay();
   } else {
     const keys = ['q1', 'q2', 'q3', 'q4', 'cz', 'in'];
     const score = keys.filter(k => rec.res[k] === true).length;
     const first = !rec.done; rec.done = true; rec.doneDate = t; rec.score = score;
-    if (first) { startConcept(id, score >= 5 ? 2 : 1); addXP(50); }
+    if (first) { startConcept(id, score >= 5 ? 2 : 1); addXP(50); addVC(25); grantToken(); }
     creditDay();
   }
   if (o.clozeClean) questDone('cloze');
@@ -503,7 +516,7 @@ function reviewSteps(items, label, opts = {}) {
       if (!opts.noCap) { revLeft(); S.rev.n++; }
       if (S.rev.n >= 6 && !opts.noCap) creditDay();
       streak3 = r.correct ? streak3 + 1 : 0; if (streak3 >= 3) questDone('rev3');
-      S.stats.total++; if (r.correct) S.stats.right++;
+      scoreAns(r.correct);
       addXP(r.correct ? 3 : 1, opts.extra);
       if (tally[it.id].length === need[it.id] && !opts.noGrade) { const mv = gradeConcept(it.id, tally[it.id]); if (mv === 'up') $('rFb').insertAdjacentHTML('beforeend', `<div class="px" style="font-size:13px;color:#FEE79F;margin-left:40px">▲ ${esc(L.title)} moved up a box</div>`); opts.onGrade && opts.onGrade(it.id, mv); }
       api.main('Next', api.next);
@@ -517,7 +530,7 @@ function startReview(extra) {
   if (!items.length) { if (location.hash === '#review') route(); else location.hash = '#review'; return; }
   const moved = { up: 0, down: 0, stay: 0 };
   runner({ steps: reviewSteps(items, extra ? 'Extra reps' : 'Review', { extra, noCap: extra, onGrade: (id, mv) => moved[mv]++ }), mode: 'review',
-    onDone: () => { document.body.classList.remove('focus'); APP.innerHTML = `<div class="panel" style="max-width:600px;margin:auto;text-align:center"><div class="p2" style="font-size:16px;color:var(--goldInk)">REVIEW DONE</div><p class="big">${items.length} items · ${moved.up} concept${moved.up === 1 ? '' : 's'} moved up</p><p class="mute">${moved.down ? `${moved.down} will come back tomorrow for another rep.` : 'Everything holds. Nice.'}</p><a class="btn" href="#today" style="text-decoration:none">Back to the arena</a></div>`; header(); checkBadges(); } });
+    onDone: () => { document.body.classList.remove('focus'); if (!extra && items.length >= 4) { addVC(10); grantToken(); save(); } APP.innerHTML = `<div class="panel" style="max-width:600px;margin:auto;text-align:center"><div class="p2" style="font-size:16px;color:var(--goldInk)">REVIEW DONE</div><p class="big">${items.length} items · ${moved.up} concept${moved.up === 1 ? '' : 's'} moved up</p><p class="mute">${moved.down ? `${moved.down} will come back tomorrow for another rep.` : 'Everything holds. Nice.'}</p><a class="btn" href="#today" style="text-decoration:none">Back to the arena</a></div>`; header(); checkBadges(); } });
 }
 function viewReview() {
   const n = readyCount(), due = dueIds();
@@ -562,7 +575,7 @@ function startBoss(w) {
     const L = LES[it.id];
     api.el.innerHTML = `<div class="row" style="margin-bottom:8px"><span class="tag">${esc(L.title)}</span></div>`;
     renderRef(api, L, it.ref, r => {
-      S.stats.total++; if (r.correct) S.stats.right++;
+      scoreAns(r.correct);
       if (r.correct) { state.hp = Math.max(0, state.hp - dmg); addXP(5); $('rTop').innerHTML = top(); const sp = document.querySelector('#rTop .bossSprite'); if (sp) sp.classList.add('hit'); chip('+' + (dmg === 1 ? 8 : 4) + ' DMG'); }
       else { state.missed.push(it.id); }
       save();
@@ -586,8 +599,8 @@ function bossResult(w, state, rec, name) {
   const won = state.hp <= 0;
   rec = S.bosses[w] || (S.bosses[w] = { attempts: 0, won: false }); // S may have been replaced by a sync merge mid-fight
   rec.attempts = (rec.attempts || 0) + 1; rec.lastDate = today();
-  if (won) { const first = !rec.won && rec.attempts === 1; rec.won = true; if (first) { rec.firstTry = true; S.streak.freezes = Math.min(3, S.streak.freezes + 1); } addXP(150); }
-  else { addXP(50); [...new Set(state.missed)].forEach(id => { if (S.concepts[id]) { S.concepts[id].box = 1; S.concepts[id].due = addDays(today(), 1); } }); }
+  if (won) { const first = !rec.won && rec.attempts === 1; rec.won = true; if (first) { rec.firstTry = true; S.streak.freezes = Math.min(3, S.streak.freezes + 1); } addXP(150); addVC(60); grantToken(); }
+  else { addXP(50); addVC(15); [...new Set(state.missed)].forEach(id => { if (S.concepts[id]) { S.concepts[id].box = 1; S.concepts[id].due = addDays(today(), 1); } }); }
   creditDay(); save(); checkBadges();
   document.body.classList.remove('focus');
   const left = [...new Set(state.missed)].slice(0, 3);
@@ -612,7 +625,7 @@ function startLightning() {
     api.main('Press start', () => { start = Date.now(); if (timed) timer = setInterval(() => { const left = 60 - Math.floor((Date.now() - start) / 1000); const l = $('rLeft'); if (l) l.textContent = Math.max(0, left) + 's'; if (left <= 0) { over = true; clearInterval(timer); if (RUN) { RUN.i = RUN.steps.length; showStep(); } } }, 250); api.next(); });
   } }];
   const missed = [];
-  items.forEach(it => steps.push({ key: null, render: api => { const q = LES[it.id].quiz[it.i]; renderMCQ(api, q, r => { if (r.correct) right++; else missed.push(q); addXP(r.correct ? 3 : 0, true); api.next(); }, { silent: true, hint: false }); } }));
+  items.forEach(it => steps.push({ key: null, render: api => { const q = LES[it.id].quiz[it.i]; renderMCQ(api, q, r => { scoreAns(r.correct); if (r.correct) right++; else missed.push(q); addXP(r.correct ? 3 : 0, true); api.next(); }, { silent: true, hint: false }); } }));
   runner({ steps, mode: 'light', onExit: () => clearInterval(timer), onDone: () => {
     clearInterval(timer); questDone('light');
     if (timed && !over && right === 10) inc('lightPerfect');
@@ -705,6 +718,7 @@ function viewToday() {
      ${r ? `<button class="link" id="goRev">${r} reviews ready →</button>` : '<p class="mute" style="font-size:14px;margin:8px 0 0">No reviews waiting.</p>'}</div>
     <div class="panel"><p class="px" style="margin:0 0 4px;font-size:14px">Daily quests</p>${dayDone ? q.list.map(x => `<div class="quest ${x.done ? 'done' : ''}"><span class="ck"></span><span style="font-size:15px">${esc(QUESTS[x.id])}</span><span class="px gold" style="margin-left:auto;font-size:12px">+15</span></div>`).join('') : '<p class="mute" style="font-size:14px">Unlock after today\'s session.</p>'}</div>
    </div>
+   <div class="panel"><div class="row" style="justify-content:space-between;margin-bottom:10px"><p class="px" style="margin:0;font-size:14px">Arcade</p><span class="px gold" style="font-size:13px">${(S.vc || 0).toLocaleString()} VC · ${S.tokens || 0} token${(S.tokens || 0) === 1 ? '' : 's'}</span></div><div class="grid2" style="gap:10px"><a class="btn alt" href="#hoops" style="text-decoration:none;text-align:center">🏀 Shootaround · best ${(S.hoops && S.hoops.best) || 0}</a><a class="btn alt" href="#shop" style="text-decoration:none;text-align:center">🛒 Pro Shop</a><a class="btn ghost" href="#arcade" style="text-decoration:none;text-align:center">Title screen</a></div></div>
    ${dayDone ? `<div class="panel"><p class="px" style="margin:0 0 10px;font-size:14px">Extra credit · half XP</p><div class="grid2" style="gap:10px"><button class="btn alt" id="xLight">Lightning round</button><button class="btn alt" id="xReps">Extra reps</button><button class="btn alt" id="xDesk">Agent desk</button></div></div>` : ''}
   </div>`;
   const on = (id, fn) => { const b = $(id); if (b) b.onclick = fn; };
@@ -764,6 +778,8 @@ function viewMore() {
   const lv = levelOf(S.xp);
   APP.innerHTML = `<div class="stack"><h1 class="h1">More</h1><div class="grid2">
    <a class="panel" href="#map" style="text-decoration:none;color:inherit"><p class="px" style="margin:0;font-size:18px">Season map</p><p class="mute" style="margin:6px 0 0">All 13 weeks, search, study any lesson.</p></a>
+   <a class="panel" href="#shop" style="text-decoration:none;color:inherit"><p class="px" style="margin:0;font-size:18px">Pro Shop</p><p class="mute" style="margin:6px 0 0">Spend VC on jerseys, kicks, hats and gear.</p></a>
+   <a class="panel" href="#arcade" style="text-decoration:none;color:inherit"><p class="px" style="margin:0;font-size:18px">Arcade</p><p class="mute" style="margin:6px 0 0">Title screen, music and Shootaround.</p></a>
    <a class="panel" href="#tools" style="text-decoration:none;color:inherit"><p class="px" style="margin:0;font-size:18px">Payroll ladder</p><p class="mute" style="margin:6px 0 0">See which tools a team keeps at any payroll.</p></a>
    <a class="panel" href="#profile" style="text-decoration:none;color:inherit"><div class="row" style="flex-wrap:nowrap"><div style="width:48px">${PX.avatar(S.profile.look, lv[0])}</div><div><p class="px" style="margin:0;font-size:18px">Profile & badges</p><p class="mute" style="margin:4px 0 0">${esc(lv[1])} · ${Object.values(S.badges).filter(v => typeof v === 'string').length} badges</p></div></div></a>
    <div class="panel"><p class="px" style="margin:0;font-size:18px">About</p><p class="mute" style="margin:6px 0 0;font-size:15px">Every rule and figure is checked against <a href="https://cbaguide.com" target="_blank" rel="noopener" style="color:var(--goldInk)">cbaguide.com</a>. For learning, not legal advice.</p></div>
@@ -771,17 +787,19 @@ function viewMore() {
 }
 function viewProfile() {
   const lv = levelOf(S.xp), L = PX.parseLook(S.profile.look);
-  const set = (k, v) => { const o = PX.parseLook(S.profile.look); o[k] = v; S.profile.look = `s${o.s}h${o.h}c${o.c}k${o.k}`; save(); viewProfile(); };
+  const set = (k, v) => { const o = PX.parseLook(S.profile.look); o[k] = v; S.profile.look = PX.lookCode(o); save(); viewProfile(); };
   APP.innerHTML = `<div class="stack"><a class="link" href="#more">◀ More</a>
    <div class="panel"><div class="row" style="flex-wrap:nowrap;gap:18px"><div style="width:110px;flex:none;background:var(--crowd);padding:10px;border:4px solid #000">${PX.avatar(S.profile.look, lv[0])}</div><div><h1 class="h1">${esc(ME ? '@' + ME.username : 'Guest agent')}</h1><p class="px gold" style="margin:6px 0 0">LV ${lv[0]} · ${esc(lv[1])}</p><p class="mute" style="margin:4px 0 0">${S.xp.toLocaleString()} XP · best streak ${S.streak.best} · ${lessonsDone()}/${LESSONS.length} lessons · ${masteredN()} mastered</p></div></div>
     <p class="px" style="font-size:13px;margin:16px 0 6px">Skin</p><div class="swatches">${PX.SKIN.map((c, i) => `<button style="background:${c}" class="${L.s === i ? 'on' : ''}" data-s="${i}" aria-label="Skin tone ${i + 1}"></button>`).join('')}</div>
     <p class="px" style="font-size:13px;margin:12px 0 6px">Hair style</p><div class="seg">${['Short', 'Full', 'Fade'].map((t, i) => `<button class="${L.h === i ? 'on' : ''}" data-h="${i}">${t}</button>`).join('')}</div>
     <p class="px" style="font-size:13px;margin:12px 0 6px">Hair color</p><div class="swatches">${PX.HAIRC.map((c, i) => `<button style="background:${c}" class="${L.k === i ? 'on' : ''}" data-k="${i}" aria-label="Hair color ${i + 1}"></button>`).join('')}</div>
     <p class="px" style="font-size:13px;margin:12px 0 6px">Suit</p><div class="swatches">${PX.SUIT.map((c, i) => `<button style="background:${c}" class="${L.c === i ? 'on' : ''}" data-c="${i}" aria-label="Suit color ${i + 1}"></button>`).join('')}</div>
-    <p class="mute" style="font-size:13px">Your agent gets new gear every level: lanyard, clipboard, tie, calculator, whistle, briefcase, blazer, headset, study book, gold badge, watch, shades.</p></div>
+    <p><a class="btn alt" href="#shop" style="text-decoration:none">🛒 Pro Shop: jerseys, kicks, hats</a></p><p class="mute" style="font-size:13px">Your agent gets new gear every level: lanyard, clipboard, tie, calculator, whistle, briefcase, blazer, headset, study book, gold badge, watch, shades.</p></div>
    <div class="panel"><h2 class="h2" style="margin-bottom:12px">Badges</h2><div class="badges">${BADGES.map(([id, name, how]) => `<div class="badge ${typeof S.badges[id] === 'string' ? 'got' : ''}"><span class="px">${esc(name)}</span>${esc(how)}</div>`).join('')}</div></div>
    <div class="panel stack"><h2 class="h2">Settings</h2>
     <div class="row"><span style="flex:1">Theme</span><div class="seg"><button class="${S.profile.theme !== 'light' ? 'on' : ''}" data-th="dark">Arena night</button><button class="${S.profile.theme === 'light' ? 'on' : ''}" data-th="light">Day game</button></div></div>
+    <div class="row"><span style="flex:1">Music</span><div class="seg">${[['off', 'Off'], ['title', 'Title screen'], ['always', 'Always']].map(([k, t]) => `<button class="${(S.profile.music || 'title') === k ? 'on' : ''}" data-mu="${k}">${t}</button>`).join('')}</div></div>
+    <label class="row"><input type="checkbox" id="pSfx" ${S.profile.sfx !== false ? 'checked' : ''} style="width:22px;height:22px"> Sound effects</label>
     <label class="row"><input type="checkbox" id="pTimer" ${S.profile.timer ? 'checked' : ''} style="width:22px;height:22px"> Lightning Round timer on by default</label>
     ${MODE === 'cloud' ? `<label class="row"><input type="checkbox" id="pHide" ${S.profile.hide ? 'checked' : ''} style="width:22px;height:22px"> Hide me from the league</label>` : ''}
     <div class="row"><button class="btn ghost" id="pExport" style="font-size:13px">Copy my progress (JSON)</button><button class="btn ghost" id="pReset" style="font-size:13px">Reset progress…</button></div><div id="pMsg" class="mute" style="font-size:14px"></div>
@@ -791,6 +809,8 @@ function viewProfile() {
   APP.querySelectorAll('[data-k]').forEach(b => b.onclick = () => set('k', +b.dataset.k));
   APP.querySelectorAll('[data-c]').forEach(b => b.onclick = () => set('c', +b.dataset.c));
   APP.querySelectorAll('[data-th]').forEach(b => b.onclick = () => { S.profile.theme = b.dataset.th; save(); header(); viewProfile(); });
+  APP.querySelectorAll('[data-mu]').forEach(b => b.onclick = () => { S.profile.music = b.dataset.mu; save(); if (b.dataset.mu === 'always') AR.startMusic('title'); else AR.stopMusic(); viewProfile(); });
+  $('pSfx').onchange = e => { S.profile.sfx = e.target.checked; save(); };
   $('pTimer').onchange = e => { S.profile.timer = e.target.checked; save(); };
   const ph = $('pHide'); if (ph) ph.onchange = e => { S.profile.hide = e.target.checked; save(); };
   $('pExport').onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(S)); $('pMsg').textContent = 'Copied.'; } catch (e) { $('pMsg').textContent = 'Copy blocked here.'; } };
@@ -853,13 +873,13 @@ async function viewStandings(box, invite, wire) {
   }
   async function drawTable() {
     let data = null, error = null;
-    try { ({ data, error } = cur ? await SB.rpc('league_standings', { lid: cur.id, wk: weekKey() }) : await SB.rpc('league', { wk: weekKey() })); } catch (e) { error = e; }
+    try { ({ data, error } = cur ? await SB.rpc('league_standings2', { lid: cur.id, wk: weekKey() }) : await SB.rpc('league2', { wk: weekKey() })); if (error) ({ data, error } = cur ? await SB.rpc('league_standings', { lid: cur.id, wk: weekKey() }) : await SB.rpc('league', { wk: weekKey() })); } catch (e) { error = e; }
     if (!$('lgT')) return;
     if (error) { $('lgT').innerHTML = '<p class="mute">Could not load the standings. Try again in a moment.</p>'; return; }
-    let rows = (data || []).slice();
+    let rows = Array.isArray(data) ? data.slice() : [];
     const inv = rows.filter(r => r.status === 'invited'); rows = rows.filter(r => r.status !== 'invited');
     if (leagueTab === 'all') rows.sort((a, b) => (b.mastered - a.mastered) || (b.xp - a.xp));
-    $('lgT').innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Agent</th><th class="n">${leagueTab === 'week' ? 'Week XP' : 'Mastered'}</th><th class="n hide-sm">Streak</th><th class="n hide-sm">Acc.</th></tr></thead><tbody>${rows.map((r, i) => `<tr class="${r.username === ME.username ? 'me' : ''}"><td class="px">${i + 1}</td><td><span class="av" style="display:inline-block">${PX.avatar(String(r.avatar || 's1h0c0k0').replace(/[^a-z0-9]/g, ''), Number(r.level) || 1, '')}</span>@${esc(r.username)} <span class="tag hide-sm">LV ${Number(r.level) || 1}</span></td><td class="n px">${leagueTab === 'week' ? Number(r.xp_week) || 0 : Number(r.mastered) || 0}</td><td class="n hide-sm">${Number(r.streak) || 0}</td><td class="n hide-sm">${r.accuracy == null ? '–' : Number(r.accuracy) + '%'}</td></tr>`).join('') || '<tr><td colspan="5" class="mute">No agents yet. Invite a friend.</td></tr>'}${inv.map(r => `<tr style="opacity:.55"><td></td><td>@${esc(r.username)} <span class="tag">invited</span></td><td class="n">–</td><td class="n hide-sm"></td><td class="n hide-sm"></td></tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:13px;margin:10px 0 0">Weekly XP counts up to 300 per day and resets Monday. Accuracy is shown, not ranked.</p>`;
+    $('lgT').innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Agent</th><th class="n">${leagueTab === 'week' ? 'Week XP' : 'Mastered'}</th><th class="n hide-sm">Streak</th><th class="n hide-sm">Acc.</th><th class="n" title="Shootaround high score">🏀</th></tr></thead><tbody>${rows.map((r, i) => `<tr class="${r.username === ME.username ? 'me' : ''}"><td class="px">${i + 1}</td><td><span class="av" style="display:inline-block">${PX.avatar(String(r.avatar || 's1h0c0k0').replace(/[^a-z0-9]/g, ''), Number(r.level) || 1, '')}</span>@${esc(r.username)} <span class="tag hide-sm">LV ${Number(r.level) || 1}</span></td><td class="n px">${leagueTab === 'week' ? Number(r.xp_week) || 0 : Number(r.mastered) || 0}</td><td class="n hide-sm">${Number(r.streak) || 0}</td><td class="n hide-sm">${r.accuracy == null ? '–' : Number(r.accuracy) + '%'}</td><td class="n px">${Number(r.hoops) || 0}</td></tr>`).join('') || '<tr><td colspan="6" class="mute">No agents yet. Invite a friend.</td></tr>'}${inv.map(r => `<tr style="opacity:.55"><td></td><td>@${esc(r.username)} <span class="tag">invited</span></td><td class="n">–</td><td class="n hide-sm"></td><td class="n hide-sm"></td><td></td></tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:13px;margin:10px 0 0">Weekly XP counts up to 300 per day and resets Monday. Accuracy is shown, not ranked.</p>`;
   }
   drawTable();
 }
@@ -891,7 +911,7 @@ const who = p => { p = p || {}; return `<span class="who"><span class="av">${PX.
 const lessonLabel = id => { const L = LES[id]; return L ? `Day ${esc(L.day)} · ${esc(L.title)}` : ''; };
 function forumDay() { const t = today(); if (!S.forum || S.forum.date !== t) S.forum = { date: t, q: 0, r: 0 }; return S.forum; }
 async function creditBest() {
-  try { const { data } = await SB.rpc('my_best_answers'); const n = Number(data) || 0; const had = C('bestCredited'); if (n > had) { S.counters.bestCredited = n; addXP(20 * (n - had)); banner(`<div class="p2" style="font-size:16px">BEST ANSWER</div><p class="px" style="font-size:18px">A friend marked your reply as the best answer. +${20 * (n - had)} XP</p>`); checkBadges(); } } catch (e) {}
+  try { const { data } = await SB.rpc('my_best_answers'); const n = Number(data) || 0; const had = C('bestCredited'); if (n > had) { S.counters.bestCredited = n; addXP(20 * (n - had)); addVC(20 * (n - had)); banner(`<div class="p2" style="font-size:16px">BEST ANSWER</div><p class="px" style="font-size:18px">A friend marked your reply as the best answer. +${20 * (n - had)} XP</p>`); checkBadges(); } } catch (e) {}
 }
 async function lockerDot() {
   if (MODE !== 'cloud' || !ME) return;
@@ -999,7 +1019,7 @@ function mergeState(a, b) {
   const ra = m.rev, rb = other.rev || {}; if (rb.date && rb.date === ra.date) ra.n = Math.max(ra.n || 0, rb.n || 0); else if ((rb.date || '') > (ra.date || '')) m.rev = Object.assign({}, rb);
   return m;
 }
-function pubStats() { const st = S.streak, stats = S.stats || {}, total = Math.max(0, Math.floor(+stats.total || 0)); return { learned: lessonsDone(), mastered: Math.min(500, masteredN()), streak: shownStreak(), streak_last: /^\d{4}-\d{2}-\d{2}$/.test(st.last || '') ? st.last : null, correct: Math.max(0, Math.min(Math.floor(+stats.right || 0), total)), total, xp: Math.max(0, Math.floor(+S.xp || 0)), xp_week: Math.max(0, Math.min(2100, Math.floor(xpWeek() || 0))), week_key: weekKey(), level: levelOf(S.xp)[0], avatar: String((S.profile && S.profile.look) || '').replace(/[^a-z0-9]/g, '').slice(0, 12), hidden: !!(S.profile && S.profile.hide) }; }
+function pubStats() { const st = S.streak, stats = S.stats || {}, total = Math.max(0, Math.floor(+stats.total || 0)); return { learned: lessonsDone(), mastered: Math.min(500, masteredN()), streak: shownStreak(), streak_last: /^\d{4}-\d{2}-\d{2}$/.test(st.last || '') ? st.last : null, correct: Math.max(0, Math.min(Math.floor(+stats.right || 0), total)), total, xp: Math.max(0, Math.floor(+S.xp || 0)), xp_week: Math.max(0, Math.min(2100, Math.floor(xpWeek() || 0))), week_key: weekKey(), level: levelOf(S.xp)[0], avatar: String((S.profile && S.profile.look) || '').replace(/[^a-z0-9]/g, '').slice(0, 12), hidden: !!(S.profile && S.profile.hide), hoops: Math.min(5000, Math.max(0, Math.floor((S.hoops && S.hoops.best) || 0))) }; }
 // progress.state must stay under 200000 bytes; notes are the only unbounded part, so shrink them in the synced copy if needed
 function remoteState() {
   const bytes = o => new Blob([JSON.stringify(o)]).size;
@@ -1084,18 +1104,22 @@ function openAuth(mode, note) {
 }
 
 /* ================= router ================= */
-const VIEWS = { today: viewToday, review: viewReview, cards: viewCards, league: viewLeague, more: viewMore, map: viewMap, tools: viewTools, profile: viewProfile };
-const TAB = { today: 'today', review: 'review', cards: 'cards', league: 'league', more: 'more', map: 'more', tools: 'more', profile: 'more' };
+const VIEWS = { arcade: () => AR.viewTitle(APP), hoops: () => AR.viewHoops(APP), shop: () => { AR.resetShop(); AR.viewShop(APP); }, today: viewToday, review: viewReview, cards: viewCards, league: viewLeague, more: viewMore, map: viewMap, tools: viewTools, profile: viewProfile };
+const TAB = { arcade: 'today', hoops: 'today', shop: 'more', today: 'today', review: 'review', cards: 'cards', league: 'league', more: 'more', map: 'more', tools: 'more', profile: 'more' };
 function route() {
   if (RUN) return;
   let h = location.hash.slice(1) || 'today'; if (!VIEWS[h]) h = 'today';
-  document.body.classList.remove('focus'); if (!$('modal').hidden) closeModal();
+  document.body.classList.remove('focus'); if (!$('modal').hidden) closeModal(); APP.onkeydown = null;
+  if (h !== 'hoops') AR.endGame(); if (h !== 'arcade' && h !== 'hoops') { if ((S.profile.music || 'title') === 'always') AR.startMusic('title'); else AR.stopMusic(); } S.lastSeen = Date.now();
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === TAB[h]));
   if (h !== 'league') clearInterval(LK.poll);
   VIEWS[h](); header(); window.scrollTo(0, 0); if (h === 'today') lockerDot();
 }
 window.addEventListener('hashchange', () => { if (RUN) { const o = RUN; RUN = null; document.body.classList.remove('focus'); o.onExit && o.onExit(o); } route(); });
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href^="#"]'); if (a && a.getAttribute('href') === (location.hash || '#today') && !RUN) { e.preventDefault(); route(); } });
+const AR = window.ARCADE_FACTORY({ getS: () => S, save, $, esc, PX, level: () => levelOf(S.xp)[0], tokens: () => S.tokens || 0, useToken, gameVCLeft, gameVC, spendVC, banner, header, route, onGame: () => { save(); }, onBuy: () => checkBadges() });
+(() => { const h = location.hash.slice(1); if ((!h || h === 'today') && (!S.lastSeen || Date.now() - S.lastSeen > 2 * 3600e3)) history.replaceState(null, '', location.pathname + location.search + '#arcade'); })();
+document.addEventListener('visibilitychange', () => { if (document.hidden) { S.lastSeen = Date.now(); saveLocal(); if ((S.profile.music || 'title') !== 'off') AR.stopMusic(); } });
 header(); route();
 if (window.claude && window.claude.use) initClaude(); else initCloud();
 }
