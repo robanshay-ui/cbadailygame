@@ -478,11 +478,13 @@ function showFinish(L, mode) {
    <p class="px" style="font-size:14px;margin:0">${mode === 'quick' ? 'Rookie card added' : 'New card for your collection'}</p>
    <div class="stack" style="margin-top:6px">
     <a class="btn wide" href="#today" style="text-decoration:none">Back to the arena</a>
-    ${MODE === 'cloud' ? `<button class="btn alt wide" id="askL">Ask the league about this</button>` : ''}
+    ${MODE === 'cloud' && !ME ? `<button class="btn alt wide" id="saveAcct">Save my progress & join the league</button><p class="mute" style="font-size:14px;margin:0">You're playing as a guest. Progress only lives on this device until you make an account.</p>` : ''}
+    ${MODE === 'cloud' && ME ? `<button class="btn alt wide" id="askL">Ask the league about this</button>` : ''}
     ${nxt && nxt.id !== L.id ? `<button class="btn ghost wide" id="goNext">Keep going: Day ${esc(nxt.day)} · ${esc(nxt.title)}</button>` : ''}
    </div></div>`;
   const gn = $('goNext'); if (gn) gn.onclick = () => startLesson(nxt.id);
   const ak = $('askL'); if (ak) ak.onclick = () => composeThread(L.id);
+  const sa = $('saveAcct'); if (sa) sa.onclick = () => openAuth('signup', 'Your progress so far carries over to your new account.');
   window.scrollTo(0, 0); header();
 }
 
@@ -696,6 +698,7 @@ function viewToday() {
    <div class="row" style="justify-content:space-between"><span class="px">${esc(lv[1])}</span><span class="px gold">${S.xp.toLocaleString()} XP</span></div>
    ${S.streak.note ? `<div class="note">❄ ${esc(S.streak.note)} <button class="link" id="noteX" style="padding:0 6px">OK</button></div>` : ''}
    ${S.streak.last && dayDiff(S.streak.last, today()) > 1 && shownStreak() === 0 && S.streak.best ? `<div class="note">Welcome back. Best streak: ${S.streak.best}. It's still on your profile.</div>` : ''}
+   ${MODE === 'cloud' && !ME && (lessonsDone() >= 1 || Object.keys(S.lessons).length) ? `<div class="panel row" style="justify-content:space-between;border-color:var(--gold)"><span><b>Playing as a guest.</b> Make an account to save your progress and show up in your friends' league.</span><button class="btn sm" id="guestSave">Sign up</button></div>` : ''}
    <div class="panel">${primary}</div>
    <div class="grid2">
     <div class="panel"><p class="px" style="margin:0 0 8px;font-size:14px">Today's power meter</p><div class="meter">${meter.map(m => `<i class="${m ? 'on' : ''}"></i>`).join('')}</div><p class="mute" style="font-size:13px;margin:6px 0 0">Lesson · reviews · quest</p>
@@ -707,6 +710,7 @@ function viewToday() {
   const on = (id, fn) => { const b = $(id); if (b) b.onclick = fn; };
   on('goBoss', () => startBoss(pb.week)); on('goLesson', () => startLesson(nl.id)); on('goLesson2', () => startLesson(nl.id)); on('goQuick', () => startLesson(nl.id, 'quick'));
   on('goRev', () => startReview(false)); on('xLight', startLightning); on('xReps', () => (dueIds().length ? startReview(true) : startExtraAny())); on('xDesk', startDesk);
+  on('guestSave', () => openAuth('signup', 'Your progress so far carries over to your new account.'));
   on('noteX', () => { S.streak.note = ''; save(); viewToday(); });
 }
 
@@ -805,16 +809,80 @@ async function viewLeague() {
   if (MODE !== 'cloud') { box.innerHTML = `<div class="panel"><p class="big" style="margin:0">The friends league and locker room live on the public site.</p><p class="mute">Open CBA Daily on the web, make an account, and invite friends to compete and trade answers.</p></div>`; return; }
   if (!ME) { box.innerHTML = `<div class="panel stack"><p class="big" style="margin:0">Make an account to join the league.</p><p class="mute" style="margin:0">Compete with friends on weekly XP, and post questions in the locker room for the group to answer. Anything you've done as a guest carries over.</p><div class="row"><button class="btn" id="lgS">Create account</button><button class="btn ghost" id="lgL">Log in</button></div>${invite}</div>`; $('lgS').onclick = () => openAuth('signup'); $('lgL').onclick = () => openAuth('login'); wire(); return; }
   if (leaguePane === 'locker') return viewLocker(box);
-  box.innerHTML = `<div class="seg"><button data-t="week" class="${leagueTab === 'week' ? 'on' : ''}">This week</button><button data-t="all" class="${leagueTab === 'all' ? 'on' : ''}">All-time</button></div><div class="panel" style="margin-top:12px" id="lgT"><p class="mute">Loading…</p></div>${invite}`;
-  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { leagueTab = b.dataset.t; viewLeague(); });
-  wire();
-  let data = null, error = null; try { ({ data, error } = await SB.rpc('league', { wk: weekKey() })); } catch (e) { error = e; }
-  if (!$('lgT')) return;
-  if (error) { $('lgT').innerHTML = '<p class="mute">Could not load the league. Try again in a moment.</p>'; return; }
-  let rows = (data || []).slice();
-  if (leagueTab === 'all') rows.sort((a, b) => (b.mastered - a.mastered) || (b.xp - a.xp));
-  $('lgT').innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Agent</th><th class="n">${leagueTab === 'week' ? 'Week XP' : 'Mastered'}</th><th class="n hide-sm">Streak</th><th class="n hide-sm">Acc.</th></tr></thead><tbody>${rows.map((r, i) => `<tr class="${r.username === ME.username ? 'me' : ''}"><td class="px">${i + 1}</td><td><span class="av" style="display:inline-block">${PX.avatar(String(r.avatar || 's1h0c0k0'), Number(r.level) || 1, '')}</span>@${esc(r.username)} <span class="tag hide-sm">LV ${Number(r.level) || 1}</span></td><td class="n px">${leagueTab === 'week' ? Number(r.xp_week) || 0 : Number(r.mastered) || 0}</td><td class="n hide-sm">${Number(r.streak) || 0}</td><td class="n hide-sm">${r.accuracy == null ? '–' : Number(r.accuracy) + '%'}</td></tr>`).join('') || '<tr><td colspan="5" class="mute">No agents yet. Invite a friend.</td></tr>'}</tbody></table></div><p class="mute" style="font-size:13px;margin:10px 0 0">Weekly XP counts up to 300 per day and resets Monday. Accuracy is shown, not ranked.</p>`;
+  return viewStandings(box, invite, wire);
 }
+
+/* ================= private leagues ================= */
+const LG = { list: null };
+async function loadLeagues() { try { const { data, error } = await SB.rpc('my_leagues'); if (!error) LG.list = data || []; } catch (e) {} return LG.list || []; }
+async function viewStandings(box, invite, wire) {
+  box.innerHTML = '<p class="mute">Loading…</p>';
+  const list = await loadLeagues(); if (!$('lg')) return;
+  const active = list.filter(l => l.status === 'active'), pending = list.filter(l => l.status === 'invited');
+  let sel = S.profile.league || (active[0] ? String(active[0].id) : 'global');
+  if (sel !== 'global' && !active.some(l => String(l.id) === sel)) sel = active[0] ? String(active[0].id) : 'global';
+  const cur = active.find(l => String(l.id) === sel);
+  box.innerHTML = `${pending.map(l => `<div class="panel row" style="justify-content:space-between;margin-bottom:12px;border-color:var(--gold)"><span><b>@${esc(l.invited_by_name || 'a friend')}</b> invited you to <b>${esc(l.name)}</b></span><span class="row"><button class="btn sm" data-acc="${Number(l.id)}">Accept</button><button class="btn ghost sm" data-dec="${Number(l.id)}">Decline</button></span></div>`).join('')}
+   <div class="seg scroll" style="flex-wrap:nowrap"><button data-sel="global" class="${sel === 'global' ? 'on' : ''}">Everyone</button>${active.map(l => `<button data-sel="${Number(l.id)}" class="${sel === String(l.id) ? 'on' : ''}">${esc(l.name)}</button>`).join('')}<button id="lgNew">+ New league</button></div>
+   ${cur ? `<div class="panel stack" style="margin-top:12px;gap:10px"><div class="row" style="justify-content:space-between"><h2 class="h2">${esc(cur.name)}</h2><span class="mute">${Number(cur.members)} member${Number(cur.members) === 1 ? '' : 's'}</span></div>
+     <form id="fInv" class="row" style="flex-wrap:nowrap"><input class="inp" id="invU" placeholder="Friend's username" autocomplete="off" autocapitalize="off" aria-label="Friend's username" maxlength="20"><button class="btn sm" type="submit" style="flex:none">Invite</button></form><div id="invMsg" class="mute" style="font-size:14px"></div>
+     <div class="row"><button class="btn ghost sm" id="cpJoin">Copy join link</button><span class="mute" id="cpMsg" style="font-size:13px"></span></div></div>` : `<p class="mute" style="font-size:14px;margin:12px 0 0">Everyone with an account. Make a private league to compete with just your friends.</p>`}
+   <div class="seg" style="margin-top:12px"><button data-t="week" class="${leagueTab === 'week' ? 'on' : ''}">This week</button><button data-t="all" class="${leagueTab === 'all' ? 'on' : ''}">All-time</button></div>
+   <div class="panel" style="margin-top:12px" id="lgT"><p class="mute">Loading…</p></div>
+   ${cur ? `<div class="row" style="margin-top:12px"><button class="btn ghost sm" id="lgLeave">${cur.is_owner ? 'Delete league' : 'Leave league'}</button></div>` : invite}`;
+  if (!cur) wire();
+  box.querySelectorAll('[data-sel]').forEach(b => b.onclick = () => { S.profile.league = b.dataset.sel; save(); viewLeague(); });
+  box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { leagueTab = b.dataset.t; viewLeague(); });
+  box.querySelectorAll('[data-acc]').forEach(b => b.onclick = async () => { b.disabled = true; await SB.rpc('respond_invite', { lid: +b.dataset.acc, accept: true }); S.profile.league = b.dataset.acc; save(); viewLeague(); lockerDot(); });
+  box.querySelectorAll('[data-dec]').forEach(b => b.onclick = async () => { b.disabled = true; await SB.rpc('respond_invite', { lid: +b.dataset.dec, accept: false }); viewLeague(); lockerDot(); });
+  $('lgNew').onclick = newLeague;
+  if (cur) {
+    const joinUrl = location.origin + location.pathname + '?join=' + encodeURIComponent(cur.code || '');
+    $('cpJoin').onclick = async () => { try { await navigator.clipboard.writeText(joinUrl); $('cpMsg').textContent = 'Copied. Anyone with this link can join.'; } catch (e) { $('cpMsg').textContent = joinUrl; } };
+    $('invU').oninput = e => { e.target.value = e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ''); };
+    $('fInv').onsubmit = async e => {
+      e.preventDefault(); const u = $('invU').value.trim(); if (!u) return; const m = $('invMsg');
+      const { data, error } = await SB.rpc('invite_to_league', { lid: cur.id, uname: u });
+      if (error) { m.className = 'err'; m.textContent = error.message || 'Could not invite.'; return; }
+      const msg = { invited: `Invite sent to @${u}. They'll see it in their League tab.`, not_found: `No account named @${u}. Send them the join link instead — they'll make an account and land in this league.`, already_member: `@${u} is already in this league.`, already_invited: `@${u} already has a pending invite.` }[data] || 'Done.';
+      m.className = data === 'invited' ? 'okmsg' : 'mute'; m.textContent = msg; if (data === 'invited') { $('invU').value = ''; drawTable(); }
+    };
+    let armed = false; $('lgLeave').onclick = async () => { if (!armed) { armed = true; $('lgLeave').textContent = cur.is_owner ? 'Tap again to delete for everyone' : 'Tap again to leave'; return; }
+      if (cur.is_owner) await SB.from('leagues').delete().eq('id', cur.id); else await SB.from('league_members').delete().eq('league_id', cur.id).eq('user_id', ME.id);
+      S.profile.league = 'global'; save(); viewLeague(); };
+  }
+  async function drawTable() {
+    let data = null, error = null;
+    try { ({ data, error } = cur ? await SB.rpc('league_standings', { lid: cur.id, wk: weekKey() }) : await SB.rpc('league', { wk: weekKey() })); } catch (e) { error = e; }
+    if (!$('lgT')) return;
+    if (error) { $('lgT').innerHTML = '<p class="mute">Could not load the standings. Try again in a moment.</p>'; return; }
+    let rows = (data || []).slice();
+    const inv = rows.filter(r => r.status === 'invited'); rows = rows.filter(r => r.status !== 'invited');
+    if (leagueTab === 'all') rows.sort((a, b) => (b.mastered - a.mastered) || (b.xp - a.xp));
+    $('lgT').innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th>Agent</th><th class="n">${leagueTab === 'week' ? 'Week XP' : 'Mastered'}</th><th class="n hide-sm">Streak</th><th class="n hide-sm">Acc.</th></tr></thead><tbody>${rows.map((r, i) => `<tr class="${r.username === ME.username ? 'me' : ''}"><td class="px">${i + 1}</td><td><span class="av" style="display:inline-block">${PX.avatar(String(r.avatar || 's1h0c0k0').replace(/[^a-z0-9]/g, ''), Number(r.level) || 1, '')}</span>@${esc(r.username)} <span class="tag hide-sm">LV ${Number(r.level) || 1}</span></td><td class="n px">${leagueTab === 'week' ? Number(r.xp_week) || 0 : Number(r.mastered) || 0}</td><td class="n hide-sm">${Number(r.streak) || 0}</td><td class="n hide-sm">${r.accuracy == null ? '–' : Number(r.accuracy) + '%'}</td></tr>`).join('') || '<tr><td colspan="5" class="mute">No agents yet. Invite a friend.</td></tr>'}${inv.map(r => `<tr style="opacity:.55"><td></td><td>@${esc(r.username)} <span class="tag">invited</span></td><td class="n">–</td><td class="n hide-sm"></td><td class="n hide-sm"></td></tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:13px;margin:10px 0 0">Weekly XP counts up to 300 per day and resets Monday. Accuracy is shown, not ranked.</p>`;
+  }
+  drawTable();
+}
+function newLeague() {
+  modal(`<h2 class="h2">New league</h2><form id="fL"><label class="fld"><span>League name</span><input class="inp" id="lN" maxlength="40" required placeholder="e.g. Emerson Agents"></label><div class="err" id="lE" role="alert"></div><button class="btn wide" type="submit">Create league</button></form><p class="mute" style="font-size:14px">Then invite friends by username, or copy the join link and text it to them.</p>`);
+  $('fL').onsubmit = async e => {
+    e.preventDefault(); const btn = $('fL').querySelector('button[type=submit]'); btn.disabled = true; const name = $('lN').value.trim();
+    if (name.length < 3) { $('lE').textContent = 'At least 3 characters.'; btn.disabled = false; return; }
+    const { data, error } = await SB.from('leagues').insert({ name }).select('id').single();
+    if (error) { $('lE').textContent = /up to 10/.test(error.message) ? error.message : 'Could not create the league.'; btn.disabled = false; return; }
+    S.profile.league = String(data.id); save(); closeModal(); leaguePane = 'standings'; if (location.hash !== '#league') location.hash = '#league'; else route();
+  };
+}
+async function joinPending() {
+  let code = null; try { code = sessionStorage.getItem('cbaJoin'); } catch (e) {}
+  if (!code || MODE !== 'cloud') return;
+  if (!ME) { openAuth('signup', "You've been invited to a league. Create an account (or log in) to join it."); return; }
+  try { sessionStorage.removeItem('cbaJoin'); } catch (e) {}
+  const { data, error } = await SB.rpc('join_league', { join_code: code });
+  if (error) { banner(`<p class="px" style="font-size:18px">${esc(error.message || 'That invite link did not work.')}</p>`); return; }
+  const l = (data || [])[0]; if (l) { S.profile.league = String(l.league_id); save(); leaguePane = 'standings'; banner(`<div class="p2" style="font-size:16px">LEAGUE JOINED</div><p class="px" style="font-size:20px">${esc(l.league_name)}</p>`); location.hash = '#league'; route(); }
+}
+(() => { try { const q = new URLSearchParams(location.search); const j = q.get('join'); if (j && /^[a-z0-9]{4,16}$/i.test(j)) { sessionStorage.setItem('cbaJoin', j.toLowerCase()); q.delete('join'); history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); } } catch (e) {} })();
 
 /* ================= locker room (discussion) ================= */
 const LK = { filter: 'all', lesson: '', open: null, admin: null, poll: null };
@@ -969,28 +1037,28 @@ function initCloud() {
   SB.auth.onAuthStateChange((ev, session) => { setTimeout(() => { if (ev === 'PASSWORD_RECOVERY') openAuth('reset'); onSession(session); }, 0); });
 }
 async function onSession(session) {
-  if (!session) { if (ME) { ME = null; ready = false; } acctBtn(); syncMsg('Guest: saving on this device'); return; }
+  if (!session) { if (ME) { ME = null; ready = false; } acctBtn(); syncMsg('Guest: saving on this device'); setTimeout(joinPending, 300); return; }
   if (ME && ME.id === session.user.id) return;
   let uname = null; try { const { data } = await SB.from('profiles').select('username').eq('id', session.user.id).maybeSingle(); uname = data && data.username; } catch (e) {}
   ME = { id: session.user.id, username: uname || 'agent', email: session.user.email }; acctBtn();
   if (/access_token|error_description|type=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search + '#today');
-  await pull(); refresh(); lockerDot();
+  await pull(); refresh(); lockerDot(); joinPending();
 }
 async function logout() { await SB.auth.signOut(); ME = null; ready = false; const keep = S.profile; S = fresh(); S.profile = keep; saveLocal(); closeModal(); location.hash = '#today'; route(); }
-function acctBtn() { const b = $('acctBtn'); if (b) b.textContent = ME ? '@' + ME.username : 'Log in'; }
+function acctBtn() { const b = $('acctBtn'); if (b) b.textContent = ME ? '@' + ME.username : 'Sign up'; }
 $('acctBtn').onclick = () => (ME ? (location.hash = '#profile') : openAuth('signup'));
 
 /* ================= auth modal ================= */
 const fld = (id, label, type, extra) => `<label class="fld"><span>${label}</span><input class="inp" id="${id}" type="${type}" ${extra || ''}></label>`;
-function openAuth(mode) {
+function openAuth(mode, note) {
   const H = {
     signup: `<h2 class="h2">Join the league</h2><p class="mute" style="font-size:15px">Save progress to an account, play on any device and compete with friends. Guest progress carries over.</p><form id="fA">${fld('uN', 'Username', 'text', 'autocomplete="username" maxlength="20" required')}<p class="mute" style="font-size:13px;margin:0">3–20 lowercase letters, numbers or _. Friends see this.</p>${fld('uE', 'Email', 'email', 'autocomplete="email" required')}${fld('uP', 'Password', 'password', 'autocomplete="new-password" minlength="8" required')}<div class="err" id="aE" role="alert"></div><button class="btn wide" type="submit">Create account</button></form><p class="mute" style="font-size:14px">Have one? <button class="link" data-m="login">Log in</button></p>`,
     login: `<h2 class="h2">Log in</h2><form id="fA">${fld('uE', 'Email', 'email', 'autocomplete="email" required')}${fld('uP', 'Password', 'password', 'autocomplete="current-password" required')}<div class="err" id="aE" role="alert"></div><button class="btn wide" type="submit">Log in</button></form><p class="mute" style="font-size:14px"><button class="link" data-m="forgot">Forgot password?</button> · <button class="link" data-m="signup">New account</button></p>`,
     forgot: `<h2 class="h2">Reset password</h2><form id="fA">${fld('uE', 'Email', 'email', 'autocomplete="email" required')}<div class="err" id="aE" role="alert"></div><button class="btn wide" type="submit">Send reset link</button></form><p><button class="link" data-m="login">Back to log in</button></p>`,
     reset: `<h2 class="h2">New password</h2><form id="fA">${fld('uP', 'New password', 'password', 'autocomplete="new-password" minlength="8" required')}<div class="err" id="aE" role="alert"></div><button class="btn wide" type="submit">Save password</button></form>`,
   };
-  modal(H[mode]);
-  $('mbox').querySelectorAll('[data-m]').forEach(b => b.onclick = () => openAuth(b.dataset.m));
+  modal((note ? `<p class="note" style="margin:0 0 12px">${esc(note)}</p>` : '') + H[mode]);
+  $('mbox').querySelectorAll('[data-m]').forEach(b => b.onclick = () => openAuth(b.dataset.m, note));
   const err = (t, ok) => { const e = $('aE'); e.className = ok ? 'okmsg' : 'err'; e.textContent = t; };
   const f = $('fA'), btn = f.querySelector('button[type=submit]');
   const un = $('uN'); if (un) un.oninput = e => { e.target.value = e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ''); };
