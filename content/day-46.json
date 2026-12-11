@@ -1,0 +1,157 @@
+{
+  "id": "room-mle-and-cap-space",
+  "day": 46,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "Cap Space and the Room MLE",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "hook": "Cap-space teams are the only outsiders who can pay above the NTMLE. Know their real room, holds included, before you pitch.",
+  "tldr": "Under-cap teams sign anyone up to their room, then get a $9,366,000 Room MLE instead of other MLEs.",
+  "chunks": [
+    {
+      "h": "Real room vs. fake room",
+      "body": "Cap room is the cap minus Team Salary. Team Salary includes cap holds for the team's own free agents, draft picks and exceptions. A team that wants real room must renounce those holds. Renouncing a free agent's hold ends the team's Bird Rights to him."
+    },
+    {
+      "h": "The Room MLE",
+      "body": "A team that starts under the cap gets the Room MLE. In 2026-27 it's up to $9,366,000 (5.678% of the cap), up to 3 seasons, with 5% raises. It can be split, and used to sign, trade or claim. It expires at the end of the regular season."
+    },
+    {
+      "h": "The trade-off",
+      "body": "The team can't have used the BAE, NTMLE or TMLE that year. Once it uses the Room MLE, those three are gone for the rest of the Cap Year. In practice: spend the room, land at the cap, then use the Room MLE."
+    }
+  ],
+  "analogy": "Like a grocery budget: your cash is what's left after the bills (holds) you haven't cancelled, and after it's gone you get one small gift card.",
+  "numbers": [
+    [
+      "Salary Cap",
+      "$164,961,000",
+      "2026-27"
+    ],
+    [
+      "Room MLE max Year 1",
+      "$9,366,000",
+      "2026-27"
+    ],
+    [
+      "Room MLE share of cap",
+      "5.678%",
+      "rule"
+    ],
+    [
+      "Room MLE length / raises",
+      "3 seasons / 5%",
+      "rule"
+    ]
+  ],
+  "example": "A full 3-year Room MLE deal: the 5% raise is $468,300 a year. Year 1: $9,366,000. Year 2: $9,834,300. Year 3: $10,302,600. Total: $29,502,900. Compare a team with $25M of room: it can give one player $25M in Year 1, then still use the Room MLE on someone else.",
+  "agentAngle": "Ask which holds a team will renounce, and when. Room on paper isn't room until holds are gone. If your client is the Room MLE target, know the team can't fall back on the NTMLE or BAE afterward, which can strengthen your ask.",
+  "myth": [
+    "A team's cap room is just the cap minus its players' salaries.",
+    "Cap holds count in Team Salary until renounced, so real room is often much smaller."
+  ],
+  "keys": [
+    "Cap room only becomes real once holds are renounced; renouncing ends Bird Rights.",
+    "Room MLE: up to $9,366,000, 3 years, 5% raises in 2026-27.",
+    "Using the Room MLE kills the BAE, NTMLE and TMLE for that Cap Year."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What is the Room MLE's maximum length?",
+      "o": [
+        "3 seasons",
+        "2 seasons",
+        "4 seasons",
+        "5 seasons"
+      ],
+      "a": 0,
+      "w": "Room MLE deals run up to 3 seasons."
+    },
+    {
+      "type": "tf",
+      "q": "A team can use the Room MLE and then its BAE in the same Cap Year.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "After the Room MLE is used, the NTMLE, TMLE and BAE are unavailable for the rest of the Cap Year."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens when a team renounces its free agent's cap hold?",
+      "o": [
+        "Room drops and Bird Rights stay",
+        "Room rises and Bird Rights end",
+        "Nothing until July 6",
+        "The player becomes an RFA"
+      ],
+      "a": 1,
+      "w": "Renouncing removes the hold from Team Salary but ends the team's Bird Rights to that player."
+    },
+    {
+      "type": "tf",
+      "q": "Cap holds for a team's own free agents count in Team Salary.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Cap holds are placeholders that count in Team Salary until renounced or replaced."
+    },
+    {
+      "type": "mcq",
+      "q": "The Room MLE equals what share of the cap?",
+      "o": [
+        "3.32%",
+        "9.12%",
+        "25%",
+        "5.678%"
+      ],
+      "a": 3,
+      "w": "3.32% is the BAE and 9.12% is the NTMLE."
+    }
+  ],
+  "cloze": {
+    "s": "Renouncing a free agent's cap hold ends the team's ___ Rights to him.",
+    "a": [
+      "Bird"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Room MLE 2026-27",
+      "back": "Up to $9,366,000, 3 years, 5% raises; only if BAE/NTMLE/TMLE unused."
+    },
+    {
+      "front": "Why renounce holds?",
+      "back": "To turn paper room into real room. Cost: Bird Rights to that player."
+    },
+    {
+      "front": "Exception smaller than room?",
+      "back": "The team must use its cap room first."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27. A team's Team Salary is $128,500,000 plus a $22,000,000 cap hold for its own free agent (all other holds are already included). It renounces that hold, gives one free agent all its room, then uses the full Room MLE on another. What is the most it can pay the two new players combined in Year 1? Answer in $M.",
+    "answer": 45.827,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "Room after renouncing: $164,961,000 - $128,500,000 = $36,461,000. Add the Room MLE: $36,461,000 + $9,366,000 = $45,827,000 = 45.827 $M."
+  },
+  "related": [
+    "other-holds-and-renouncing",
+    "free-agent-cap-holds",
+    "ntmle",
+    "bae-and-minimum-exception",
+    "renegotiations",
+    "offer-sheets"
+  ]
+}

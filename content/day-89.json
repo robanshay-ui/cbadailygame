@@ -1,0 +1,54 @@
+{
+  "id": "over-38-rule",
+  "day": 89,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "The Over-38 Rule",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/contractanatomy/terms/compensation/salary/", "https://cbaguide.com/resources/over38calculator/"],
+  "hook": "For an aging star, a long deal can carry huge early cap hits. That can kill the deal before it starts.",
+  "tldr": "On 4+ year deals reaching age 38, Over-38 salary is moved onto earlier years' cap hits.",
+  "chunks": [
+    {"h": "When it applies", "body": "An Over-38 contract covers 4+ seasons at signing, with the player 38 on October 1 of at least one season. It covers contracts, extensions and renegotiations. Over-38 years start at the later of year 4 or the first year he's 38 on October 1."},
+    {"h": "Reallocation", "body": "Salary in Over-38 years is moved onto the earlier years, in proportion to each year's salary. Total cap hit over the deal stays the same, but it's front-loaded. The idea: stop teams spreading a cap hit over years the player may retire before."},
+    {"h": "Bird relief", "body": "A Full Bird free agent re-signing with his prior team at 35 or 36, not via sign-and-trade, gets relief. A 4-year deal reallocates nothing. A 5-year deal reallocates only year 5."},
+    {"h": "Fine print", "body": "Age is tested on October 1 each season. If his birthday falls in the Moratorium and he signs within 5 days after it ends, his age is taken as of the prior June 30. Each July 1, if an Over-38 year is within 2 years, the remaining salary is re-spread equally."}
+  ],
+  "analogy": "It's like a gym that makes you prepay the final years of a long membership up front, in case you stop showing up.",
+  "numbers": [
+    ["Minimum length to qualify", "4 seasons", "rule"],
+    ["Age test", "38 on October 1", "rule"],
+    ["cbaguide example salary reallocated", "$115.2M of $261M", "example"],
+    ["Bird relief ages", "35 or 36 at signing", "rule"]
+  ],
+  "example": "cbaguide: a 5-year, $261M deal signed at 36 by a non-Full-Bird player. Years 4 and 5 (ages 39 and 40) total $115.2M. That moves onto years 1-3 ($145.8M) by share. Year 1's $45M is 30.86% of $145.8M, so its cap hit becomes $80,555,556. cbaguide calls that a non-starter.",
+  "agentAngle": "For a veteran 35 or older, Full Bird rights with his own team are gold. A 4-year re-sign avoids reallocation. A new team's 4-year offer may come with huge early cap hits. Shorter deals avoid the rule entirely.",
+  "myth": ["The Over-38 rule just cuts the salary in the late years.", "The salary is still owed; only the cap hit moves to earlier years. Total cap hit over the deal stays the same."],
+  "keys": [
+    "Applies to 4+ season deals where he's 38 on October 1 in at least one season.",
+    "Over-38 salary is reallocated to earlier years in proportion to their salaries.",
+    "Full Bird re-signing at 35-36 with his own team: none reallocated on 4 years, only year 5 on 5 years."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "Which contract is an Over-38 contract?", "o": ["3 years, player turns 39", "4 years, player is 38 on October 1 in year 4", "4 years, player is 37 in year 4", "2 years, player is 40"], "a": 1, "w": "It needs 4+ seasons and age 38 on October 1 in at least one season."},
+    {"type": "tf", "q": "The Over-38 rule reduces the total cap hit of the contract.", "o": ["True", "False"], "a": 1, "w": "Total cap hit is the same. It's shifted to the earlier years."},
+    {"type": "mcq", "q": "A Full Bird free agent re-signs with his own team at 36 for 5 years. What's reallocated?", "o": ["Years 4 and 5", "Nothing", "Only year 5", "Years 3 to 5"], "a": 2, "w": "Bird relief at 35-36: 4-year deals reallocate nothing; 5-year deals reallocate only year 5."},
+    {"type": "tf", "q": "Bird relief also applies if the player re-signs in a sign-and-trade.", "o": ["True", "False"], "a": 1, "w": "The relief excludes sign-and-trades."},
+    {"type": "mcq", "q": "In cbaguide's $261M example signed at 36, why isn't year 3 (age 38) an Over-38 year?", "o": ["Over-38 years start at the later of year 4 or age 38", "Age is tested on June 30", "Only year 5 counts", "Year 3 is always protected"], "a": 0, "w": "Over-38 years begin at the later of the 4th year or the first year he's 38, so year 4 here."}
+  ],
+  "cloze": {"s": "Age for the Over-38 rule is tested on ___ of each season.", "a": ["October 1", "Oct 1", "October 1st"]},
+  "flash": [
+    {"front": "Over-38 contract", "back": "4+ seasons at signing, with the player 38 on October 1 in at least one season."},
+    {"front": "Where Over-38 salary goes", "back": "Onto earlier years' cap hits, in proportion to those years' salaries."},
+    {"front": "Moratorium birthday carve-out", "back": "Birthday during the Moratorium and signs within 5 days after: age taken as of the prior June 30."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A 35-year-old signs a 4-year deal with a new team (no Bird rights). Salaries: $20M, $21M, $22M, $23M. He's 38 on October 1 of year 4. What is the year-1 cap hit after reallocation, in millions of dollars?",
+    "answer": 27.3016,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "Year 4 is the Over-38 year: $23M moves to years 1-3 ($63M total). Year 1 share = 20/63. $23M x 20/63 = $7.3016M. Cap hit = $20M + $7.3016M = $27.3016M."
+  },
+  "related": ["full-bird-rights", "raises-and-length", "renegotiations", "veteran-extension-eligibility", "sign-and-trade"]
+}

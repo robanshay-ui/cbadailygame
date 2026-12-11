@@ -1,0 +1,59 @@
+{
+  "id": "full-bird-rights",
+  "day": 36,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "Full Bird Rights",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/contractanatomy/terms/salary/",
+    "https://cbaguide.com/transactions/trades/traderules/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Full Bird rights let your client's team pay him anything up to the max, even deep over the cap.",
+  "tldr": "After three seasons, a team can re-sign its own free agent over the cap: up to max, 5 years, 8% raises.",
+  "chunks": [
+    {"h": "What Bird rights are", "body": "'Bird rights' is the nickname for the Veteran Free Agent Exception. It lets a team re-sign its own free agent over the cap, if he completed his contract there. There are three levels: Full Bird, Early Bird and Non-Bird. Full Bird's technical name is Qualifying Veteran Free Agent."},
+    {"h": "Full Bird terms", "body": "Your client needs 3 or more seasons with his prior team. The team can then pay him a starting salary up to his maximum salary, for up to 5 years, with 8% raises. Raises are a fixed dollar amount: 8% of year 1, not compounded."},
+    {"h": "Why it's so valuable", "body": "Cap space and exceptions are limited. Full Bird has no dollar cap beyond the player's max. A team far over the cap can still pay its own star whatever the market demands, with the longest term and biggest raises available. Rival teams usually can't match that without space."}
+  ],
+  "analogy": "Full Bird rights are like a loyalty key: your own team can open a door to max money that's locked for everyone else over the cap.",
+  "numbers": [
+    ["Seasons required", "3+", "rule"],
+    ["Max length", "5 years", "rule"],
+    ["Max raise", "8% of year 1", "rule"],
+    ["Max salary, 7-9 YOS", "$49,488,300", "2026-27"],
+    ["Max salary, 10+ YOS", "$57,736,350", "2026-27"]
+  ],
+  "example": "Your client (8 YOS) has Full Bird rights in 2026-27. Max start: $49,488,300. 8% raise: $3,959,064 per year. Five years: $49,488,300, $53,447,364, $57,406,428, $61,365,492, $65,324,556. Total: $287,032,140, even if his team is over the cap. In 2024, Indiana used Pascal Siakam's Full Bird rights, acquired by trade, to re-sign him at the max.",
+  "agentAngle": "Full Bird is your client's biggest leverage with his own team. Only that team can offer five years and 8% raises over the cap. Use it to push for the fifth year or more guaranteed money. Remind a capped-out team that losing him means losing the right to replace him.",
+  "myth": ["A team over the cap can only re-sign its own star using the mid-level exception.", "With Full Bird rights it can pay him up to his max, over the cap, for up to five years."],
+  "keys": [
+    "Bird rights = Veteran Free Agent Exception: re-sign your own free agent over the cap if he completed his contract there.",
+    "Full Bird: 3+ seasons, up to max salary, up to 5 years, 8% raises (fixed off year 1).",
+    "It's the most valuable right in free agency because no other tool lets an over-cap team pay up to the max."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "How many seasons with his prior team does a player need for Full Bird rights?", "o": ["1", "2", "3 or more", "5"], "a": 2, "w": "Full Bird (Qualifying Veteran Free Agent) needs 3 or more seasons with the prior team."},
+    {"type": "tf", "q": "Full Bird contracts can run up to 5 years.", "o": ["True", "False"], "a": 0, "w": "Full Bird allows up to 5 years with 8% raises."},
+    {"type": "mcq", "q": "What's the most a Full Bird deal can start at?", "o": ["105% of average salary", "The player's maximum salary", "The NTMLE", "175% of prior salary"], "a": 1, "w": "Full Bird lets the team pay a starting salary up to the player's maximum salary."},
+    {"type": "mcq", "q": "A Full Bird deal starts at $20,000,000. What's the most year 3 can be?", "o": ["$23,200,000", "$23,328,000", "$21,600,000", "$24,000,000"], "a": 0, "w": "8% of $20M = $1.6M fixed per year. Year 3 = $20M + 2 x $1.6M = $23.2M. Raises don't compound."},
+    {"type": "tf", "q": "To use Bird rights, the player must have completed his contract with that team.", "o": ["True", "False"], "a": 0, "w": "Bird rights apply to a veteran free agent who completed his contract with his prior team."}
+  ],
+  "cloze": {"s": "Full Bird rights allow raises of up to ___% per year.", "a": ["8", "eight"]},
+  "flash": [
+    {"front": "Bird rights (technical name)", "back": "Veteran Free Agent Exception. Full Bird = Qualifying Veteran Free Agent."},
+    {"front": "Full Bird terms", "back": "3+ seasons; up to max salary; up to 5 years; 8% raises."},
+    {"front": "How raises are calculated", "back": "A fixed dollar amount: the percentage of year 1 salary, not compounded."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client just finished his third straight season with his team and his contract has expired. The team is $25M over the cap. A rival under the cap offers 4 years using its space. Your client's team says, 'We're over the cap, so we can only offer the mid-level.'",
+    "q": "How do you respond?",
+    "o": ["Agree; over-cap teams are stuck with the mid-level", "Point out they hold Full Bird rights and can offer up to his max, for 5 years, with 8% raises", "Ask them to clear cap space first", "Tell your client to sign a one-year deal"],
+    "a": 1,
+    "w": "Three seasons and a completed contract give his team Full Bird rights. They can exceed the cap up to his max, for up to 5 years. The 'mid-level only' claim is wrong."
+  },
+  "related": ["early-bird-rights", "non-bird-rights", "bird-clock", "free-agent-cap-holds", "maximum-salary", "raises-and-length"]
+}

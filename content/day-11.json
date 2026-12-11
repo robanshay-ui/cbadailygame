@@ -1,0 +1,106 @@
+{
+  "id": "maximum-salary",
+  "day": 11,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "Max Salary Tiers",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/"
+  ],
+  "hook": "For the right client, one All-NBA selection can move his ceiling up a whole tier. That's millions per year you need to see coming.",
+  "tldr": "Max = 25%, 30% or 35% of the Cap by YOS. Higher Max Criteria lift some players one tier.",
+  "chunks": [
+    {
+      "h": "Three tiers by YOS",
+      "body": "Max salary is a percent of the Cap based on Years of Service. 0-6 YOS: 25% ($41,240,250 in 2026-27). 7-9 YOS: 30% ($49,488,300). 10+ YOS: 35% ($57,736,350)."
+    },
+    {
+      "h": "What counts toward the max",
+      "body": "The limit applies to Salary plus Unlikely Bonuses. So you can't sneak past the max by labeling extra money as an Unlikely Bonus."
+    },
+    {
+      "h": "Higher Max Criteria",
+      "body": "Honors: All-NBA or DPOY last season or 2 of the prior 3, or MVP in 1 of the prior 3, meeting the Minimum Game Threshold. Only some players can use it. 30%: 4 YOS, signing with his prior team, criteria met in his first 4 seasons. 35%: 8-9 YOS, signing with his first team or one that traded for him in his first 4 years."
+    },
+    {
+      "h": "Over the max on July 1",
+      "body": "If a player's Salary is above his max, it's cut to the max on July 1. Cuts come in this order: Signing Bonus first (pro rata for future seasons), then Incentive Compensation, then Base Compensation last."
+    }
+  ],
+  "analogy": "Think of a building's height limit by zone. Seniority sets the zone, and an award is a special permit to build one level higher.",
+  "numbers": [
+    ["Max, 0-6 YOS (25%)", "$41,240,250", "2026-27"],
+    ["Max, 7-9 YOS (30%)", "$49,488,300", "2026-27"],
+    ["Max, 10+ YOS (35%)", "$57,736,350", "2026-27"],
+    ["Over-max cut order", "Signing Bonus, Incentives, Base", "rule"]
+  ],
+  "example": "Check the tiers: $164,961,000 x 25% = $41,240,250. x 30% = $49,488,300. x 35% = $57,736,350. Your client has 4 YOS, is signing with his prior team, and made All-NBA last season (meeting the games threshold). His max jumps from 25% to 30%: $49,488,300 - $41,240,250 = $8,248,050 more in Year 1 alone.",
+  "agentAngle": "Track your client's honors and games played the way teams do. A Higher Max Criteria season changes his asking price before any negotiation starts. If a deal goes over max, know the order cuts happen in.",
+  "myth": [
+    "Unlikely Bonuses can push a max player above the max, since they don't count against the cap.",
+    "The max limits Salary plus Unlikely Bonuses, so Unlikely Bonuses count toward it."
+  ],
+  "keys": [
+    "25% (0-6 YOS), 30% (7-9), 35% (10+) of the Cap.",
+    "All-NBA/DPOY last season or 2 of 3, or MVP 1 of 3, plus games threshold, lifts one tier, but only at 4 YOS or 8-9 YOS with the right team.",
+    "Over-max deals are cut July 1: Signing Bonus, then Incentives, then Base."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What is the 2026-27 max for a player with 8 YOS who doesn't meet Higher Max Criteria?",
+      "o": ["$41,240,250", "$49,488,300", "$57,736,350", "$45,364,275"],
+      "a": 1,
+      "w": "7-9 YOS is 30% of the Cap: $164,961,000 x 30% = $49,488,300."
+    },
+    {
+      "type": "tf",
+      "q": "A player with 10+ YOS can reach a higher tier through Higher Max Criteria.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "10+ YOS is already 35% with no higher tier."
+    },
+    {
+      "type": "mcq",
+      "q": "Which honor qualifies under Higher Max Criteria?",
+      "o": ["All-Star twice in 3 years", "Sixth Man of the Year last season", "MVP in 1 of the prior 3 seasons", "All-Defense last season"],
+      "a": 2,
+      "w": "Qualifying honors: All-NBA or DPOY (last season or 2 of 3) or MVP in 1 of the prior 3."
+    },
+    {
+      "type": "mcq",
+      "q": "On July 1, an over-max contract is reduced first in which component?",
+      "o": ["Base Compensation", "Incentive Compensation", "Likely Bonuses only", "Signing Bonus"],
+      "a": 3,
+      "w": "Order: Signing Bonus, then Incentive Compensation, then Base Compensation last."
+    },
+    {
+      "type": "tf",
+      "q": "The max salary limit applies to Salary plus Unlikely Bonuses.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "cbaguide: Maximum Salary refers to Salary plus Unlikely Bonuses."
+    }
+  ],
+  "cloze": {
+    "s": "A player with 10+ YOS can earn up to ___% of the Salary Cap.",
+    "a": ["35", "35%", "thirty-five"]
+  },
+  "flash": [
+    {"front": "Higher Max Criteria", "back": "All-NBA or DPOY last season or 2 of prior 3, or MVP 1 of prior 3, plus games threshold."},
+    {"front": "Max 0-6 YOS, 2026-27", "back": "25% of Cap = $41,240,250."},
+    {"front": "Over-max cut order", "back": "Signing Bonus first, then Incentive Compensation, then Base Compensation."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A 4-YOS client signing with his prior team made All-NBA last season and met the games threshold. How much higher is his 2026-27 Year 1 max than a 4-YOS player without the honor?",
+    "answer": 8248050,
+    "tolerance": 1,
+    "unit": "$",
+    "w": "Higher Max moves a qualifying 4-YOS player signing with his prior team from 25% to 30%. $164,961,000 x 30% = $49,488,300. $164,961,000 x 25% = $41,240,250. Difference = $8,248,050."
+  },
+  "related": ["minimum-salary", "raises-and-length", "yos-and-key-definitions", "likely-vs-unlikely", "games-played-requirement", "designated-veteran-supermax"]
+}

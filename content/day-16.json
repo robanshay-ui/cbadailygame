@@ -1,0 +1,109 @@
+{
+  "id": "conditional-guarantees",
+  "day": 16,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "title": "Conditional and Partial Guarantees",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/compensationprotection/"
+  ],
+  "hook": "When a team won't fully guarantee, conditional guarantees bridge the gap. You need to know which conditions the CBA allows.",
+  "tldr": "Four condition types can grow guarantees. Later seasons can't be more protected unless the condition waits for season's end.",
+  "chunks": [
+    {
+      "h": "Four permitted conditions",
+      "body": "1. More protection if he's not waived by certain dates. 2. Team or player performance benchmarks, or his physical condition (using incentive-criteria rules). 3. Injury-specific carve-outs. 4. Insurance-dependent protection, where the team uses best efforts to get set coverage in time. Protection only applies if he wasn't cut before the condition was met."
+    },
+    {
+      "h": "No climbing for free",
+      "body": "A season's protected % generally can't exceed the unearned protected % of any prior season. So 50% in Season 1 and 100% in Season 2 isn't allowed. Exception: the higher protection is conditional and the condition can't be met until the prior season ends."
+    },
+    {
+      "h": "Real examples",
+      "body": "Zion Williamson: his last three seasons went non-guaranteed after he missed more than 22 games in 2022-23. He can raise the next season's guarantee by reaching benchmarks of 41, 51 and 61 games played. James Harden (2025): only 31.4% of Year 1 was guaranteed until July 11, 2025, five days after signing, when it became fully guaranteed."
+    },
+    {
+      "h": "Options and protection",
+      "body": "Team Option: protection applies only if the team exercises it. Player Option: the sides choose whether protection survives. If protection can be wiped out, he can't exercise until after the team's last game of the prior season. In an option year, protection must match the prior year."
+    }
+  ],
+  "analogy": "Like a phone plan that unlocks more data when you hit milestones. The milestones must be written in now, and some can only unlock after the month ends.",
+  "numbers": [
+    ["Zion games-played triggers", "41, 51, 61 games played", "2022 extension"],
+    ["Poeltl minutes trigger", "1,400 minutes = +$5,000,000", "2025 extension"],
+    ["Poeltl playoff kicker", "+$2,433,333", "2025 extension"],
+    ["Harden Year 1 initial guarantee", "31.4%", "2025-26"]
+  ],
+  "example": "Jakob Poeltl's 2025 Raptors extension runs through 2029-30. Every season is fully guaranteed except 2029-30. Starting in 2026-27, each season he plays 1,400 minutes adds $5,000,000 to that guarantee. Hit 1,400 minutes and make the playoffs, and it rises another $2,433,333. One such season: $5,000,000 + $2,433,333 = $7,433,333 more guaranteed.",
+  "agentAngle": "If a team balks at a full guarantee, offer conditions your client controls: games, minutes, or staying on the roster past a date. Then the team's risk drops and your client still has a clear path to full protection.",
+  "myth": [
+    "A team can guarantee 50% of Year 1 and 100% of Year 2 with no strings attached.",
+    "A later season can't be more protected unless the increase is conditional and can't be met until the prior season ends."
+  ],
+  "keys": [
+    "Permitted conditions: not waived by a date, performance/physical benchmarks, injury carve-outs, insurance.",
+    "Protection % can't climb above a prior season's unless the condition waits for that season's end.",
+    "Team Option protection needs exercise; Player Option protection survival is negotiated."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which is a permitted condition for increasing protection?",
+      "o": ["The team's owner approves", "Not being waived by a certain date", "The team stays under the Tax", "The agent signs another client"],
+      "a": 1,
+      "w": "'Not waived by certain dates' is one of the four permitted conditions."
+    },
+    {
+      "type": "tf",
+      "q": "An unconditional 50% guarantee in Season 1 and 100% in Season 2 is allowed.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "A season's protected % generally can't exceed a prior season's unearned protected %."
+    },
+    {
+      "type": "mcq",
+      "q": "Zion can raise his next-season guarantee by reaching which games-played marks?",
+      "o": ["30, 45, 60", "50, 60, 70", "41, 51, 61", "22, 41, 65"],
+      "a": 2,
+      "w": "His subsequent-season guarantee increases at each of the 41, 51 and 61 games-played benchmarks."
+    },
+    {
+      "type": "mcq",
+      "q": "When does protection on a Team Option year apply?",
+      "o": ["Always", "Only if the player exercises it", "Only after January 10", "Only if the team exercises it before the contract ends"],
+      "a": 3,
+      "w": "Team Option protection applies only if the team exercises the option before termination."
+    },
+    {
+      "type": "tf",
+      "q": "In an option year, protection percentage and conditions must match the prior year (outside Second Round Pick Exception deals).",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "cbaguide: option-year protection must stay the same as the prior year, unless signed with the Second Round Pick Exception."
+    }
+  ],
+  "cloze": {
+    "s": "Harden's 2025 Year 1 guarantee jumped from 31.4% to full on July ___, 2025.",
+    "a": ["11", "11th"]
+  },
+  "flash": [
+    {"front": "Four permitted protection conditions", "back": "Not waived by a date; performance/physical benchmarks; injury carve-outs; insurance-dependent."},
+    {"front": "Rule on rising protection", "back": "Can't exceed a prior season's unearned protected % unless the condition waits for that season's end."},
+    {"front": "Player Option and protection", "back": "Sides negotiate whether protection survives; CBA offers two standard clauses."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "A team offers your client a 2-year deal: Year 1 is 50% protected, Year 2 is 100% protected, with no conditions. The team's capologist says the CBA won't allow it as written.",
+    "q": "Which change makes the structure CBA-compliant while keeping a path to 100% in Year 2?",
+    "o": [
+      "Rename the extra Year 2 protection a Likely Bonus",
+      "Make Year 2's extra protection conditional on him not being waived by a date after Year 1 ends",
+      "Make Year 2 a Team Option that stays 100% protected even if declined",
+      "Add a 15% signing bonus"
+    ],
+    "a": 1,
+    "w": "Higher later protection is allowed if it's conditional and can't be met until the prior season ends. 'Not waived by a date' is a permitted condition. Team Option protection only applies if exercised."
+  },
+  "related": ["protection-types", "options-and-etos", "incentive-basics", "dead-salary", "games-played-requirement"]
+}

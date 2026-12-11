@@ -1,0 +1,110 @@
+{
+  "id": "protection-types",
+  "day": 15,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "title": "Guarantees: Protection Types",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/compensationprotection/"
+  ],
+  "hook": "'Guaranteed' isn't one thing. What your client is protected against, and when, decides whether he gets paid after a cut.",
+  "tldr": "Protection can cover all or part of Base Compensation against five risks. January 10 makes the season fully owed.",
+  "chunks": [
+    {
+      "h": "Five protection types",
+      "body": "Lack of skill. Basketball-related injury. Injury/illness. Mental disability. Death (capped at $30 million). Protection can cover all or part of Base Compensation. The same money can't be protected under both basketball-related injury and injury/illness. Most deals protect for lack of skill and injury/illness."
+    },
+    {
+      "h": "January 10",
+      "body": "If a player is cut for lack of skill from January 10 through season's end, he's owed his full Base Compensation for that season. To avoid that, a team must clear him through waivers before January 10, for example by cutting him on January 7."
+    },
+    {
+      "h": "Prior Injury Exclusion",
+      "body": "Exhibit 3 can carve out a pre-existing condition. If a reinjury of it causes the disability, that pay isn't protected. Chicago's 2025 Lonzo Ball extension excluded his knee. But the exclusion doesn't wipe out a season's protection if he's cut on February 1 or later."
+    },
+    {
+      "h": "Conduct exclusions",
+      "body": "No protection if he's cut for: Exhibit 12 prohibited activities, attempted suicide or intentional self-injury, alcohol or drug abuse, conduct during a felony he's convicted of, joining a riot, material breach, or failing to help the team get required insurance."
+    }
+  ],
+  "analogy": "Protection is an insurance policy. You choose which events are covered and how much. Exclusions are the fine print where it won't pay out.",
+  "numbers": [
+    ["Protection types", "5", "rule"],
+    ["Death protection cap", "$30,000,000", "rule"],
+    ["Non-guaranteed salary fully owed after", "January 10", "rule"],
+    ["Prior Injury Exclusion doesn't apply to cuts on or after", "February 1", "rule"]
+  ],
+  "example": "Your client is on a non-guaranteed 2026-27 minimum: $1,357,763 (0 YOS). The team waives him January 7 and he clears before January 10, so the full-season guarantee never kicks in. If the team keeps him through January 10 and then cuts him for lack of skill, it owes the full $1,357,763.",
+  "agentAngle": "Negotiate the type, not just the percent. Push for lack of skill plus injury/illness. Fight any Exhibit 3 exclusion's scope, and know it stops mattering for cuts on or after February 1.",
+  "myth": [
+    "A non-guaranteed player cut on January 9 is owed his full salary.",
+    "He must clear waivers before January 10 to avoid it. Teams cut by about January 7."
+  ],
+  "keys": [
+    "Five types: lack of skill, basketball injury, injury/illness, mental disability, death ($30M cap).",
+    "From January 10, a lack-of-skill cut owes the full season's Base Compensation.",
+    "Exhibit 3 excludes a prior injury, but not for cuts on February 1 or later."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Death protection is capped at what amount?",
+      "o": ["$10 million", "$30 million", "$50 million", "No cap"],
+      "a": 1,
+      "w": "Protection for death is limited to $30 million."
+    },
+    {
+      "type": "tf",
+      "q": "The same money can be protected for both basketball-related injury and injury/illness.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Those two types can't both apply to the same Compensation."
+    },
+    {
+      "type": "mcq",
+      "q": "Why do teams often cut non-guaranteed players around January 7?",
+      "o": ["It's the trade deadline", "Exhibit 3 expires", "So they clear waivers before January 10", "Proration starts that day"],
+      "a": 2,
+      "w": "A player must clear waivers before January 10, or the full season's Base Compensation is owed."
+    },
+    {
+      "type": "mcq",
+      "q": "Which termination reason removes protection?",
+      "o": ["Lack of skill", "A basketball-related injury", "Mental disability", "Participation in a riot"],
+      "a": 3,
+      "w": "Riot participation is a conduct exclusion. The others are protection types."
+    },
+    {
+      "type": "tf",
+      "q": "An Exhibit 3 Prior Injury Exclusion still removes protection if the player is cut on March 1.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "It doesn't eliminate a season's protection if the contract is terminated on February 1 or later."
+    }
+  ],
+  "cloze": {
+    "s": "A lack-of-skill cut on or after January ___ owes the full season's Base Compensation.",
+    "a": ["10", "10th"]
+  },
+  "flash": [
+    {"front": "Five protection types", "back": "Lack of skill, basketball-related injury, injury/illness, mental disability, death."},
+    {"front": "Prior Injury Exclusion", "back": "Exhibit 3 carve-out for reinjury of a pre-existing condition; not for cuts Feb 1+."},
+    {"front": "What does protection cover?", "back": "All or part of Base Compensation if the contract ends early."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Each client was cut. Assume his deal is fully protected for lack of skill and injury/illness. Is he still owed his protected pay?",
+    "buckets": ["Protection pays", "Excluded: no protection"],
+    "items": [
+      {"t": "Cut because the team found a better player", "b": 0},
+      {"t": "Cut after a felony conviction for conduct during the crime", "b": 1},
+      {"t": "Cut for material breach of contract", "b": 1},
+      {"t": "Cut for an illness unrelated to basketball", "b": 0},
+      {"t": "Cut in December for reinjuring an Exhibit 3 excluded knee", "b": 1},
+      {"t": "Cut on February 10 for reinjuring an Exhibit 3 excluded knee", "b": 0},
+      {"t": "Cut for alcohol abuse", "b": 1}
+    ]
+  },
+  "related": ["upc-and-exhibits", "conditional-guarantees", "signing-bonuses", "dead-salary", "waivers-process", "buyouts-and-set-off"]
+}

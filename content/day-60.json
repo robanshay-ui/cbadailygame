@@ -1,0 +1,163 @@
+{
+  "id": "designated-veteran-supermax",
+  "day": 60,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "title": "The Supermax",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/transactions/extensions/",
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "The supermax is the biggest contract in the league. One trade or a missed honor can wipe out your client's eligibility.",
+  "tldr": "7-8 YOS completed at signing, criteria met, still on his first team: extend at 30-35% for six years.",
+  "chunks": [
+    {
+      "h": "The prize",
+      "body": "A Designated Veteran Extension skips the 140% limit. It can pay 30% to 35% of the cap. It must run exactly six seasons from signing and be signed before the regular season, even with one season left. He can't be traded for one year after signing."
+    },
+    {
+      "h": "All four boxes",
+      "body": "1. Completed 7 or 8 YOS when he signs. 2. One or two seasons left, counting options. 3. Still with his first team, or traded during his first four seasons. 4. Higher Max Criteria already met when signing; no conditional language. Use the 7-or-8 count to judge if he can sign now. The max-salary table lists the 35% higher max under 8 or 9 YOS."
+    },
+    {
+      "h": "Higher Max Criteria",
+      "body": "All-NBA or DPOY in the prior season or 2 of the last 3, or MVP in 1 of the last 3. He must also meet the league's games-played threshold to win those honors."
+    }
+  ],
+  "analogy": "Like a loyalty reward that needs four stamps: right tenure, right timing, same store, and a trophy. Miss one and you pay regular price.",
+  "numbers": [
+    [
+      "30% of cap",
+      "$49,488,300",
+      "2026-27"
+    ],
+    [
+      "35% of cap",
+      "$57,736,350",
+      "2026-27"
+    ],
+    [
+      "Length",
+      "Exactly 6 seasons",
+      "rule"
+    ],
+    [
+      "No-trade period after signing",
+      "1 year",
+      "rule"
+    ]
+  ],
+  "example": "Jaylen Brown made Second Team All-NBA in 2022-23. That summer he was in the last season of his deal and still with Boston, so he qualified. Luka Doncic met the criteria, but Dallas traded him during his 7th season. Not his first team, and not traded in his first four seasons: no supermax.",
+  "agentAngle": "For a star client nearing 7 YOS, protect the path: All-NBA chances, games played, and staying put. A trade after year 4 kills eligibility. Know the gap: in 2026-27 terms, 35% vs 30% of the cap is $8,248,050 a year.",
+  "myth": [
+    "A supermax-eligible star keeps that eligibility if traded to a new team.",
+    "Traded after his first four seasons, he loses it, as Doncic did."
+  ],
+  "keys": [
+    "30-35% of the cap, exactly 6 seasons, signed before the regular season.",
+    "Needs 7-8 YOS, 1-2 seasons left, first team (or traded in first 4 seasons), criteria already met.",
+    "No trade for one year after signing."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "How long must a supermax extension run?",
+      "o": [
+        "5 seasons",
+        "Exactly 6 seasons",
+        "4 seasons",
+        "2-5 seasons"
+      ],
+      "a": 1,
+      "w": "Designated Veteran Extensions must be six seasons from signing."
+    },
+    {
+      "type": "tf",
+      "q": "A supermax can include conditional language raising pay if he makes All-NBA next season.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "The supermax doesn't allow conditional language. Criteria must be met when signing."
+    },
+    {
+      "type": "mcq",
+      "q": "Why did Luka Doncic lose supermax eligibility?",
+      "o": [
+        "He missed All-NBA",
+        "He had too many YOS",
+        "He was traded after his first four seasons",
+        "He had three seasons left"
+      ],
+      "a": 2,
+      "w": "He met the criteria, but the trade in his 7th season broke the first-team requirement."
+    },
+    {
+      "type": "tf",
+      "q": "With one season left, a supermax can be signed mid-season.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Unlike normal one-season-left extensions, a supermax must be signed before the regular season."
+    },
+    {
+      "type": "mcq",
+      "q": "How many YOS must a player have completed when signing a supermax?",
+      "o": [
+        "10+",
+        "4 or 5",
+        "5 or 6",
+        "7 or 8"
+      ],
+      "a": 3,
+      "w": "The extensions page requires 7 or 8 completed YOS at signing. The max-salary table frames the 35% higher max as 8 or 9 YOS."
+    }
+  ],
+  "cloze": {
+    "s": "A player can't be traded for ___ year after signing a supermax.",
+    "a": [
+      "1",
+      "one"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Supermax salary",
+      "back": "30% to 35% of the cap, avoiding the 140% limit."
+    },
+    {
+      "front": "Supermax eligibility",
+      "back": "7-8 YOS, 1-2 seasons left, first team or traded in first 4 seasons, criteria met."
+    },
+    {
+      "front": "Jaylen Brown 2023",
+      "back": "Second Team All-NBA in 2022-23, still with Boston: supermax eligible."
+    }
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client has 7 YOS and 2 seasons left on his deal. He played his first five seasons with the team that drafted him, then was traded in his 6th. Last season he made First Team All-NBA. It's August.",
+    "q": "Can his new team sign him to a supermax?",
+    "o": [
+      "Yes. He meets YOS, seasons left and Higher Max Criteria.",
+      "No. He was traded after his first four seasons, so the first-team rule fails.",
+      "Yes, but only at 30%, not 35%.",
+      "No. Players with 2 seasons left must wait until the final season."
+    ],
+    "a": 1,
+    "w": "He must still be with his first team or have been traded during his first four seasons. A 6th-season trade breaks that, just as Doncic's 7th-season trade did."
+  },
+  "related": [
+    "veteran-extension-140",
+    "maximum-salary",
+    "games-played-requirement",
+    "veteran-extension-eligibility",
+    "rookie-scale-extensions",
+    "trade-restrictions"
+  ]
+}

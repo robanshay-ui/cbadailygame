@@ -1,0 +1,158 @@
+{
+  "id": "second-apron-pick-penalties",
+  "day": 81,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "Second Apron Pick Penalties",
+  "level": "expert",
+  "sources": [
+    "https://cbaguide.com/thresholds/apron/"
+  ],
+  "hook": "A Second Apron team may lose the pick it needs to trade for your client. Know when a pick is frozen.",
+  "tldr": "Finish a season over the Second Apron and your first-round pick seven years out is frozen.",
+  "chunks": [
+    {
+      "h": "The freeze",
+      "body": "If a team is over the Second Apron at the end of the regular season, its first-round pick seven years out is frozen. It can't be traded. Over the Second Apron in 2027-28, with the season ending in 2028, means the 2035 first is frozen."
+    },
+    {
+      "h": "The review",
+      "body": "The league then looks at the next four Cap Years. If the team exceeds the Second Apron in 2 of those 4, the frozen pick slides to the end of the first round. If it's over in fewer than 2, the pick unfreezes after the regular season of the third year it stayed under."
+    },
+    {
+      "h": "Slide or unfreeze, never both",
+      "body": "A pick either slides or unfreezes. It never does both. If several picks slide in the same draft, they're ordered by the teams' records. After the first season under this rule, the Celtics, Suns and Wolves each had their 2032 first frozen."
+    }
+  ],
+  "analogy": "It's like a library hold on your future: overspend and one book is locked; keep overspending and it moves to the back of the line.",
+  "numbers": [
+    [
+      "Second Apron",
+      "$221,686,000",
+      "2026-27"
+    ],
+    [
+      "Frozen pick",
+      "First-rounder 7 years out",
+      "rule"
+    ],
+    [
+      "Review window",
+      "Next 4 Cap Years",
+      "rule"
+    ],
+    [
+      "Slide trigger",
+      "Over the Second Apron in 2 of those 4",
+      "rule"
+    ]
+  ],
+  "example": "A team ends 2027-28 over the Second Apron. Its 2035 first is frozen. Over the next four Cap Years, it's over the Second Apron in two. The 2035 pick slides to the end of the first round. If it had been over in only one, the pick would unfreeze after the third season it stayed under.",
+  "agentAngle": "When a Second Apron team pitches a trade for your client, check which firsts it can actually move. Frozen picks shrink its offers. For a client on a contender near the Second Apron, the pick penalty can push ownership to trim salary, which may mean moving him.",
+  "myth": [
+    "A frozen pick is gone for good.",
+    "It unfreezes if the team stays under the Second Apron enough, or slides to the end of the first round. It never does both."
+  ],
+  "keys": [
+    "Over the Second Apron at regular-season end freezes the first-rounder seven years out.",
+    "Over the Second Apron in 2 of the next 4 years: the pick slides to the end of round one.",
+    "Otherwise it unfreezes after the third year under; slide or unfreeze, never both."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "A team finishes the 2026-27 regular season (ending in 2027) over the Second Apron. Which pick is frozen?",
+      "o": [
+        "2030 first",
+        "2032 first",
+        "2034 first",
+        "2034 second"
+      ],
+      "a": 2,
+      "w": "Seven years out from the 2027 season-end is 2034, and it's the first-round pick that freezes."
+    },
+    {
+      "type": "tf",
+      "q": "The freeze is triggered by being over the Second Apron at the end of the regular season.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "A team over the Second Apron at the end of the regular season has its pick frozen."
+    },
+    {
+      "type": "mcq",
+      "q": "A frozen pick's team exceeds the Second Apron in 2 of the next 4 Cap Years. What happens?",
+      "o": [
+        "It unfreezes",
+        "It slides to the end of the first round",
+        "It becomes a second-rounder",
+        "It's forfeited"
+      ],
+      "a": 1,
+      "w": "Over in 2 of 4 years, the frozen pick moves to the end of the first round."
+    },
+    {
+      "type": "tf",
+      "q": "A frozen pick can both slide and later unfreeze.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "A pick either slides or unfreezes. Never both."
+    },
+    {
+      "type": "mcq",
+      "q": "Which teams had 2032 firsts frozen after the first season of this rule?",
+      "o": [
+        "Celtics, Suns, Wolves",
+        "Lakers, Warriors, Bucks",
+        "Knicks, Nets, Heat",
+        "Nuggets, Clippers, Mavericks"
+      ],
+      "a": 0,
+      "w": "cbaguide names the Celtics, Suns and Wolves."
+    }
+  ],
+  "cloze": {
+    "s": "Finishing over the Second Apron freezes the first-round pick ___ years out.",
+    "a": [
+      "seven",
+      "7"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Frozen pick",
+      "back": "A first-round pick seven years out that can't be traded after a season ending over the Second Apron."
+    },
+    {
+      "front": "When a frozen pick slides",
+      "back": "If the team is over the Second Apron in 2 of the next 4 Cap Years; it moves to the end of round one."
+    },
+    {
+      "front": "When a frozen pick unfreezes",
+      "back": "Over in fewer than 2 of 4 years: after the regular season of the third year under."
+    }
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put these events in order for a team that keeps overspending.",
+    "steps": [
+      "Team ends the 2027-28 regular season over the Second Apron",
+      "Its 2035 first-round pick is frozen and can't be traded",
+      "The league reviews the next four Cap Years",
+      "Team exceeds the Second Apron in two of those four years",
+      "The 2035 pick slides to the end of the first round"
+    ]
+  },
+  "related": [
+    "hard-caps",
+    "draft-pick-trading",
+    "apron-limitations",
+    "apron-team-salary",
+    "luxury-tax"
+  ]
+}

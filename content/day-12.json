@@ -1,0 +1,101 @@
+{
+  "id": "raises-and-length",
+  "day": 12,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "Raises and Contract Length",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/"
+  ],
+  "hook": "Bird rights let your client's raises run 8% instead of 5%, and add a year. Over a long deal, that's real money.",
+  "tldr": "Raises: 8% (Bird, extensions, renegotiations) or 5% (others), a flat amount off Year 1. Default max length: 4 seasons.",
+  "chunks": [
+    {
+      "h": "8% or 5%",
+      "body": "8% a year for Full or Early Bird re-signings, extensions (not extend-and-trades), renegotiations and Maximum Qualifying Offers. 5% for other free agents, sign-and-trades and extend-and-trades. If a team uses another Exception when Bird Rights are available, it loses the 8%."
+    },
+    {
+      "h": "Flat, not compounded",
+      "body": "The raise is a fixed dollar amount: the percent times Year 1. It doesn't compound. The limits apply separately to Salary (less incentives), Regular Salary and each incentive bonus. Decreases follow the same limits."
+    },
+    {
+      "h": "How long a deal can run",
+      "body": "Default max: 4 seasons. Full Bird: 1-5. Early Bird: 2-4. Non-Bird: 1-4. Veteran Extension: up to 5. Designated Veteran Extension: exactly 6. Room MLE: 1-3. TMLE, BAE and Minimum Exception: 1-2."
+    }
+  ],
+  "analogy": "Like a staircase with equal steps. Every step is the same height, set by the first floor, not a ramp that gets steeper.",
+  "numbers": [
+    ["Raise limit: Bird, extensions, renegotiations, Max QO", "8% of Year 1", "rule"],
+    ["Raise limit: other FAs, sign-and-trades, extend-and-trades", "5% of Year 1", "rule"],
+    ["Default max length", "4 seasons", "rule"],
+    ["Full Bird max length", "5 seasons", "rule"],
+    ["Designated Veteran Extension length", "Exactly 6 seasons", "rule"]
+  ],
+  "example": "Mikal Bridges' 2025 Knicks extension: 4 years, $150 million. Year 1 Salary $33,482,145. Max 8% raise = $33,482,145 x 8% = $2,678,571 per year, the same each year. Year 2 = $36,160,716. Year 3 = $38,839,287. Year 4 = $41,517,858. Compounding would have made later raises bigger; the CBA doesn't allow that.",
+  "agentAngle": "When your client has Bird Rights, push for the Bird route: 8% raises and up to 5 years. If the team wants to use a different Exception instead, point out he loses the 8% and maybe a year.",
+  "myth": [
+    "An 8% raise compounds, so each year's raise is bigger than the last.",
+    "The raise is a flat dollar amount: 8% of Year 1, repeated each year."
+  ],
+  "keys": [
+    "8% for Bird re-signings, extensions, renegotiations, Max QO; 5% for others and sign-and-trades.",
+    "Raises are a flat amount off Year 1, applied separately to each compensation type.",
+    "Lengths: default 4, Full Bird 5, Vet Extension up to 5, Designated Vet 6, Room MLE 3, TMLE/BAE/Min 2."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What's the raise limit in a sign-and-trade?",
+      "o": ["8%", "10%", "5%", "No limit"],
+      "a": 2,
+      "w": "Sign-and-trades and extend-and-trades are capped at 5%."
+    },
+    {
+      "type": "tf",
+      "q": "A $20,000,000 Year 1 with 8% raises means Year 3 is $23,328,000.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "That's compounded. Correct: $1,600,000 flat raise per year, so Year 3 = $20M + $3.2M = $23,200,000."
+    },
+    {
+      "type": "mcq",
+      "q": "What's the maximum length of a Room MLE contract?",
+      "o": ["2 seasons", "4 seasons", "5 seasons", "3 seasons"],
+      "a": 3,
+      "w": "Room MLE: 1-3 seasons. TMLE, BAE and Minimum are 1-2."
+    },
+    {
+      "type": "mcq",
+      "q": "Which deal must be exactly 6 seasons?",
+      "o": ["Designated Veteran Extension", "Full Bird re-signing", "Veteran Extension", "Early Bird re-signing"],
+      "a": 0,
+      "w": "The Designated Veteran Extension has a minimum and maximum of 6."
+    },
+    {
+      "type": "tf",
+      "q": "If a team has Bird Rights but signs the player with a different Exception, the 8% raise limit is lost.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "cbaguide: the 8% is lost if a team uses a different Exception even though Bird Rights are available."
+    }
+  ],
+  "cloze": {
+    "s": "Unless a specific rule applies, the maximum contract length is ___ seasons.",
+    "a": ["4", "four"]
+  },
+  "flash": [
+    {"front": "Full Bird contract length", "back": "1 to 5 seasons."},
+    {"front": "Are raises compounded?", "back": "No. A fixed dollar amount equal to the percent of Year 1."},
+    {"front": "5% raise situations", "back": "Non-Bird free agents (other FAs), sign-and-trades, extend-and-trades."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client re-signs with Full Bird Rights: 5 years, Year 1 Salary $20,000,000, max raises every year. What is his Year 5 Salary?",
+    "answer": 26400000,
+    "tolerance": 1,
+    "unit": "$",
+    "w": "Bird raise = 8% x $20,000,000 = $1,600,000 per year, not compounded. Year 5 = $20,000,000 + 4 x $1,600,000 = $26,400,000."
+  },
+  "related": ["maximum-salary", "options-and-etos", "compensation-types", "full-bird-rights", "early-bird-rights", "veteran-extension-eligibility", "sign-and-trade"]
+}

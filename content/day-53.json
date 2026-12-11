@@ -1,0 +1,63 @@
+{
+  "id": "offer-sheets",
+  "day": 53,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "Offer Sheets",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/",
+    "https://cbaguide.com/contractanatomy/terms/paymentarrangements/",
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/"
+  ],
+  "hook": "An offer sheet is how your RFA client forces a price. Smart terms can make matching painful for his old team.",
+  "tldr": "Offer sheets: 2-4 seasons, signed by March 1, room held throughout, bonus up to 10%; Principal Terms bind any match.",
+  "chunks": [
+    {"h": "The basic rules", "body": "Signed by March 1. At least 2 seasons, excluding options (3 if a Max QO was made); at most 4. Can't be a Two-Way. The offering team needs cap room to sign it and must keep that room through the whole process. That's a main reason RFAs draw few suitors."},
+    {"h": "Signing bonus", "body": "No offer sheet may carry a signing bonus above 10% of compensation, excluding incentives. Normal contracts allow 15%."},
+    {"h": "Principal Terms", "body": "Only Principal Terms carry over if matched: length, payment terms (signing bonus, base pay, deferrals, pay schedule), limited incentives, and allowed amendments like protection and trade bonuses. Team-performance bonuses are deemed Likely for both teams."},
+    {"h": "Withdrawing", "body": "A signed offer sheet can be withdrawn only if the player, offering team and prior team all agree. Then any team can sign him to a new one."}
+  ],
+  "analogy": "Like a signed purchase offer on a house: the owner can match it, but only on the exact headline terms you wrote.",
+  "numbers": [
+    ["Sign by", "March 1", "rule"],
+    ["Length", "2-4 seasons (3+ if Max QO made)", "rule"],
+    ["Signing bonus cap", "10% of compensation (less incentives)", "rule"],
+    ["Paul Reed sheet (2023)", "3 years, $23M", "rule"]
+  ],
+  "example": "In 2023 Utah gave Philadelphia's Paul Reed a 3-year, $23M offer sheet. Years 2 and 3 were protected only if the 76ers got past the first round. Protection is a Principal Term, so Philly had to match it as written. They matched, lost in round one, the deal became non-guaranteed, and Reed was waived and claimed by Detroit.",
+  "agentAngle": "Design terms that hurt the prior team more than the offering team: conditional guarantees tied to the prior team, a front-loaded signing bonus up to 10%, a trade bonus. Every Principal Term must be matched exactly.",
+  "myth": ["An offering team can sign the sheet and then spend its room elsewhere while it waits.", "It must keep enough room throughout the entire RFA process."],
+  "keys": [
+    "2-4 seasons (3+ after a Max QO), no Two-Ways, signed by March 1.",
+    "Offering team must hold room the whole time; signing bonus up to 10%.",
+    "Only Principal Terms carry over; withdrawal needs all three parties."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What is the max signing bonus in an offer sheet?", "o": ["15% of compensation", "No limit", "10% of compensation, less incentives", "5% of compensation"], "a": 2, "w": "Offer sheets cap signing bonuses at 10%. Regular contracts allow 15%."},
+    {"type": "tf", "q": "An offer sheet can be a Two-Way contract.", "o": ["True", "False"], "a": 1, "w": "Offer sheets cannot be for Two-Way contracts."},
+    {"type": "mcq", "q": "Who must agree to withdraw a signed offer sheet?", "o": ["Only the offering team", "The player and offering team", "The league office", "The player, offering team, and prior team"], "a": 3, "w": "All three parties must consent."},
+    {"type": "tf", "q": "Compensation protection is a Principal Term the prior team must match.", "o": ["True", "False"], "a": 0, "w": "Allowable amendments like protection are Principal Terms; the Paul Reed case turned on this."},
+    {"type": "mcq", "q": "What is the minimum offer sheet length when only a standard QO was made?", "o": ["2 seasons, excluding options", "1 season", "3 seasons", "4 seasons"], "a": 0, "w": "Two seasons normally; three if a Max QO was made."}
+  ],
+  "cloze": {"s": "An offer sheet must be signed by March ___.", "a": ["1", "1st", "first"]},
+  "flash": [
+    {"front": "Offer sheet length", "back": "Minimum 2 seasons (3 if Max QO made), excluding options; maximum 4."},
+    {"front": "Principal Terms", "back": "Length, payment arrangements, limited incentives, allowed amendments (protection, trade bonus)."},
+    {"front": "Offering team's room", "back": "Must have room to sign and keep it throughout the RFA process."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "An under-cap team wants to give your RFA client a 4-year, $80,000,000 offer sheet with no incentives. Its GM proposes a $10,000,000 signing bonus to make matching painful.",
+    "q": "Is the bonus allowed?",
+    "o": [
+      "Yes. Signing bonuses can be up to 15% ($12,000,000).",
+      "No. The cap is 10% of compensation, so $8,000,000 at most.",
+      "Yes. Signing bonuses in offer sheets have no limit.",
+      "No. Offer sheets can't include signing bonuses."
+    ],
+    "a": 1,
+    "w": "Offer sheet signing bonuses can't exceed 10% of compensation less incentives: 10% x $80,000,000 = $8,000,000. The 15% limit applies to normal contracts."
+  },
+  "related": ["qualifying-offers", "conditional-guarantees", "signing-bonuses", "arenas-provision", "matching-rofr", "max-qo-and-two-way-qo"]
+}

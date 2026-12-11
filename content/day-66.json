@@ -1,0 +1,62 @@
+{
+  "id": "trade-restrictions",
+  "day": 66,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Trade Blackouts and Waiting Periods",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/transactions/trades/traderules/"],
+  "hook": "When your client signs, the deal type decides how long he's safe from a trade. Know the clock before you sign.",
+  "tldr": "No trades July 1-6 or after the deadline; newly signed players wait 30 days to one year.",
+  "chunks": [
+    {"h": "Calendar blackouts", "body": "No trades from July 1 through July 6. The 2026-27 trade deadline is February 11, 2027. After it, no trades until the team's regular season ends. Playoff teams can't trade a Playoff Roster player until eliminated. Sign-and-trades must be done before the regular season."},
+    {"h": "Signings: the short clocks", "body": "Drafted rookies, once signed, and Two-Way signings wait 30 days. Most other free-agent signings wait the later of three months or December 15. A Two-Way converted to a standard deal uses that same December 15 rule."},
+    {"h": "Signings: the long clocks", "body": "A Bird re-signing over the cap, above 120% of prior salary and above the minimum, waits the later of three months or January 15. Renegotiations wait six months. So do veteran extensions with more than four seasons, over 120%, or raises above 5%. Designated Veteran deals wait one year. Matched offer sheets wait one year."},
+    {"h": "Other locks", "body": "Waiver claims in season: 30 days. A team can't reacquire a player it traded in the same season. A player whose contract could end after the season can't be traded after the regular season unless his option is exercised or ETO declined."}
+  ],
+  "analogy": "Waiting periods are like a return policy in reverse: once a team buys, it has to keep the item a set time before passing it on.",
+  "numbers": [
+    ["July trade blackout", "July 1-6", "rule"],
+    ["Trade deadline", "February 11, 2027", "2026-27"],
+    ["Drafted rookie / Two-Way signing", "30 days", "rule"],
+    ["Most other FA signings", "Later of 3 months or Dec 15", "rule"],
+    ["Designated Veteran deal", "1 year", "rule"]
+  ],
+  "example": "Your client re-signs over the cap on July 20 with Bird rights for 150% of his old salary. Three months out is October 20. The later date is January 15, so he can't be traded until January 15. A teammate signs a new free-agent deal on July 20. Three months is October 20, but the later date is December 15. That is his first trade date.",
+  "agentAngle": "Use waiting periods as a selling point and a shield. A long lock means a team is committing to your client for the season. If a client fears a quick flip, a Designated Veteran deal or big Bird raise buys months of stability.",
+  "myth": ["Every newly signed free agent can be traded on December 15.", "December 15 covers most signings, but Bird re-signings above 120% wait until January 15, and some deals wait six months or a year."],
+  "keys": [
+    "No trades July 1-6 or from the deadline (Feb 11, 2027) until the regular season ends.",
+    "Most FA signings: later of 3 months or Dec 15; big Bird re-signings: later of 3 months or Jan 15.",
+    "Rookies, Two-Ways and in-season waiver claims: 30 days; Designated Veteran and matched RFAs: 1 year."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What is the 2026-27 trade deadline?", "o": ["January 15, 2027", "February 11, 2027", "March 1, 2027", "December 15, 2026"], "a": 1, "w": "cbaguide lists February 11, 2027. January 15 and December 15 are waiting-period dates; March 1 matters for waivers."},
+    {"type": "tf", "q": "Teams can trade during the July 1-6 Moratorium as long as no free agents are involved.", "o": ["True", "False"], "a": 1, "w": "No trades at all from July 1 through July 6."},
+    {"type": "mcq", "q": "A team renegotiates a player's contract. How long before it can trade him?", "o": ["30 days", "Until December 15", "Six months", "One year"], "a": 2, "w": "Renegotiations carry a six-month trade restriction."},
+    {"type": "mcq", "q": "A drafted rookie signs his contract. When can he be traded?", "o": ["After 30 days", "After December 15", "After six months", "After January 15"], "a": 0, "w": "Drafted rookies, once signed, wait 30 days. Two-Way signings also wait 30 days."},
+    {"type": "tf", "q": "A team can trade a player away in November and reacquire him in February of the same season.", "o": ["True", "False"], "a": 1, "w": "The sending team can't reacquire him the same season, unless he is traded again and waived by a third team."}
+  ],
+  "cloze": {"s": "A Designated Veteran contract or extension blocks trades for ___.", "a": ["one year", "1 year", "a year"]},
+  "flash": [
+    {"front": "Bird re-signing over the cap, over 120% (not minimum): trade wait", "back": "The later of three months or January 15."},
+    {"front": "Matched RFA offer sheet: trade wait", "back": "One year. The matching team can't trade him at all; other teams only with his consent."},
+    {"front": "In-season waiver claim: trade wait", "back": "30 days. Claimed in the offseason: the first 30 days of the regular season."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Sort each newly signed or acquired player by how long he must wait before he can be traded.",
+    "buckets": ["30 days", "Later of 3 months or Dec 15", "Later of 3 months or Jan 15", "6 months"],
+    "items": [
+      {"t": "Drafted rookie who just signed", "b": 0},
+      {"t": "Player on a new Two-Way contract", "b": 0},
+      {"t": "Player claimed off waivers in season", "b": 0},
+      {"t": "Free agent signed with another team's cap space", "b": 1},
+      {"t": "Two-Way player converted to a standard deal", "b": 1},
+      {"t": "Over-the-cap Bird re-signing at 150% of prior salary", "b": 2},
+      {"t": "Player whose contract was renegotiated", "b": 3},
+      {"t": "Veteran extension adding five seasons", "b": 3}
+    ]
+  },
+  "related": ["trade-basics", "no-trade-clauses", "sign-and-trade", "ufa-timing-and-tampering", "renegotiations", "designated-veteran-supermax"]
+}

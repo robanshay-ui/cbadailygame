@@ -1,0 +1,108 @@
+{
+  "id": "where-the-cap-comes-from",
+  "day": 6,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "Where the Cap Comes From",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/finances/"
+  ],
+  "hook": "League revenue sets the Cap, and the Cap sets every threshold. Knowing the formula helps you read where future cap space is heading.",
+  "tldr": "Players get about half of BRI. The Cap starts from 44.74% of Projected BRI and can rise at most 10% a year.",
+  "chunks": [
+    {
+      "h": "What BRI is",
+      "body": "Basketball Related Income is all income from the League and League-Related Entities that players share in. Think tickets, concessions, parking, jerseys. Naming rights and suites count at 50%. In the 2023 CBA, players got licensed products added to BRI."
+    },
+    {
+      "h": "The players' share",
+      "body": "The Designated Share starts at half of BRI. If BRI beats Forecasted BRI, add 60.5% of the difference. If it falls short, subtract 60.5% of the difference. The share can never go below 49% or above 51% of BRI."
+    },
+    {
+      "h": "Withholding",
+      "body": "To prepare for paying back an overage, teams withhold 10% of player Compensation (unless Cap Smoothing applies). Since 2023, that money isn't put in escrow. It's simply withheld and settled at year-end."
+    },
+    {
+      "h": "The Cap formula and smoothing",
+      "body": "Cap = (44.74% of Projected BRI minus Projected Benefits) divided by the number of teams. Then Cap Smoothing applies: the Cap can never be lower than last year's, and can never rise more than 10% over it."
+    }
+  ],
+  "analogy": "The Cap is a household budget set from expected income, with a rule that it can't shrink and can't jump more than 10% in a year.",
+  "numbers": [
+    ["Cap formula BRI share", "44.74% of Projected BRI", "rule"],
+    ["Players' Designated Share bounds", "49% to 51% of BRI", "rule"],
+    ["Adjustment for BRI vs. forecast", "60.5% of the difference", "rule"],
+    ["Compensation withheld", "10%", "rule"],
+    ["Max yearly Cap rise", "10%", "rule"]
+  ],
+  "example": "Smoothing with real numbers: the 2026-27 Cap is $164,961,000. Next year's Cap can't be below that. It also can't exceed $164,961,000 x 1.10 = $181,457,100. Designated Share with made-up numbers: BRI is $10.0B, Forecasted BRI $9.8B. Half BRI = $5.0B. Add 60.5% x $0.2B = $0.121B, giving $5.121B (51.21%). That's above 51%, so the share is capped at $5.1B.",
+  "agentAngle": "When clients ask whether cap space will open up, you can explain the floor and ceiling: the Cap won't drop, and won't rise more than 10% in a year. That frames long-term deals and timing free agency.",
+  "myth": [
+    "The Salary Cap can go down after a bad revenue year.",
+    "Cap Smoothing means the Cap can never be lower than the prior year's Cap."
+  ],
+  "keys": [
+    "BRI = League and related income players share in; naming rights at 50%; licensed products added in 2023.",
+    "Designated Share = half BRI +/- 60.5% of the gap from forecast, bounded 49%-51%.",
+    "Cap = (44.74% Projected BRI - Projected Benefits) / teams; can't fall, can't rise over 10%."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "At what rate do naming rights and suites count toward BRI?",
+      "o": ["100%", "50%", "60.5%", "They don't count"],
+      "a": 1,
+      "w": "They count at 50% because they're sold together with other sports entities."
+    },
+    {
+      "type": "tf",
+      "q": "The players' Designated Share can never exceed 51% of BRI.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "The share is bounded between 49% and 51%."
+    },
+    {
+      "type": "mcq",
+      "q": "The Cap formula starts with what share of Projected BRI?",
+      "o": ["50%", "51%", "44.74%", "60.5%"],
+      "a": 2,
+      "w": "Cap = (44.74% of Projected BRI - Projected Benefits) / number of teams."
+    },
+    {
+      "type": "mcq",
+      "q": "If this year's Cap is $164,961,000, what's the highest next year's Cap can be?",
+      "o": ["$173,209,050", "$164,961,000", "$200,427,615", "$181,457,100"],
+      "a": 3,
+      "w": "Cap Smoothing limits growth to 10%: $164,961,000 x 1.10 = $181,457,100."
+    },
+    {
+      "type": "tf",
+      "q": "Since 2023, withheld player compensation is placed in an escrow account.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Since 2023 the money is no longer placed in escrow; it's simply withheld and accounted for at year-end."
+    }
+  ],
+  "cloze": {
+    "s": "Cap Smoothing means the Cap can't rise more than ___% in a year.",
+    "a": ["10", "10%", "ten"]
+  },
+  "flash": [
+    {"front": "BRI", "back": "Basketball Related Income: all League and League-Related Entity income that players share in."},
+    {"front": "Designated Share", "back": "Half BRI plus/minus 60.5% of the gap from Forecasted BRI; bounded 49%-51%."},
+    {"front": "Cap Smoothing", "back": "The Cap can't be lower than last year's, or more than 10% higher."}
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the steps for setting the Salary Cap in order.",
+    "steps": [
+      "Start with Projected BRI",
+      "Take 44.74% of Projected BRI",
+      "Subtract Projected Benefits",
+      "Divide by the number of teams",
+      "Apply Cap Smoothing: no lower than last year, no more than 10% higher"
+    ]
+  },
+  "related": ["five-thresholds", "soft-cap-exception-rules", "minimum-team-salary", "luxury-tax"]
+}

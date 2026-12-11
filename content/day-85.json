@@ -1,0 +1,164 @@
+{
+  "id": "waivers-process",
+  "day": 85,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "How Waivers Work",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/waivers/",
+    "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "hook": "When your client gets cut, the next 48 hours decide whether he's claimed, paid out or free to pick his next team.",
+  "tldr": "A waived player sits 48 hours; the worst-record claimer takes his contract, or he becomes a UFA.",
+  "chunks": [
+    {
+      "h": "The process",
+      "body": "A team requests waivers. The request can't be withdrawn. The player is on waivers for 48 hours. If claimed, his contract moves to the claiming team. If not, it's terminated and he becomes an unrestricted free agent, still owed any protected pay unless a buyout cut it. 10-Day contracts skip waivers."
+    },
+    {
+      "h": "Making a claim",
+      "body": "The claiming team needs an open roster spot and Room to fit the contract, and pays the league a fee. The worst record wins. Through November 30, the prior season's record is used. The claimer takes the whole contract and can't trade him for 30 days."
+    },
+    {
+      "h": "The March 1 line",
+      "body": "To be playoff-eligible with a new team this season, the player must be waived by March 1. A team whose active list dropped to 8 from injury or illness can still claim a later-waived player."
+    },
+    {
+      "h": "Re-signing limits",
+      "body": "If a team trades a player and his new team waives him, the original team can't sign or claim him until the earlier of one year after the trade or July 1 after his contract ends."
+    }
+  ],
+  "analogy": "Waivers are like a 48-hour lost-and-found shelf: the neediest team gets first pick, and if nobody grabs the item, it's free to go.",
+  "numbers": [
+    [
+      "Waiver period",
+      "48 hours",
+      "rule"
+    ],
+    [
+      "Prior-season record used through",
+      "November 30",
+      "rule"
+    ],
+    [
+      "Claimed player trade lock",
+      "30 days",
+      "rule"
+    ],
+    [
+      "Waive-by date for playoff eligibility",
+      "March 1",
+      "rule"
+    ]
+  ],
+  "example": "Your client earns $4,000,000 fully guaranteed and is waived in December. Two teams with open spots and Room claim him. The one with the worse record wins, takes the full $4,000,000 contract and can't trade him for 30 days. If nobody claims him, he's a free agent and his old team still owes the guarantee.",
+  "agentAngle": "If your client wants to choose his next team, hope he clears waivers. A contract that's easy to claim can land him somewhere he didn't pick. A buyout lowers the contract and can make a claim less likely. Push for a release before March 1 for playoff eligibility.",
+  "myth": [
+    "A team can pull back a waiver request if a trade comes up.",
+    "A waiver request can't be withdrawn. But the roster spot frees up right away, so a trade can still happen."
+  ],
+  "keys": [
+    "Waiver request is final; 48 hours on waivers; claimed or released as a UFA.",
+    "Claimer needs a roster spot and Room; worst record wins; full contract; no trade for 30 days.",
+    "Waived after March 1: not playoff-eligible with a new team."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "How long is a player on waivers?",
+      "o": [
+        "48 hours",
+        "24 hours",
+        "72 hours",
+        "7 days"
+      ],
+      "a": 0,
+      "w": "48 hours, during which another team can claim his contract."
+    },
+    {
+      "type": "tf",
+      "q": "In October, waiver priority is based on the current season's record.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "In the offseason and through November 30, the prior season's record is used."
+    },
+    {
+      "type": "mcq",
+      "q": "A team claims your client off waivers in January. When can it trade him?",
+      "o": [
+        "Immediately",
+        "After 30 days",
+        "After December 15",
+        "After the season"
+      ],
+      "a": 1,
+      "w": "In season, the claiming team can't trade him for 30 days."
+    },
+    {
+      "type": "tf",
+      "q": "A player waived on March 5 can join a new team and play in that season's playoffs.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "He must be waived by March 1 to stay playoff-eligible with a new team, with a narrow injury exception."
+    },
+    {
+      "type": "mcq",
+      "q": "What does a claiming team need?",
+      "o": [
+        "Cap space only",
+        "League approval",
+        "A trade exception",
+        "An open roster spot and Room, plus a fee"
+      ],
+      "a": 3,
+      "w": "It needs an open roster spot, Room to sign him, and must pay the league a fee."
+    }
+  ],
+  "cloze": {
+    "s": "A player must be waived by ___ to stay playoff-eligible with a new team.",
+    "a": [
+      "March 1",
+      "March 1st"
+    ]
+  },
+  "flash": [
+    {
+      "front": "If a waived player clears",
+      "back": "Contract terminates; he's a UFA and still owed remaining protected pay unless bought out."
+    },
+    {
+      "front": "Waiver priority",
+      "back": "Worst record wins; prior season's record used through November 30; coin toss for full ties."
+    },
+    {
+      "front": "Trade-then-waive re-signing",
+      "back": "Original team waits the earlier of one year after the trade or July 1 after the contract ends."
+    }
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the waiver steps in order for a player who gets claimed.",
+    "steps": [
+      "Team submits a waiver request that can't be withdrawn",
+      "Player sits on waivers for 48 hours",
+      "Teams with a roster spot and Room claim him; worst record wins",
+      "Claiming team assumes his full contract",
+      "Claiming team waits 30 days before it can trade him"
+    ]
+  },
+  "related": [
+    "dead-salary",
+    "buyouts-and-set-off",
+    "roster-rules",
+    "protection-types",
+    "ten-day-and-rest-of-season",
+    "trade-restrictions"
+  ]
+}

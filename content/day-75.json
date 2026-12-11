@@ -1,0 +1,166 @@
+{
+  "id": "no-trade-clauses",
+  "day": 75,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "No-Trade Clauses and Trade Demands",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "hook": "A no-trade clause gives your client a veto over where he plays. Know who qualifies and how to keep it.",
+  "tldr": "Express no-trades need 8 YOS and 4 with the team; one-year Bird deals carry an automatic one.",
+  "chunks": [
+    {
+      "h": "Express no-trade clause",
+      "body": "Allowed only if the player has 8 years of service and 4 or more with the team he's signing with. It can ban or limit that team's right to trade him."
+    },
+    {
+      "h": "Automatic no-trade clause",
+      "body": "It applies when a trade would cut his Bird rights. That happens when he signs a one-year deal, excluding options, that would make him a Full or Early Bird free agent, and he's traded without the second-year option exercised. He must consent to a trade. He can waive it at signing or anytime. Exercising an option removes it."
+    },
+    {
+      "h": "Real examples",
+      "body": "In 2023, D'Angelo Russell signed a 2-year, $37.4M Lakers deal with a player option and waived the automatic no-trade at signing. He was later traded to Brooklyn. In 2025, Cam Thomas signed his $5.9M qualifying offer with the Nets instead of a bigger one-year deal that required waiving it."
+    },
+    {
+      "h": "Trade demands",
+      "body": "A player or agent who publicly says the player wants a trade can be fined and/or suspended. The maximum fine is $150,000. Keep trade requests private."
+    }
+  ],
+  "analogy": "A no-trade clause is like a lease that says the landlord can't transfer you to another building without your signature.",
+  "numbers": [
+    [
+      "Express no-trade: total YOS",
+      "8",
+      "rule"
+    ],
+    [
+      "Express no-trade: YOS with the team",
+      "4+",
+      "rule"
+    ],
+    [
+      "Max fine for public trade demand",
+      "$150,000",
+      "rule"
+    ],
+    [
+      "Cam Thomas qualifying offer",
+      "$5.9 million",
+      "2025-26"
+    ]
+  ],
+  "example": "Cam Thomas, an RFA in 2025, reportedly could take a two-year deal, or a richer one-year deal if he waived his automatic no-trade. He signed his $5.9M qualifying offer instead. That kept the no-trade clause and his Bird rights with Brooklyn. If traded during the season, he could pick his destination.",
+  "agentAngle": "For a one-year deal that builds Bird rights, the automatic no-trade is leverage. Don't give it away for small money. If your client wants out, push privately. A public demand can cost him up to $150,000 or a suspension.",
+  "myth": [
+    "Any star can get a no-trade clause if the team agrees.",
+    "An express no-trade requires 8 YOS and 4+ YOS with that team. Others only get the automatic one-year Bird version."
+  ],
+  "keys": [
+    "Express no-trade: 8 YOS and 4+ with the signing team.",
+    "Automatic no-trade: one-year deal that would bring Bird rights; waivable; an exercised option removes it.",
+    "Publicly demanding a trade: fine up to $150,000 and/or suspension."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which player can get an express no-trade clause?",
+      "o": [
+        "9 YOS, 2 with the team",
+        "Any max player",
+        "6 YOS, 6 with the team",
+        "8 YOS, 4 with the team"
+      ],
+      "a": 3,
+      "w": "It requires 8 years of service and 4 or more with the team he's signing with."
+    },
+    {
+      "type": "tf",
+      "q": "The automatic no-trade clause can be waived at signing.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "He can waive it at signing or anytime during the contract. Russell waived his at signing in 2023."
+    },
+    {
+      "type": "mcq",
+      "q": "When does the automatic no-trade clause apply?",
+      "o": [
+        "Any contract signed in July",
+        "A one-year deal that would make him a Full or Early Bird free agent",
+        "Any rookie scale contract",
+        "Any contract over the NTMLE"
+      ],
+      "a": 1,
+      "w": "It protects Bird rights that a trade on a one-year deal, without the option exercised, would wipe out."
+    },
+    {
+      "type": "tf",
+      "q": "An agent who publicly says his client wants a trade risks only a warning.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Player or agent can face a fine up to $150,000 and/or suspension."
+    },
+    {
+      "type": "mcq",
+      "q": "What did Cam Thomas keep by signing his qualifying offer?",
+      "o": [
+        "A trade kicker",
+        "An express no-trade clause",
+        "His automatic no-trade clause and Bird rights",
+        "A guaranteed second year"
+      ],
+      "a": 2,
+      "w": "Signing the QO kept the automatic no-trade and his Bird rights, so he controlled any in-season trade."
+    }
+  ],
+  "cloze": {
+    "s": "Publicly demanding a trade can bring a fine of up to ___.",
+    "a": [
+      "$150,000",
+      "150,000",
+      "$150K"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Express no-trade requirements",
+      "back": "8 YOS total and 4+ YOS with the team he's signing with."
+    },
+    {
+      "front": "How an automatic no-trade goes away",
+      "back": "The player waives it, or the option in the contract is exercised."
+    },
+    {
+      "front": "Cam Thomas, 2025",
+      "back": "Signed his $5.9M QO, keeping his automatic no-trade and Bird rights with Brooklyn."
+    }
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client is an RFA with 4 YOS. His team offers either a one-year deal for $8M that requires waiving his automatic no-trade clause, or he can sign his smaller qualifying offer. He wants control over any in-season trade and to keep his Bird rights.",
+    "q": "Which choice fits his goals?",
+    "o": [
+      "Take the $8M deal; the no-trade can be restored later",
+      "Sign the QO; it keeps the automatic no-trade and his Bird rights",
+      "Ask for an express no-trade clause instead",
+      "Publicly demand a trade to a preferred team"
+    ],
+    "a": 1,
+    "w": "The QO keeps the automatic no-trade, so he must consent to any trade. An express clause needs 8 YOS, and a public demand risks a $150,000 fine."
+  },
+  "related": [
+    "trade-restrictions",
+    "bird-clock",
+    "qualifying-offers",
+    "trade-bonus",
+    "full-bird-rights",
+    "early-bird-rights"
+  ]
+}

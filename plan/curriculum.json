@@ -1,0 +1,1644 @@
+[
+ {
+  "day": 1,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "five-thresholds",
+  "title": "The Five Thresholds",
+  "level": "refresh",
+  "sources": [
+   "https://cbaguide.com/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "The five thresholds in ascending order: Minimum Team Salary ($148,465,000), Salary Cap ($164,961,000), Luxury Tax ($200,428,000), First Apron ($209,015,000), Second Apron ($221,686,000), all 2026-27. Teach how they are set: Minimum = 90% of the Cap, Tax = 121.5% of the Cap, Aprons = the 2023-24 apron amounts scaled by the Cap ratio. Aprons limit roster-building; the Tax is a cash penalty.",
+  "prereqs": [],
+  "interactive": "order"
+ },
+ {
+  "day": 2,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "soft-cap-exception-rules",
+  "title": "Soft Cap and Exception Basics",
+  "level": "refresh",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "scope": "The cap is 'soft': teams may exceed it only by using an Exception. Teach availability (team must be over the Cap, or under it by less than the Exception amount), non-aggregation (exceptions cannot be combined; team picks one), and proration (most exceptions keep full value until January 10 then prorate daily; Minimum Exception prorates from season start; DPE and TPEs never prorate; full value always available for trades and offer-sheet matches).",
+  "prereqs": [
+   "five-thresholds"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 3,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "which-salary-counts",
+  "title": "Team vs Apron vs Tax Salary",
+  "level": "refresh",
+  "sources": [
+   "https://cbaguide.com/",
+   "https://cbaguide.com/thresholds/teamsalary/",
+   "https://cbaguide.com/thresholds/apron/",
+   "https://cbaguide.com/thresholds/luxurytax/"
+  ],
+  "scope": "Each threshold is tested with a different number: the Cap uses Team Salary, the Aprons use Apron Team Salary, and the Minimum Team Salary and Tax use Total Salaries/Tax Salary. Teach that Team Salary includes player salaries, dead salary, cap holds, outstanding offer sheets, etc., and excludes renounced holds, LTIE, Two-Way, Summer, 1-year-minimum subsidy amounts and Exhibit 10 bonuses. Preview that Apron Salary adds Unlikely Bonuses (detail in Week 12).",
+  "prereqs": [
+   "five-thresholds"
+  ],
+  "interactive": "match"
+ },
+ {
+  "day": 4,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "yos-and-key-definitions",
+  "title": "YOS, EAPS and Key Terms",
+  "level": "refresh",
+  "sources": [
+   "https://cbaguide.com/definitions/"
+  ],
+  "scope": "Years of Service: one YOS per year on the Active or Inactive List for at least one Regular Season day, credited July 1 of the next Cap Year (no credit for withholding services 30+ days, an RFA unsigned by the March 1 extended deadline, or a disapproved contract). Average Player Salary = Total Salaries / 396 (30 teams x 13.2); EAPS = 104.5% of prior year's average ($15,163,000 in 2026-27). Also define 'Room' and 'Season'.",
+  "prereqs": [],
+  "interactive": "match"
+ },
+ {
+  "day": 5,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "compensation-types",
+  "title": "Five Kinds of Compensation",
+  "level": "refresh",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/compensation/",
+   "https://cbaguide.com/contractanatomy/terms/salary/",
+   "https://cbaguide.com/contractanatomy/terms/regularsalary/",
+   "https://cbaguide.com/contractanatomy/terms/basecompensation/"
+  ],
+  "scope": "The five compensation terms: Base Compensation (pay other than bonuses), Regular Salary (Salary minus Signing Bonus and Incentive Compensation), Salary (excludes Unlikely Bonuses), Incentive Compensation, and Signing Bonus. Teach the two headline caps: Incentive Compensation <= 20% of Regular Salary; Signing Bonus <= 15% of Compensation excluding incentives. Note which term drives what (e.g., Regular Salary drives cap holds and Bird limits; Base Compensation drives guarantees, max salary, trades).",
+  "prereqs": [
+   "yos-and-key-definitions"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 6,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "lesson",
+  "id": "where-the-cap-comes-from",
+  "title": "Where the Cap Comes From",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/finances/"
+  ],
+  "scope": "BRI is all League/League-Related Entity income (tickets, concessions, jerseys; naming rights at 50%; licensed products added in 2023). The players' Designated Share is 50% of BRI adjusted by 60.5% of the gap from Forecasted BRI, bounded 49%-51%; overages are recovered by withholding up to 10% of compensation. The Cap formula starts at 44.74% of Projected BRI minus Projected Benefits divided by teams, and Cap Smoothing means the Cap can't fall below the prior year or rise more than 10%.",
+  "prereqs": [
+   "five-thresholds"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 7,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "type": "boss",
+  "id": "boss-1",
+  "title": "Boss Battle 1: System Check",
+  "covers": [
+   "five-thresholds",
+   "soft-cap-exception-rules",
+   "which-salary-counts",
+   "yos-and-key-definitions",
+   "compensation-types",
+   "where-the-cap-comes-from"
+  ]
+ },
+ {
+  "day": 8,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "upc-and-exhibits",
+  "title": "The UPC and Its Exhibits",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/upc/"
+  ],
+  "scope": "The Uniform Player Contract can only be changed as the CBA allows, through 10 exhibits. Teach what each does: Ex.1 compensation terms, 1A minimum contract, 1B two-way, 2 compensation protection, 3 prior injury exclusion, 4 trade bonus, 5 other activities ('love of the game'), 6 physical exam (within 3 business days), 7 conditioning, 8 sign/extend-and-trade (traded within 48 hours), 9 training camp, 10 conversion to two-way.",
+  "prereqs": [],
+  "interactive": "match"
+ },
+ {
+  "day": 9,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "contract-types-map",
+  "title": "The Eight Contract Types",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/"
+  ],
+  "scope": "The eight types: Standard, Two-Way, Ten-Day, Rest-of-Season, Exhibit 10, Exhibit 9, Summer, Rookie Scale. Every NBA contract is a Standard contract unless it is a Two-Way. Use cbaguide's 'Martin cycle' (Exhibit 10 -> Two-Way -> Rest-of-Season with team option) to show how a fringe player moves between types.",
+  "prereqs": [
+   "upc-and-exhibits"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 10,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "minimum-salary",
+  "title": "Minimum Salary Contracts",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+   "https://cbaguide.com/contractanatomy/terms/salary/",
+   "https://cbaguide.com/resources/minimumscale/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "Minimum salary is set by YOS (2026-27: $1,357,763 at 0 YOS, $2,449,421 at 2 YOS, $3,876,529 at 10+). Minimum contracts allow no bonuses except Trade, Exhibit 10 bonus and EIPPA; advances capped at lesser of 80% of protection or 7.5% of base. Key agent rule: a 1-year minimum (incl. Ten-Day/Rest-of-Season) is subsidized so only the 2-YOS minimum hits Team Salary/Apron/Tax, but a 2-year Minimum Exception deal is not subsidized. Use 2026-27 figures, not the 2025-26 Nance example numbers.",
+  "prereqs": [
+   "compensation-types"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 11,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "maximum-salary",
+  "title": "Max Salary Tiers",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "Max salary caps Salary plus Unlikely Bonuses by YOS: 0-6 YOS 25% ($41,240,250), 7-9 YOS 30% ($49,488,300), 10+ YOS 35% ($57,736,350) for 2026-27. Higher Max Criteria (All-NBA or DPOY last season or 2 of last 3, or MVP in 1 of last 3, plus the games threshold) lift 1-6 YOS to 30% and 7-9 YOS to 35%. Over-max extensions are cut July 1 in order: Signing Bonus, then Incentives, then Base.",
+  "prereqs": [
+   "minimum-salary"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 12,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "raises-and-length",
+  "title": "Raises and Contract Length",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/contractlimitations/"
+  ],
+  "scope": "Annual raise/decrease limits: 8% for Full/Early Bird re-signings, extensions, renegotiations and max QO; 5% for other FAs, sign-and-trades, extend-and-trades. Raises are a fixed dollar amount off Year 1, not compounded (e.g., $33,482,145 x 8% = $2,678,571 per year), applied separately to each compensation type. Length: default max 4 seasons; Full Bird 5; Veteran Extension up to 5; Designated Veteran exactly 6; Room MLE 3; TMLE/BAE/Minimum 2.",
+  "prereqs": [
+   "maximum-salary"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 13,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "lesson",
+  "id": "options-and-etos",
+  "title": "Options and ETOs",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/options/"
+  ],
+  "scope": "Only one option year, team/player/mutual; salary and bonuses can't drop in it, no conditions, other terms unchanged. Deadlines: 5:00 PM ET June 29 (RFA-triggering player options June 25; rookie-scale team options October 31 of prior season). ETOs end a contract early, can't take effect before the 4th season, are wiped by a Veteran Extension, and an exercised ETO bars future extensions.",
+  "prereqs": [
+   "raises-and-length"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 14,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "type": "boss",
+  "id": "boss-2",
+  "title": "Boss Battle 2: Build-a-Contract",
+  "covers": [
+   "upc-and-exhibits",
+   "contract-types-map",
+   "minimum-salary",
+   "maximum-salary",
+   "raises-and-length",
+   "options-and-etos",
+   "which-salary-counts",
+   "compensation-types"
+  ]
+ },
+ {
+  "day": 15,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "protection-types",
+  "title": "Guarantees: Protection Types",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/compensationprotection/"
+  ],
+  "scope": "Contracts need not be guaranteed; protection can cover all or part of Base Compensation. Five protection types: lack of skill, basketball-related injury, injury/illness, mental disability, death (death capped at $30M; can't protect under both basketball injury and injury/illness). Teach the January 10 Universal Cutdown Date (non-guaranteed becomes fully owed; cut by ~Jan 7 to clear waivers), Prior Injury Exclusion (Ex.3, not for terminations Feb 1+), and conduct/breach exclusions.",
+  "prereqs": [
+   "upc-and-exhibits"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 16,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "conditional-guarantees",
+  "title": "Conditional and Partial Guarantees",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/compensationprotection/"
+  ],
+  "scope": "Four permitted conditions: not waived by a date, performance/physical benchmarks, injury carve-outs, insurance-dependent. A season's protected % can't exceed a prior season's unearned protected % unless the condition can't be met before the prior season ends (Zion games-played tiers, Poeltl minutes/playoffs, Harden July 11 roster condition). Protection on team options applies only if exercised; player options choose whether protection survives.",
+  "prereqs": [
+   "protection-types",
+   "options-and-etos"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 17,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "incentive-basics",
+  "title": "Incentive Bonuses 101",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/incentivecompensation/"
+  ],
+  "scope": "Three incentive types: Performance Bonuses, Physical/Academic Achievements, Promotional Appearances. Cap: 20% of Regular Salary; criteria can't change year to year; Veteran Extensions can't add incentives (Rookie Scale Extensions can, for the extended term). Performance bonuses must reward positive achievement with numerical benchmarks or league honors from NBA.com stats and can't depend on roster status (80% FT ok; 'improve FT%' not). No incentives in Minimum or Two-Way deals; In-Season Tournament final/Play-In stats don't count.",
+  "prereqs": [
+   "compensation-types"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 18,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "likely-vs-unlikely",
+  "title": "Likely vs Unlikely Bonuses",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/incentivecompensation/",
+   "https://cbaguide.com/thresholds/apron/",
+   "https://cbaguide.com/thresholds/luxurytax/"
+  ],
+  "scope": "A bonus is Likely if it would have been met in the prior season, otherwise Unlikely; appeals: League must show 'more likely than not', NBPA must show 'very likely' not earned. Likely bonuses count in Team Salary; Unlikely don't, but are added for Apron Salary and for max salary, and count in tax only if earned. Unlikely bonuses are capped at 15% of Regular Salary and can't push a team above its Room; team bonuses are re-tested after a trade (Dinwiddie example).",
+  "prereqs": [
+   "incentive-basics",
+   "which-salary-counts"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 19,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "signing-bonuses",
+  "title": "Signing Bonuses",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/paymentarrangements/",
+   "https://cbaguide.com/contractanatomy/terms/salary/"
+  ],
+  "scope": "Signing bonus <= 15% of compensation excluding incentives (10% in an offer sheet); banned in Rookie Scale (except EIPPA excess) and Two-Way deals and in plain renegotiations. It's paid up front but allocated to Salary across the contract's guaranteed years in proportion to guaranteed salary (non-guaranteed years get none). Extension signing bonuses can't be paid before July 1 of the extension's first year unless the team is under the cap; intentional refusal to play lets the team recover a prorated share.",
+  "prereqs": [
+   "compensation-types",
+   "protection-types"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 20,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "lesson",
+  "id": "payment-schedule-deferred-loans",
+  "title": "Payday Rules: Advances, Deferrals, Loans",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "scope": "Default pay is 24 semi-monthly installments from November 1 (can change to 12 or 36; at least 10% must stay on the regular schedule). Advances: lesser of 80% of protected comp or 50% of base, max 25% of base before Oct 1. Deferred comp (paid after May 1) is capped at 25% of the season's comp and counts in the season earned. Loans are capped at the lack-of-skill-protected salary; interest below Prime+1% (7%-9% band) counts as Salary; no loans in Rookie, Two-Way or Minimum deals.",
+  "prereqs": [
+   "signing-bonuses"
+  ],
+  "interactive": "match"
+ },
+ {
+  "day": 21,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "type": "boss",
+  "id": "boss-3",
+  "title": "Boss Battle 3: The Fine Print",
+  "covers": [
+   "protection-types",
+   "conditional-guarantees",
+   "incentive-basics",
+   "likely-vs-unlikely",
+   "signing-bonuses",
+   "payment-schedule-deferred-loans",
+   "minimum-salary",
+   "options-and-etos"
+  ]
+ },
+ {
+  "day": 22,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "two-way-contracts",
+  "title": "Two-Way Contracts",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "Two-Ways let a player sit on NBA and G League rosters without a standard spot. Rules: 3 or fewer YOS, pays 50% of the 0-YOS minimum ($678,882 in 2026-27), max 2 years with no options/ETOs, no bonuses/incentives/deferrals, max three per team, 50 active-list games, can't be signed after March 4, can't exceed 3 Cap Years on Two-Ways with the same team. Two-Ways don't count toward Team Salary.",
+  "prereqs": [
+   "contract-types-map",
+   "minimum-salary"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 23,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "two-way-conversion",
+  "title": "Converting a Two-Way",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/",
+   "https://cbaguide.com/eligibility/rosters/"
+  ],
+  "scope": "A Two-Way can be converted to a Standard contract after July 1 and before the team's last regular-season game; it keeps its term and pays the player's minimum. Alternatively team and player can sign a brand-new Standard deal above the minimum using room or an exception (OKC used the Room MLE for Ajay Mitchell), which voids the Two-Way and can't include an Exhibit 10. Two-Way players are playoff-ineligible unless converted before the regular season ends.",
+  "prereqs": [
+   "two-way-contracts"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 24,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "exhibit-10",
+  "title": "Exhibit 10 Deals",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "An Exhibit 10 is a one-season minimum Standard contract convertible to a Two-Way before the regular season starts; max six per team. Its bonus is $5,000-$91,000 (2026-27 Exhibit 10 Bonus $91,000), doesn't count in Team Salary, and is earned if the player is waived pre-season, signs with the team's G League affiliate, reports, and stays 60 days. Conversion rescinds the bonus and triggers Conversion Protection; another affiliate's Returning Rights cost the player the bonus.",
+  "prereqs": [
+   "two-way-contracts"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 25,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "exhibit-9-and-summer",
+  "title": "Exhibit 9 and Summer Contracts",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/"
+  ],
+  "scope": "Exhibit 9 (training camp) contracts owe no Base Compensation unless the player is on the roster when the season starts: one season, minimum or Two-Way salary, no protection; team needs 14 standard contracts and can have six. Summer contracts sign camp invitees without room or an exception (July 1 to day before the season, no pay or protection pre-season, don't count in Team Salary). An Ex.9 can pair with an Ex.10, but converting to a Two-Way voids the Ex.9.",
+  "prereqs": [
+   "exhibit-10"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 26,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "ten-day-and-rest-of-season",
+  "title": "Ten-Days and Rest-of-Season",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/contracttypes/"
+  ],
+  "scope": "Ten-Day contracts start January 5 (earlier with hardship), last the longer of 10 days or 3 games, pay prorated minimum (subsidized like 1-year minimums), max two Ten-Day contracts per player; termination is by notice with no waivers. A Rest-of-Season contract is any new standard deal after the season starts, prorated by days left, can include future years, and can be agreed during a Ten-Day to start when it expires.",
+  "prereqs": [
+   "minimum-salary",
+   "exhibit-9-and-summer"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 27,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "lesson",
+  "id": "roster-rules",
+  "title": "Roster Size and Assignments",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/eligibility/rosters/"
+  ],
+  "scope": "Five lists: Active, Inactive, Two-Way, Voluntarily Retired, Suspended. Regular season: 14-15 standard players (12-13 allowed for 2 consecutive weeks or 28 total days), 12-15 active, plus up to three Two-Ways; offseason max 21. Players with under 3 YOS on standard deals can be assigned to the G League without consent. Players waived after March 1 can't be playoff-eligible for a new team (unless active list falls to 8).",
+  "prereqs": [
+   "two-way-contracts"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 28,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "type": "boss",
+  "id": "boss-4",
+  "title": "Boss Battle 4: Fringe Roster Survival",
+  "covers": [
+   "two-way-contracts",
+   "two-way-conversion",
+   "exhibit-10",
+   "exhibit-9-and-summer",
+   "ten-day-and-rest-of-season",
+   "roster-rules",
+   "protection-types",
+   "incentive-basics"
+  ]
+ },
+ {
+  "day": 29,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "draft-eligibility",
+  "title": "Who Can Be Drafted",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/eligibility/playereligibility/"
+  ],
+  "scope": "Two-step test: player is 19 during the draft year and (non-international) one NBA season has passed since his high school class graduated; then he must meet one of seven criteria (early entry, college graduate, four years since HS, age 22 with a non-NBA contract or as an International Player, etc.). International Player = 3+ years residing outside the U.S., no U.S. college, no U.S. high school completion. A player can be drafted in no more than two drafts.",
+  "prereqs": [],
+  "interactive": "scenario"
+ },
+ {
+  "day": 30,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "draft-rights-tender",
+  "title": "Draft Rights and Required Tender",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/eligibility/draftrules/"
+  ],
+  "scope": "Drafting gives exclusive Draft Rights; the team keeps them only by making a Required Tender by July 15 (1st round) or August 5 (2nd round). No tender: the player becomes a Rookie Free Agent the day after the deadline; withdrawing a tender needs written player consent. First-round draft rights carry a cap hold until signed; a waived 2nd-rounder who signed a tender stays Two-Way-signable by that team for the season.",
+  "prereqs": [
+   "draft-eligibility"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 31,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "draft-and-stash",
+  "title": "Draft-and-Stash",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/eligibility/draftrules/"
+  ],
+  "scope": "A draftee who signs a non-NBA contract covering the next NBA season extends the team's Draft Rights (one year from the earlier of his availability notice or next draft; new tender due August 10), letting the team hold rights without any Team Salary. Also teach the Subsequent Draft rules and that a stashed player can sign his rookie deal February 1-June 30 effective next season.",
+  "prereqs": [
+   "draft-rights-tender"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 32,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "international-buyouts",
+  "title": "FIBA Clearance and Buyouts",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/eligibility/international/",
+   "https://cbaguide.com/contractanatomy/terms/salary/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "NBA teams can't sign players under FIBA contracts; a player coming from a FIBA team needs a Letter of Clearance (FIBA team has 7 days). The NBA team may pay a buyout up to the Excluded IPPA amount ($900,000 for 2026-27) without Team Salary impact; any excess comes out of the player's pay as a signing bonus. A player can't sign a Two-Way or Exhibit 10 for one year after an IPPA agreement.",
+  "prereqs": [
+   "draft-and-stash",
+   "signing-bonuses"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 33,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "rookie-scale-contracts",
+  "title": "First-Round Rookie Scale",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/draftpicks/",
+   "https://cbaguide.com/resources/rookiescale/"
+  ],
+  "scope": "First-rounders sign 4-year Rookie Scale deals: years 1-2 guaranteed (at least 80% protected), team options on years 3-4 due October 31 of the prior season. Pay is 80%-120% of the slot's scale amount (teams usually pay 120%; Knicks paid Dadiet 80%). No signing bonus (except EIPPA) or loans; signing after January 10 is prorated. Both options exercised -> RFA; a declined option -> UFA limited to the declined amount. Don't cite pick-specific dollar figures (scale table not legible on cbaguide).",
+  "prereqs": [
+   "draft-rights-tender",
+   "options-and-etos"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 34,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "lesson",
+  "id": "second-round-and-undrafted",
+  "title": "Second-Rounders and Undrafted",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/draftpicks/",
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "scope": "Second-rounders can sign with the Second Round Pick Exception (2 years + team option year 3, or 3 years + team option year 4, salaries set by cbaguide's tables by length and YOS; team must hold the draft rights; excluded from Team Salary through July 30), or via Minimum/Two-Way like any FA. Undrafted players become Rookie Free Agents with no exception of their own (Exhibit 10, Two-Way, Minimum; Caleb Love's Two-Way). Trade blocks: drafted rookies 30 days after signing; undrafted the later of 3 months or December 15.",
+  "prereqs": [
+   "rookie-scale-contracts",
+   "two-way-contracts"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 35,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "type": "boss",
+  "id": "boss-5",
+  "title": "Boss Battle 5: Draft Night",
+  "covers": [
+   "draft-eligibility",
+   "draft-rights-tender",
+   "draft-and-stash",
+   "international-buyouts",
+   "rookie-scale-contracts",
+   "second-round-and-undrafted",
+   "two-way-contracts",
+   "options-and-etos"
+  ]
+ },
+ {
+  "day": 36,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "full-bird-rights",
+  "title": "Full Bird Rights",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "scope": "Bird rights let a team re-sign its own free agent over the cap if he completed his contract there. Full Bird (Qualifying Veteran FA) needs 3+ seasons: up to the max salary, up to 5 years, 8% raises. Explain why this is the most valuable right in free agency.",
+  "prereqs": [
+   "soft-cap-exception-rules",
+   "raises-and-length"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 37,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "early-bird-rights",
+  "title": "Early Bird Rights",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "Early Bird needs 2 seasons: starting salary up to the greater of 175% of prior salary or 105% of average salary ($15,235,500 in 2026-27), 2-4 years (minimum 2 excluding options), 8% raises.",
+  "prereqs": [
+   "full-bird-rights"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 38,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "non-bird-rights",
+  "title": "Non-Bird Rights",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "scope": "Non-Bird needs 1 season: starting salary up to the greater of 120% of prior salary or the minimum, up to 4 years, 5% raises. Contrast all three Bird levels side by side.",
+  "prereqs": [
+   "early-bird-rights"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 39,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "bird-clock",
+  "title": "The Bird Clock",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "scope": "Bird years accrue only by completing contracts (not Ten-Days) with the team; the clock resets only if the player was waived during his most recent contract; renouncing doesn't reset it. Rights travel with a traded player; a waiver claim keeps Full Bird only if made in the first of the three seasons; a traded one-year deal can drop Full/Early Bird to Non-Bird (hence the automatic no-trade clause, Week 11).",
+  "prereqs": [
+   "non-bird-rights"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 40,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "free-agent-cap-holds",
+  "title": "Free Agent Cap Holds",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "scope": "Cap holds stop teams from using cap space and then re-signing their own players with Bird rights. Formulas: Full Bird 190% of prior salary if below EAPS, 150% if above; Early Bird 130%; Non-Bird 120%; 4th-year rookie scale 300% below/250% above EAPS; RFA = greatest of UFA hold, QO or ROFR amount; Two-Way = 1-YOS minimum; all capped at the max.",
+  "prereqs": [
+   "bird-clock",
+   "yos-and-key-definitions"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 41,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "lesson",
+  "id": "other-holds-and-renouncing",
+  "title": "Pick Holds, Roster Holds, Renouncing",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "scope": "First-round pick hold = 120% of scale, added at selection. Open roster spot holds: if fewer than 12 roster spots are filled, each empty one carries the 0-YOS minimum. Exception holds stop a team from acting as a cap-space team and then using an exception. Renouncing a hold (in writing, from July 1) forfeits Bird rights; RFAs can't be renounced (team relinquishes ROFR instead); teams may 'renounce down'; unrenouncing within two days of an offer-sheet match preserves rights.",
+  "prereqs": [
+   "free-agent-cap-holds"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 42,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "type": "boss",
+  "id": "boss-6",
+  "title": "Boss Battle 6: Keep Your Own",
+  "covers": [
+   "full-bird-rights",
+   "early-bird-rights",
+   "non-bird-rights",
+   "bird-clock",
+   "free-agent-cap-holds",
+   "other-holds-and-renouncing",
+   "raises-and-length",
+   "rookie-scale-contracts"
+  ]
+ },
+ {
+  "day": 43,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "ufa-timing-and-tampering",
+  "title": "UFA Status and the Moratorium",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/ufa/",
+   "https://cbaguide.com/calendar/",
+   "https://cbaguide.com/governance/circumvention/"
+  ],
+  "scope": "A player becomes a UFA July 1 after his final season (or via waivers, relinquished rights, going undrafted). Own team may negotiate after the Finals; all teams from 6:00 PM ET June 30 (scheduling contact from June 29, 6 PM). July Moratorium (July 1 12:01 AM-July 6 noon): negotiation allowed but signings limited to listed types (rookie scale, minimum, Two-Way, QOs, offer sheets, etc.) and no public statements. Tampering penalties: team fines up to $2M, picks (76ers lost two seconds).",
+  "prereqs": [
+   "options-and-etos"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 44,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "ntmle",
+  "title": "Non-Taxpayer MLE",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "NTMLE: up to $15,044,000 (9.12% of cap) in 2026-27, up to 4 seasons, 5% raises, available to teams below the First Apron; arises at the start of the Cap Year and expires at the end of the regular season. Using it hard-caps the team at the First Apron unless the signing fits TMLE terms (then it can be re-treated as TMLE). Players valued above the NTMLE can only be signed via cap space or Bird/sign-and-trade.",
+  "prereqs": [
+   "ufa-timing-and-tampering",
+   "soft-cap-exception-rules"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 45,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "tmle",
+  "title": "Taxpayer MLE",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "TMLE: up to $6,064,000 in 2026-27, max 2 seasons, 5% raises, for teams below the Second Apron; hard-caps at the Second Apron. Using it blocks the BAE, NTMLE, sign-and-trades, certain waived-player signings, Expanded TPEs and some Standard TPEs for the rest of the Cap Year.",
+  "prereqs": [
+   "ntmle"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 46,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "room-mle-and-cap-space",
+  "title": "Cap Space and the Room MLE",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/resources/amounts/",
+   "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "scope": "A team under the cap can sign anyone up to its room. After using space it gets the Room MLE: up to $9,366,000 (5.678% of cap) in 2026-27, max 3 seasons, 5% raises, only if it hasn't used the BAE/NTMLE/TMLE; once used, those are gone. Tie back to cap holds: a team must clear holds (renounce) to create real room.",
+  "prereqs": [
+   "ntmle",
+   "other-holds-and-renouncing"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 47,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "bae-and-minimum-exception",
+  "title": "Bi-Annual and Minimum Exceptions",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "BAE: up to $5,477,000 (3.32% of cap) in 2026-27, max 2 seasons, 5% raises, for teams below the First Apron, not usable two years in a row or after using the Room MLE; hard-caps at the First Apron. Minimum Exception: any team can sign minimum contracts over the cap for up to 2 seasons, no bonuses.",
+  "prereqs": [
+   "tmle",
+   "minimum-salary"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 48,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "lesson",
+  "id": "dpe-and-other-exceptions",
+  "title": "DPE and the Lesser Exceptions",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "scope": "Disabled Player Exception: request July 1-January 15 when a doctor certifies the player is substantially more likely than not out through June 15; worth the lesser of 50% of his salary or the NTMLE; must be used by March 10 on a 1-year signing or a trade/claim of a player with one year left; doesn't prorate. Also: Existing Contracts, Reinstatement (5% raises), and Terminated Rookie Scale (re-sign over cap up to the declined option amount).",
+  "prereqs": [
+   "bae-and-minimum-exception"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 49,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "type": "boss",
+  "id": "boss-7",
+  "title": "Boss Battle 7: Free Agency Frenzy",
+  "covers": [
+   "ufa-timing-and-tampering",
+   "ntmle",
+   "tmle",
+   "room-mle-and-cap-space",
+   "bae-and-minimum-exception",
+   "dpe-and-other-exceptions",
+   "full-bird-rights",
+   "other-holds-and-renouncing"
+  ]
+ },
+ {
+  "day": 50,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "rfa-who-and-process",
+  "title": "Who Is an RFA",
+  "level": "core",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/"
+  ],
+  "scope": "RFA covers first-rounders finishing year 4 of a rookie deal, Two-Way completers, and expiring players with 3 or fewer YOS. Three steps: team makes a Qualifying Offer; player signs the QO, re-signs, or signs an Offer Sheet; prior team decides to match. A first-rounder whose team option was declined becomes a UFA, not an RFA.",
+  "prereqs": [
+   "rookie-scale-contracts",
+   "ufa-timing-and-tampering"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 51,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "qualifying-offers",
+  "title": "Qualifying Offers",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/"
+  ],
+  "scope": "QO due by 5:00 PM June 29; player can accept until October 1 (extendable to March 1); team may withdraw unilaterally until July 13. QO amount comes from the rookie scale plus Starter Criteria table (e.g., starter-criteria picks 10-30 get the 9th pick's QO; non-starter 2nd-rounders/undrafted get the greater of 135% of prior salary or minimum + $200K). Terms: 1 year, fully protected. Cam Thomas signed his QO in 2025 to control his next stop.",
+  "prereqs": [
+   "rfa-who-and-process"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 52,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "max-qo-and-two-way-qo",
+  "title": "Max QO and Two-Way QOs",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/"
+  ],
+  "scope": "The Maximum Qualifying Offer can be made to rookie-scale finishers alongside the regular QO: max salary as Base Compensation, 8% raises, 5 seasons, fully protected, no options/ETOs; it can only be withdrawn if the regular QO is too, and the player can accept either. Two-Way QOs: a 2-year Two-Way player's QO is a minimum deal with the set protection; other Two-Ways get a Two-Way QO with max protection.",
+  "prereqs": [
+   "qualifying-offers",
+   "two-way-contracts"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 53,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "offer-sheets",
+  "title": "Offer Sheets",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/",
+   "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "scope": "Offer sheets must be signed by March 1, run at least 2 seasons (3 if a max QO was made) excluding options, can't be Two-Way, and the offering team must hold room throughout; signing bonus capped at 10%. Only Principal Terms carry over. Withdrawal needs all three parties; deficient sheets get 5 business days to cure. Utah's 2023 Paul Reed sheet used conditional guarantees that fell away after Philly matched.",
+  "prereqs": [
+   "qualifying-offers",
+   "conditional-guarantees"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 54,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "arenas-provision",
+  "title": "The Arenas Provision",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/",
+   "https://cbaguide.com/contractanatomy/terms/salary/"
+  ],
+  "scope": "For RFAs with 1-2 YOS, offer sheets may be back-loaded: Year 1 capped at the NTMLE, Year 2 up to 5% more, Year 3 up to the max he could otherwise earn, Year 4 up to 4.5% more. The offering team needs room only for the four-year average; if matched by an over-cap team, salary counts year by year; an under-cap matching team may elect averaging. Cite cbaguide's worked example labeled as 2025-26.",
+  "prereqs": [
+   "offer-sheets",
+   "ntmle"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 55,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "lesson",
+  "id": "matching-rofr",
+  "title": "Matching and Its Consequences",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/signings/rfa/",
+   "https://cbaguide.com/thresholds/teamsalary/"
+  ],
+  "scope": "Match deadline: 11:59 PM ET July 7 if received during the Moratorium; otherwise 11:59 PM the next day (before noon) or the second day (after noon). Matching may use room, Bird rights or the minimum exception. A matched player can't be traded for a year, never to the offering team (Ayton/Indiana), and can't be used in a sign-and-trade. Unmatched sheets become contracts at the deadline. Unsigned RFAs remain restricted next season; teams can't publicly promise to match.",
+  "prereqs": [
+   "offer-sheets",
+   "full-bird-rights"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 56,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "type": "boss",
+  "id": "boss-8",
+  "title": "Boss Battle 8: Offer Sheet Showdown",
+  "covers": [
+   "rfa-who-and-process",
+   "qualifying-offers",
+   "max-qo-and-two-way-qo",
+   "offer-sheets",
+   "arenas-provision",
+   "matching-rofr",
+   "ntmle",
+   "free-agent-cap-holds"
+  ]
+ },
+ {
+  "day": 57,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "rookie-scale-extensions",
+  "title": "Rookie Scale Extensions",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/extensions/"
+  ],
+  "scope": "Eligible after both team options are exercised; signed during the second option year from 12:01 PM on the last day of the Moratorium to 6:00 PM the day before the regular season (miss it -> RFA; Mathurin/Ivey). Up to 25% of the cap, or 30% if Higher Max Criteria met, and the higher % can be conditional on hitting criteria by year 4. Max 6 seasons including current; minimum 5 if above 25%; 8% raises; can add incentives for the extended term.",
+  "prereqs": [
+   "rookie-scale-contracts",
+   "maximum-salary"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 58,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "veteran-extension-eligibility",
+  "title": "When Veterans Can Extend",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/extensions/"
+  ],
+  "scope": "Eligibility by contract length: 1-2 year deals never; 3-4 year deals from the second anniversary; 5-6 year deals from the third anniversary (a 10%+ renegotiation pushes it to the third). Player must be Full Bird eligible at contract end. One season left: any time in the offseason or regular season; more than one season left: July 6 noon to the day before the regular season. Signings Oct 2-season start are deemed October 1; remaining years count toward length.",
+  "prereqs": [
+   "full-bird-rights",
+   "options-and-etos"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 59,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "veteran-extension-140",
+  "title": "The 140% Rule",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/extensions/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "First extended year can be up to the greater of 140% of last-year Regular Salary or 140% of EAPS ($15,163,000 in 2026-27; cbaguide lists the resulting below-average extension Year-1 max as $21,228,200), capped at the max; incentives up to 140% of last year's (Veteran Extensions can't add new incentive categories). Length 2-5 seasons, 8% raises. Ten-Year Veteran rule: 107.5% of average or last salary if better. Options can be declined only if the extension adds 2+ seasons; unexercised ETOs must be removed.",
+  "prereqs": [
+   "veteran-extension-eligibility"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 60,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "designated-veteran-supermax",
+  "title": "The Supermax",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/extensions/",
+   "https://cbaguide.com/contractanatomy/terms/contractlimitations/"
+  ],
+  "scope": "Designated Veteran Extension: 30-35% of the cap instead of 140%. Requirements: 7 or 8 YOS, 1-2 seasons left, still with drafting team or traded within first 4 seasons, Higher Max Criteria met at signing (no conditional language). Exactly 6 seasons, signed before the regular season, no trade for one year. Doncic lost eligibility via trade; Jaylen Brown qualified in time.",
+  "prereqs": [
+   "veteran-extension-140",
+   "maximum-salary"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 61,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "games-played-requirement",
+  "title": "The 65-Game Rule",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/governance/conduct/"
+  ],
+  "scope": "MVP, DPOY, All-NBA, All-Defensive and MIP require 65 games (or 62 games plus 85% of pre-injury games for a season-ending injury); a game counts at 20+ minutes (up to 2 games at 15+). In-Season Tournament games count. Escape valves: Award Eligibility Grievance (team willfully limited games, clear and convincing evidence) or Extraordinary Circumstances Challenge, not both in one season. Ties to supermax/higher max eligibility.",
+  "prereqs": [
+   "designated-veteran-supermax"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 62,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "lesson",
+  "id": "renegotiations",
+  "title": "Renegotiations",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/renegotiations/"
+  ],
+  "scope": "A renegotiation raises the current season's salary using only cap space; contracts must be 4+ seasons and at least at the third anniversary; banned March 1-June 30. Salary can't be cut, raises capped at 8%, no signing bonus unless paired with an extension; can't reach Higher Max % via renegotiation. Renegotiate-and-Extend lets the first extended year drop up to 40% (Isaac $25M -> $15M; Jaren Jackson Jr. 2025). Renegotiated players can't be traded for six months.",
+  "prereqs": [
+   "veteran-extension-140",
+   "room-mle-and-cap-space"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 63,
+  "week": 9,
+  "unit": "Extensions and Renegotiations",
+  "type": "boss",
+  "id": "boss-9",
+  "title": "Boss Battle 9: Lock It Up",
+  "covers": [
+   "rookie-scale-extensions",
+   "veteran-extension-eligibility",
+   "veteran-extension-140",
+   "designated-veteran-supermax",
+   "games-played-requirement",
+   "renegotiations",
+   "qualifying-offers",
+   "maximum-salary"
+  ]
+ },
+ {
+  "day": 64,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "trade-basics",
+  "title": "Trade Basics",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "scope": "Each team in a two-team deal must send and receive a qualifying asset (contracts, picks protected up to 55, NBA Prospect rights, swaps, $110,000+ cash); 3+ team deals use $1,100,000 cash and picks that actually convey, plus the Touch Rule (each team must touch at least two others). Taking back more players requires an open roster spot first. Receiving team takes the full salary, not prorated; Bird rights usually transfer.",
+  "prereqs": [
+   "bird-clock"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 65,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "draft-pick-trading",
+  "title": "Trading Picks: Stepien and 7 Years",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "scope": "Picks can be traded up to 7 drafts out; teams can't risk having no first-rounder in consecutive years (Stepien Rule), though owning another team's pick satisfies it. Protections are allowed if they still satisfy Stepien; protections can be added to an acquired pick only if held unconditionally. One-time one-year deferral options can't combine with protections. Current-year picks can't be traded after 2 PM on draft day; draft rights count $0 in salary matching.",
+  "prereqs": [
+   "trade-basics"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 66,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "trade-restrictions",
+  "title": "Trade Blackouts and Waiting Periods",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "scope": "No trades July 1-6 or after the deadline (February 11, 2027 for 2026-27) until the regular season ends. Waiting periods after signing: Bird re-signings later of 3 months or January 15; other FAs later of 3 months or December 15; Veteran Extensions/renegotiations 6 months; Designated Veteran and matched RFAs 1 year; drafted rookies and Two-Ways 30 days; waiver claims 30 days; no reacquiring a traded player same season; a player whose contract could end after the season can't be traded until his option is exercised or ETO declined.",
+  "prereqs": [
+   "trade-basics",
+   "ufa-timing-and-tampering"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 67,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "standard-and-room-tpe",
+  "title": "Standard and Room TPEs",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/tpe/"
+  ],
+  "scope": "Over-cap teams need a Traded Player Exception. Standard TPE: one outgoing player, take back 100% + $250K; when non-simultaneous, the leftover can be used for 12 months (over the First Apron it expires at season end). Room TPE: an under-cap team can end up $250K over the cap. Media 'TPE' = leftover Standard TPE money; CBA uses the term for all four types. The $250K cushion disappears for teams landing over the First Apron.",
+  "prereqs": [
+   "trade-basics",
+   "soft-cap-exception-rules"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 68,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "expanded-and-aggregated-tpe",
+  "title": "Expanded and Aggregated TPEs",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/tpe/"
+  ],
+  "scope": "Expanded TPE (teams below First Apron), 2026-27 tiers: outgoing up to $8,846,000 -> 200% + $250K; $8,846,001-$35,384,000 -> 100% + $9,096,000; above $35,384,000 -> 125% + $250K. Aggregated TPE: combine 2+ players, take back 100% + $250K, banned above the Second Apron. Players acquired by exception can't be re-aggregated for 2 months; 'stacking minimum contracts' limit; DPE acquisitions can't anchor a TPE; each team is analyzed separately (Bridges deal split into five).",
+  "prereqs": [
+   "standard-and-room-tpe",
+   "five-thresholds"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 69,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "lesson",
+  "id": "trade-salary-adjustments",
+  "title": "Trade Salary Adjustments",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/tradesalary/"
+  ],
+  "scope": "Trade Salary can differ from cap salary. $0: picks, rights, cash, Two-Ways, and incoming Minimum Exception deals. Outgoing non-guaranteed salary counts only guaranteed money pre-season, prorated to Jan 7, fully Jan 8-season end. Bird sign-and-trade outgoing = greater of prior salary or 50% of new salary. Poison pill: a player traded after a rookie extension but before it starts counts incoming at the extension's average value. Team bonuses re-tested for each side (Dillon Brooks example). Apron Salary is separate (Jovic example).",
+  "prereqs": [
+   "expanded-and-aggregated-tpe",
+   "likely-vs-unlikely"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 70,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "type": "boss",
+  "id": "boss-10",
+  "title": "Boss Battle 10: Trade Machine",
+  "covers": [
+   "trade-basics",
+   "draft-pick-trading",
+   "trade-restrictions",
+   "standard-and-room-tpe",
+   "expanded-and-aggregated-tpe",
+   "trade-salary-adjustments",
+   "full-bird-rights",
+   "renegotiations"
+  ]
+ },
+ {
+  "day": 71,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "trade-bonus",
+  "title": "Trade Kickers",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/tradebonus/",
+   "https://cbaguide.com/contractanatomy/upc/"
+  ],
+  "scope": "Trade bonus (Ex.4): up to 15% of Base Compensation, fixed or percentage, paid once (sign-and-trade bonuses trigger on the later trade). Percentage bonuses apply to Total Base Compensation Owed (guaranteed base left, excluding options; in-season prorated by days of 174). It's allocated like a signing bonus, cut if it pushes salary over the max (Mitchell), counts as incoming Trade Salary for the receiver. Player can waive part during a trade; added/changed only through an extension.",
+  "prereqs": [
+   "signing-bonuses",
+   "trade-salary-adjustments"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 72,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "sign-and-trade",
+  "title": "Sign-and-Trade",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/signandtrade/",
+   "https://cbaguide.com/thresholds/apron/"
+  ],
+  "scope": "Requirements: before the regular season; player finished last season on the sending team; 3-4 seasons excluding options; first season fully guaranteed; not via NTMLE or Room MLE; receiving team has room/TPE for it. 5% raises, capped at 25% of cap even if Higher Max eligible; no Exhibit 6. Receiving team is hard-capped at the First Apron; a TPE created by a sign-and-trade is a Second Apron restriction; acquired player blocked later of 3 months or December 15.",
+  "prereqs": [
+   "full-bird-rights",
+   "standard-and-room-tpe"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 73,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "extend-and-trade",
+  "title": "Extend-and-Trade",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/signandtrade/",
+   "https://cbaguide.com/transactions/extensions/"
+  ],
+  "scope": "An extension conditioned on a trade: first-year salary up to 120% of last Regular Salary or 120% of EAPS, incentives 120%, 5% raises, max 4 seasons including remaining years; not signable from the last regular-season day of the final season through June 30. Six-month rule: a team can't acquire a player and give him a bigger extension within six months (Steven Adams example).",
+  "prereqs": [
+   "veteran-extension-140",
+   "sign-and-trade"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 74,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "cash-and-bonus-payments",
+  "title": "Cash in Trades and Who Pays Bonuses",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/",
+   "https://cbaguide.com/resources/amounts/"
+  ],
+  "scope": "Teams can send and receive up to 5.15% of the cap in cash each year ($8,495,000 for 2026-27), tracked separately, no Team Salary effect; counted when the deal is made. Second Apron teams can't send cash. Receiving team pays signing and performance bonuses (shifting them is cash-in-trade); the sending team pays the trade bonus though the receiver counts it. Options can be conditioned on a trade within 48 hours.",
+  "prereqs": [
+   "trade-bonus"
+  ],
+  "interactive": "match"
+ },
+ {
+  "day": 75,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "no-trade-clauses",
+  "title": "No-Trade Clauses and Trade Demands",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/"
+  ],
+  "scope": "Express no-trade clauses need 8 YOS and 4+ with the signing team. Automatic no-trade applies to one-year deals where a trade would cut Bird rights; waivable and removed by exercising an option. Publicly demanding a trade can bring a fine up to $150,000 and/or suspension. Cam Thomas illustrates QO control vs waiving no-trade.",
+  "prereqs": [
+   "bird-clock",
+   "trade-restrictions"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 76,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "lesson",
+  "id": "trade-mechanics",
+  "title": "Getting a Trade Done",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/trades/traderules/",
+   "https://cbaguide.com/transactions/trades/tpe/"
+  ],
+  "scope": "Trade call: notify the league at least two hours ahead (weekend deals reported by 6 PM ET Friday); health info exchanged; physical contingencies allowed (failed physicals have voided deals). Sending team ends side arrangements except loans and earned pay. Teams analyze each side separately and can split one deal into multiple trades. Team personnel can be traded only for future picks or cash (Doc Rivers 2013).",
+  "prereqs": [
+   "trade-basics",
+   "expanded-and-aggregated-tpe"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 77,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "type": "boss",
+  "id": "boss-11",
+  "title": "Boss Battle 11: Deadline Day",
+  "covers": [
+   "trade-bonus",
+   "sign-and-trade",
+   "extend-and-trade",
+   "cash-and-bonus-payments",
+   "no-trade-clauses",
+   "trade-mechanics",
+   "standard-and-room-tpe",
+   "trade-restrictions"
+  ]
+ },
+ {
+  "day": 78,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "apron-team-salary",
+  "title": "Calculating Apron Salary",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/thresholds/apron/"
+  ],
+  "scope": "Apron Team Salary = Team Salary less applicable cap holds, plus Unlikely Bonuses, plus the 0-1 YOS free-agent bump to the 2-YOS minimum (not for draft picks), plus potential grievance amounts, outstanding QO/ROFR amounts, Required Tenders, and July 1-30 Second Round Exception amounts. First Apron $209,015,000; Second Apron $221,686,000 (2026-27).",
+  "prereqs": [
+   "which-salary-counts",
+   "likely-vs-unlikely"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 79,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "apron-limitations",
+  "title": "The Apron Restriction List",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/thresholds/apron/"
+  ],
+  "scope": "First Apron restrictions (A-F): BAE, NTMLE, acquiring via sign-and-trade, signing a waived player whose salary exceeded the NTMLE during the season, Expanded TPE, certain Standard TPE uses. Second Apron (H-K): Aggregated TPE, sending cash, using a TPE created by a sign-and-trade, signing via TMLE. A transaction is barred if it puts Apron Salary over that apron.",
+  "prereqs": [
+   "apron-team-salary",
+   "expanded-and-aggregated-tpe",
+   "sign-and-trade"
+  ],
+  "interactive": "sort"
+ },
+ {
+  "day": 80,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "hard-caps",
+  "title": "Hard Caps",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/thresholds/apron/",
+   "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "scope": "Using any apron-restricted tool hard-caps the team at that apron for the rest of the Cap Year. Transactions after the regular season must keep the team under the apron in both the current and next Cap Year (options treated as exercised, unexercised ETOs excluded) and hard-cap both years. An NTMLE signing that fits TMLE terms can be re-treated as TMLE so the team can exceed the First Apron.",
+  "prereqs": [
+   "apron-limitations",
+   "ntmle"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 81,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "second-apron-pick-penalties",
+  "title": "Second Apron Pick Penalties",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/thresholds/apron/"
+  ],
+  "scope": "A team over the Second Apron at regular-season end has its first-round pick seven years out frozen (untradeable). If it exceeds the Second Apron in 2 of the next 4 seasons, that pick slides to the end of the first round; otherwise it unfreezes after the third season under the apron. A pick slides or unfreezes, never both.",
+  "prereqs": [
+   "hard-caps",
+   "draft-pick-trading"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 82,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "luxury-tax",
+  "title": "Luxury Tax Math",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/luxurytax/"
+  ],
+  "scope": "Tax Salary is measured at the start of the last regular-season game against the $200,428,000 threshold (121.5% of cap). 2026-27 projected bracket = $6,064,000; non-repeater rates $1.00, $1.25, $3.50, $4.75 then +$0.50 per bracket; repeater (taxpayer in 3 of prior 4 seasons) $3.00, $3.25, $5.50, $6.75 then +$0.50. Use the cbaguide 5-step method and example: non-repeater at $233,000,000 owes $108,457,000. Up to 50% of tax goes to non-tax teams that met the minimum.",
+  "prereqs": [
+   "five-thresholds",
+   "which-salary-counts"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 83,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "lesson",
+  "id": "minimum-team-salary",
+  "title": "The Salary Floor",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/thresholds/minimumsalary/"
+  ],
+  "scope": "Teams must reach 90% of the cap ($148,465,000 in 2026-27) by the start of the regular season or pay the shortfall to the league, get a cap hold for it, and forfeit luxury-tax distributions. If below at season start, that level becomes a new floor they must stay above (restore by the next day); end-of-year shortfalls (e.g., unearned Likely bonuses) are also paid.",
+  "prereqs": [
+   "luxury-tax"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 84,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "type": "boss",
+  "id": "boss-12",
+  "title": "Boss Battle 12: Apron Hell",
+  "covers": [
+   "apron-team-salary",
+   "apron-limitations",
+   "hard-caps",
+   "second-apron-pick-penalties",
+   "luxury-tax",
+   "minimum-team-salary",
+   "sign-and-trade",
+   "five-thresholds"
+  ]
+ },
+ {
+  "day": 85,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "waivers-process",
+  "title": "How Waivers Work",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/waivers/"
+  ],
+  "scope": "Request (irrevocable) -> 48 hours on waivers -> claimed or released to UFA -> if cleared, owed remaining protected comp unless bought out. Claims need an open roster spot, Room, and a league fee; worst record gets priority (prior season's record through November 30); claimer assumes the full contract and can't trade him for 30 days. Waived after March 1 = not playoff-eligible elsewhere. Sending team can't re-sign a traded-then-waived player for a year (or until July 1 after the contract ends).",
+  "prereqs": [
+   "roster-rules",
+   "protection-types"
+  ],
+  "interactive": "order"
+ },
+ {
+  "day": 86,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "dead-salary",
+  "title": "Dead Salary and the Cutdown Date",
+  "level": "advanced",
+  "sources": [
+   "https://cbaguide.com/transactions/waivers/",
+   "https://cbaguide.com/thresholds/teamsalary/",
+   "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "scope": "Protected comp becomes Dead Salary. Non-guaranteed players cut before January 10 leave only a per-day hit (salary / 174 x days on roster; waive by 5 PM two days before the season to avoid even that); from January 10, full base is owed. Team options aren't owed if cut before exercise; ETOs count as guaranteed. Payment of over $500K is automatically spread in equal installments under the Mandatory Stretch (cbaguide example: $14M paid over 7 seasons), separate from the cap treatment.",
+  "prereqs": [
+   "waivers-process",
+   "minimum-salary"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 87,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "stretch-provision",
+  "title": "The Stretch Provision",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/waivers/"
+  ],
+  "scope": "Teams may elect to stretch dead salary over twice the remaining seasons plus one. Waived July 1-August 31: current season is included in the stretch; September 1-June 30: current season stays as is and only future years stretch. Stretch can be elected until September 1 of the last season (delayed stretch); stretched dead money can't exceed 15% of the cap in a season. Bucks' Lillard stretch: $22,516,603 per year through 2029-30.",
+  "prereqs": [
+   "dead-salary"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 88,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "buyouts-and-set-off",
+  "title": "Buyouts and Set-Off",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/transactions/waivers/"
+  ],
+  "scope": "A buyout trades part of the guarantee for release; the reduction is spread pro rata over remaining cap years by each year's share (Rubio example), and can limit the team's set-off right. Set-off: if a waived player signs elsewhere during the original term, the old team recoups 50% of his new earnings above the minimum (0 YOS rookies, 1 YOS vets), spread across the stretch. After a buyout, the team can't re-sign him until the later of one year or July 1 after the contract would have ended.",
+  "prereqs": [
+   "stretch-provision"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 89,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "over-38-rule",
+  "title": "The Over-38 Rule",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/contractanatomy/terms/salary/",
+   "https://cbaguide.com/resources/over38calculator/"
+  ],
+  "scope": "An Over-38 contract is 4+ seasons where the player is 38 on October 1 of at least one season; salary in Over-38 years is reallocated to earlier years in proportion to their salaries (cbaguide's $261M example reallocates $115.2M), and reattributed each July 1 when an Over-38 year is within 2 years. Full Bird players re-signing at 35-36 get relief (no reallocation on 4 years; only year 5 on 5 years). Age tested October 1, with a Moratorium-birthday carve-out.",
+  "prereqs": [
+   "full-bird-rights",
+   "raises-and-length"
+  ],
+  "interactive": "calc"
+ },
+ {
+  "day": 90,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "lesson",
+  "id": "circumvention-and-collusion",
+  "title": "Side Deals, Tampering, Collusion",
+  "level": "expert",
+  "sources": [
+   "https://cbaguide.com/governance/circumvention/",
+   "https://cbaguide.com/governance/anticollusion/",
+   "https://cbaguide.com/calendar/"
+  ],
+  "scope": "No side agreements or promises of future extensions/renegotiations (certified at signing; 1999 Timberwolves voiding; 2015 Clippers $250K fine). Unauthorized-agreement penalties: team up to $7.5M, player up to $350K, first-round picks, voided contracts, and for agents a minimum one-year license suspension imposed by the NBPA after a System Arbitrator finding. Retired-player transaction rules, tampering windows and $2M fines. Anti-collusion: teams can't agree to refuse offers; players prove by clear preponderance and economic injury before the System Arbitrator.",
+  "prereqs": [
+   "ufa-timing-and-tampering",
+   "renegotiations"
+  ],
+  "interactive": "scenario"
+ },
+ {
+  "day": 91,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "type": "boss",
+  "id": "boss-13",
+  "title": "Final Boss: The NBPA Exam Gauntlet",
+  "covers": [
+   "waivers-process",
+   "dead-salary",
+   "stretch-provision",
+   "buyouts-and-set-off",
+   "over-38-rule",
+   "circumvention-and-collusion",
+   "apron-limitations",
+   "designated-veteran-supermax",
+   "arenas-provision",
+   "ntmle",
+   "trade-salary-adjustments",
+   "rookie-scale-contracts"
+  ]
+ }
+]

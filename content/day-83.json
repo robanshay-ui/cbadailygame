@@ -1,0 +1,159 @@
+{
+  "id": "minimum-team-salary",
+  "day": 83,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "The Salary Floor",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/thresholds/minimumsalary/"
+  ],
+  "hook": "Teams below the floor pay the gap anyway, so they may as well pay your client. That's leverage.",
+  "tldr": "Teams must reach $148,465,000 (90% of cap) by opening night or pay the shortfall.",
+  "chunks": [
+    {
+      "h": "The floor",
+      "body": "Teams must reach 90% of the cap in salaries by the start of the regular season. For 2026-27 that's $148,465,000. It's measured from Total Salaries, with a few adjustments."
+    },
+    {
+      "h": "Penalties if short",
+      "body": "A team below the floor at season start pays the league the shortfall. It also adds a cap hold for the gap, and it can't receive luxury tax distributions paid to non-tax teams. Payments are due within 10 days."
+    },
+    {
+      "h": "A new floor in season",
+      "body": "If a team starts below, its salary at that moment becomes its new floor for the year. If it starts above, the floor stays $148,465,000. If it dips below its floor in season, it must get back above by the end of the next day."
+    },
+    {
+      "h": "Year-end check",
+      "body": "At year's end, if current salary plus what was already paid still falls short, the team pays the rest. This can happen when likely bonuses go unearned. In 2024-25, the Pistons dipped below after waiving Paul Reed and signed Javante McCoy to get back over."
+    }
+  ],
+  "analogy": "The floor is like a minimum spend at a restaurant table: skip ordering and you get billed the difference anyway.",
+  "numbers": [
+    [
+      "Minimum Salary Threshold (90% of cap)",
+      "$148,465,000",
+      "2026-27"
+    ],
+    [
+      "Measured",
+      "Start of the regular season",
+      "rule"
+    ],
+    [
+      "Deadline to restore floor in season",
+      "End of the next day",
+      "rule"
+    ],
+    [
+      "League payment due",
+      "Within 10 days",
+      "rule"
+    ]
+  ],
+  "example": "Team A starts 2026-27 at $130,000,000. Shortfall: $148,465,000 - $130,000,000 = $18,465,000. It pays that to the league, adds an $18,465,000 cap hold, and loses tax distributions. Its new floor is $130,000,000. If a $1,000,000 likely bonus goes unearned, salary ends at $129,000,000, and it owes another $1,000,000.",
+  "agentAngle": "Find teams below the floor late in the offseason. Every dollar they spend under the floor is money they'd pay anyway. Pitch a front-loaded or one-year deal for your client that fills the gap at little real cost to them.",
+  "myth": [
+    "A team under the floor just pays a small fine.",
+    "It pays the entire shortfall, gets a cap hold for it, and gives up its share of luxury tax money."
+  ],
+  "keys": [
+    "Floor = 90% of cap, $148,465,000 in 2026-27, measured at the start of the regular season.",
+    "Short teams pay the gap, take a cap hold for it and lose tax distributions.",
+    "Season-start salary becomes the new floor; restore it by the next day; unearned likely bonuses can add a year-end payment."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What's the 2026-27 Minimum Salary Threshold (the salary floor)?",
+      "o": [
+        "$135,000,000",
+        "$148,465,000",
+        "$164,961,000",
+        "$156,713,000"
+      ],
+      "a": 1,
+      "w": "90% of the $164,961,000 cap is $148,465,000."
+    },
+    {
+      "type": "tf",
+      "q": "A team below the floor at season start can still receive luxury tax distributions.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "It's barred from tax distributions paid to non-tax teams."
+    },
+    {
+      "type": "mcq",
+      "q": "A team dips below its floor midseason after a waiver. How long does it have to fix it?",
+      "o": [
+        "Until the trade deadline",
+        "30 days",
+        "Until the end of the next day",
+        "Until season's end"
+      ],
+      "a": 2,
+      "w": "It must get back above by the end of the next day, as the Pistons did by signing Javante McCoy."
+    },
+    {
+      "type": "tf",
+      "q": "Unearned likely bonuses can trigger an extra year-end floor payment.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "If salary plus prior payment ends below the floor, the team pays the rest. Unearned likely bonuses can cause this."
+    },
+    {
+      "type": "mcq",
+      "q": "A team starts the season at $140,000,000. What's its floor for the rest of the year?",
+      "o": [
+        "$148,465,000",
+        "$140,000,000",
+        "$133,000,000",
+        "No floor applies after paying"
+      ],
+      "a": 1,
+      "w": "A team that starts below the floor uses its season-start salary, $140,000,000, as its new floor for the year."
+    }
+  ],
+  "cloze": {
+    "s": "Teams must reach ___% of the salary cap by the start of the regular season.",
+    "a": [
+      "90",
+      "ninety"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Three penalties for missing the floor",
+      "back": "Pay the shortfall, add a cap hold for it, and lose luxury tax distributions."
+    },
+    {
+      "front": "New Minimum Threshold",
+      "back": "A team starting below the floor uses its season-start salary as its floor for the rest of the year."
+    },
+    {
+      "front": "Pistons, 2024-25",
+      "back": "Dipped below after waiving Paul Reed; signed Javante McCoy to get back over by the next day."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "At the start of the 2026-27 regular season, a team's Minimum Team Salary (its adjusted Total Salaries) is $140,000,000. How much must it pay the league, in millions of dollars?",
+    "answer": 8.465,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "$148,465,000 - $140,000,000 = $8,465,000. It also takes an $8,465,000 cap hold and loses tax distributions."
+  },
+  "related": [
+    "luxury-tax",
+    "five-thresholds",
+    "which-salary-counts",
+    "likely-vs-unlikely",
+    "where-the-cap-comes-from"
+  ]
+}

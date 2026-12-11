@@ -1,0 +1,55 @@
+{
+  "id": "expanded-and-aggregated-tpe",
+  "day": 68,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Expanded and Aggregated TPEs",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/trades/tpe/"],
+  "hook": "Whether a team can take on your client's raise in a trade often comes down to which TPE tier it can use.",
+  "tldr": "Expanded TPE lets teams below the First Apron take back more salary; Aggregated TPE combines players at 100% + $250K.",
+  "chunks": [
+    {"h": "Expanded TPE tiers (2026-27)", "body": "Only for teams below the First Apron. It's the only TPE that lets a team take back more salary than it sends. Outgoing up to $8,846,000: take back 200% + $250,000. From $8,846,001 to $35,384,000: 100% + $9,096,000. Above $35,384,000: 125% + $250,000."},
+    {"h": "Aggregated TPE", "body": "Combine two or more outgoing players to take back up to 100% of their total salary plus $250,000. It is banned for a team over the Second Apron. Only the post-trade position matters, so a trade that drops the team under the Second Apron can still aggregate."},
+    {"h": "Aggregation limits", "body": "A player acquired with an exception can't be aggregated for two months, unless he arrived before December 17 and is traded at or the day before the deadline. Outside December 15 to the deadline, a team aggregating three or more contracts for fewer players back can include only one minimum player. DPE acquisitions can't anchor a TPE."},
+    {"h": "Each team stands alone", "body": "Each team's side is checked on its own. One deal can be split into several trades if each one passes. In the Mikal Bridges deal, the Knicks aggregated outgoing salary. The Nets ran five separate trades, creating several Standard TPEs."}
+  ],
+  "analogy": "The Expanded TPE is a sliding-scale loan: small borrowers can double up, mid-size get a flat bonus, big borrowers get 25% more.",
+  "numbers": [
+    ["Expanded tier 1: outgoing up to $8,846,000", "200% + $250,000", "2026-27"],
+    ["Expanded tier 2: $8,846,001-$35,384,000", "100% + $9,096,000", "2026-27"],
+    ["Expanded tier 3: above $35,384,000", "125% + $250,000", "2026-27"],
+    ["Aggregated TPE limit", "100% + $250,000", "rule"],
+    ["Re-aggregation wait after exception acquisition", "2 months", "rule"]
+  ],
+  "example": "A team below the First Apron sends out $6,000,000: tier 1, so up to $6,000,000 x 2 + $250,000 = $12,250,000 back. Sending $20,000,000 instead: tier 2, so up to $20,000,000 + $9,096,000 = $29,096,000. A Second Apron team sending $9.3M + $10.1M = $19.4M can't aggregate for one $17M player if it stays over the Second Apron.",
+  "agentAngle": "If your client earns more than what a team can send out, ask where the team sits versus the aprons. Below the First Apron, the Expanded TPE can bridge the gap. Over the Second Apron, the team can't combine contracts, which shrinks your list of real suitors.",
+  "myth": ["Any over-cap team can take back more salary than it sends out in a trade.", "Only teams below the First Apron can, using the Expanded TPE. Above it, incoming salary is capped at 100% plus $250K at most."],
+  "keys": [
+    "Expanded TPE (below First Apron): tiers of 200%+$250K, 100%+$9,096,000, or 125%+$250K.",
+    "Aggregated TPE: 2+ players out, 100%+$250K back; banned if the team stays over the Second Apron.",
+    "Players acquired by exception can't be re-aggregated for two months; each team's side is analyzed alone."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A team below the First Apron sends out $30,000,000 in salary. What's the most it can take back with the Expanded TPE?", "o": ["$30,250,000", "$37,750,000", "$39,096,000", "$60,250,000"], "a": 2, "w": "$30,000,000 is in tier 2, so 100% + $9,096,000 = $39,096,000."},
+    {"type": "tf", "q": "A team over the Second Apron can aggregate two contracts if the incoming player earns less than their combined salaries.", "o": ["True", "False"], "a": 1, "w": "Second Apron teams can't aggregate, even to take back less, unless the trade drops them under the Second Apron."},
+    {"type": "mcq", "q": "Which TPE is the only one that allows taking back more salary than you send?", "o": ["Standard", "Aggregated", "Room", "Expanded"], "a": 3, "w": "The Expanded TPE is the only one allowing more incoming than outgoing Trade Salary, and only below the First Apron."},
+    {"type": "tf", "q": "A player acquired with a Standard TPE on December 15 can be aggregated in a trade the day before the deadline.", "o": ["True", "False"], "a": 0, "w": "Players acquired before December 17 escape the two-month rule at or the day before the deadline. Dennis Schröder (Dec 15, 2024) is cbaguide's example."},
+    {"type": "mcq", "q": "In the Mikal Bridges trade, how did the Nets handle their side?", "o": ["One Aggregated TPE", "Five separate trades", "A Room TPE", "A sign-and-trade"], "a": 1, "w": "The Nets ran five separate trades through different exceptions, creating several Standard TPEs for later."}
+  ],
+  "cloze": {"s": "The Aggregated TPE is banned for teams that stay over the ___ Apron.", "a": ["Second", "2nd"]},
+  "flash": [
+    {"front": "Expanded TPE tier 2 (2026-27)", "back": "Outgoing $8,846,001-$35,384,000: take back up to 100% + $9,096,000."},
+    {"front": "Aggregated TPE", "back": "Two or more players out; take back 100% + $250K; banned over the Second Apron."},
+    {"front": "Stacking minimum contracts", "back": "Outside Dec 15-deadline, aggregating 3+ contracts for fewer players back allows only one minimum player."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A team below the First Apron sends out two players earning $7,000,000 and $8,000,000 using the Expanded TPE (2026-27 tiers). What's the most Incoming Trade Salary it can take back, in millions of dollars?",
+    "answer": 24.096,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "Outgoing = $7,000,000 + $8,000,000 = $15,000,000, which is tier 2. Limit = $15,000,000 + $9,096,000 = $24,096,000."
+  },
+  "related": ["standard-and-room-tpe", "trade-salary-adjustments", "apron-limitations", "hard-caps", "trade-mechanics", "five-thresholds"]
+}

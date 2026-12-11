@@ -1,0 +1,59 @@
+{
+  "id": "free-agent-cap-holds",
+  "day": 40,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "Free Agent Cap Holds",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Your client's cap hold decides whether his team has room to chase others, and whether it keeps him.",
+  "tldr": "Cap holds are placeholder salary for a team's own free agents, set by Bird level and prior salary.",
+  "chunks": [
+    {"h": "Why holds exist", "body": "Without holds, a team could spend its cap space on outside free agents, then re-sign its own players over the cap with Bird rights. A hold adds placeholder Team Salary for each of its free agents, so it can't do both."},
+    {"h": "UFA formulas", "body": "Based on Prior Salary (last season's salary, signing bonus allocation and earned incentives). Full Bird: 190% if below the average player salary (EAPS), 150% if above. Early Bird: 130%. Non-Bird: 120%."},
+    {"h": "Special cases", "body": "Coming off rookie scale year 4: 300% below EAPS, 250% above. RFA: the greatest of his UFA hold, his qualifying offer, or the matching amount. Two-Way: the 1-YOS minimum. Minimum deal: the new minimum, never above the 2-YOS minimum."},
+    {"h": "The limits", "body": "A hold can never exceed the player's max salary or fall below his minimum. If a formula breaks either limit, the hold is set at that limit."}
+  ],
+  "analogy": "A cap hold is a 'reserved' sign on a seat: the team can't sell that seat to someone else while it's saving it for its own player.",
+  "numbers": [
+    ["EAPS (the 190%/150% dividing line)", "$15,163,000", "2026-27"],
+    ["Full Bird hold", "190% below EAPS / 150% above", "rule"],
+    ["Early Bird / Non-Bird hold", "130% / 120%", "rule"],
+    ["Rookie scale year-4 hold", "300% below EAPS / 250% above", "rule"],
+    ["Two-Way hold (1-YOS minimum)", "$2,185,116", "2026-27"]
+  ],
+  "example": "Your client is coming off his rookie scale deal at $5,000,000 in 2026-27. That's below EAPS ($15,163,000), so his hold is 300% x $5,000,000 = $15,000,000. A teammate with Full Bird earned $20,000,000, above EAPS: 150% x $20,000,000 = $30,000,000. That's $45,000,000 of Team Salary before either signs.",
+  "agentAngle": "A big hold on your client makes a team want to sign him fast, or renounce him, to free space. A small hold lets the team chase others first and circle back with Bird rights. Know his hold to predict the team's order of operations.",
+  "myth": ["A free agent's cap hold equals his old salary.", "Most UFA holds are a multiple of Prior Salary, from 120% (Non-Bird) up to 300% (rookie scale year 4), kept between his minimum and max."],
+  "keys": [
+    "Holds stop teams from using cap space first and Bird rights second.",
+    "Full Bird 190% below EAPS / 150% above; Early Bird 130%; Non-Bird 120%; rookie year 4 300%/250%.",
+    "RFA = greatest of UFA hold, QO or matching amount; Two-Way = 1-YOS minimum; all holds stay between his minimum and max."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "Full Bird free agent, Prior Salary $10,000,000 (below EAPS). What's his hold?", "o": ["$15,000,000", "$13,000,000", "$19,000,000", "$12,000,000"], "a": 2, "w": "Below EAPS, Full Bird holds are 190%. 1.9 x $10M = $19M."},
+    {"type": "tf", "q": "A cap hold can exceed the player's maximum salary.", "o": ["True", "False"], "a": 1, "w": "Holds can never go above the player's max salary or below his minimum."},
+    {"type": "mcq", "q": "Early Bird free agent, Prior Salary $8,000,000. What's his hold?", "o": ["$9,600,000", "$10,400,000", "$12,000,000", "$15,200,000"], "a": 1, "w": "Early Bird holds are 130%. 1.3 x $8M = $10.4M."},
+    {"type": "mcq", "q": "What is an RFA's cap hold?", "o": ["Greatest of his UFA hold, qualifying offer, or matching amount", "His qualifying offer only", "120% of prior salary", "Zero"], "a": 0, "w": "An RFA's hold is the greatest of the applicable UFA hold, the qualifying offer, and the matching (ROFR) amount."},
+    {"type": "tf", "q": "A player finishing his Two-Way carries a hold equal to the 1-YOS minimum.", "o": ["True", "False"], "a": 0, "w": "Two-Way holds equal the minimum salary for a player with 1 YOS."}
+  ],
+  "cloze": {"s": "A Full Bird free agent whose Prior Salary is above EAPS carries a hold of ___% of Prior Salary.", "a": ["150"]},
+  "flash": [
+    {"front": "Prior Salary (for holds)", "back": "Last season's regular salary plus signing bonus allocation plus incentives actually earned."},
+    {"front": "Rookie scale year-4 hold", "back": "300% of Prior Salary if below EAPS, 250% if above."},
+    {"front": "Hold limits", "back": "Never above the player's max salary, never below his minimum."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27 (EAPS $15,163,000). Your client is a Full Bird free agent with Prior Salary of $12,000,000. What is his cap hold?",
+    "answer": 22800000,
+    "tolerance": 0,
+    "unit": "$",
+    "w": "$12,000,000 is below EAPS, so the hold is 190%. 1.9 x $12,000,000 = $22,800,000. That's under his max, so no adjustment."
+  },
+  "related": ["other-holds-and-renouncing", "full-bird-rights", "early-bird-rights", "non-bird-rights", "yos-and-key-definitions", "qualifying-offers"]
+}

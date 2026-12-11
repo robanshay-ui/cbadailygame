@@ -1,0 +1,107 @@
+{
+  "id": "yos-and-key-definitions",
+  "day": 4,
+  "week": 1,
+  "unit": "Refresh: The Cap System's Foundations",
+  "title": "YOS, EAPS and Key Terms",
+  "level": "refresh",
+  "sources": [
+    "https://cbaguide.com/definitions/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Your client's Years of Service set his minimum and max salary. EAPS drives several exception and extension figures. Get these wrong and every number is wrong.",
+  "tldr": "One YOS per season on an Active/Inactive List for 1+ Regular Season days. EAPS = 104.5% of last year's average salary.",
+  "chunks": [
+    {
+      "h": "Earning a Year of Service",
+      "body": "A player earns one YOS for each year he's on an NBA Active or Inactive List for at least one day of the Regular Season. The credit is added on July 1 of the next Salary Cap Year."
+    },
+    {
+      "h": "When there's no credit",
+      "body": "No YOS if the player withholds services for 30+ days during the Season. None if he's an RFA whose QO was extended to March 1 and he doesn't sign by then. None if the Commissioner disapproved his contract."
+    },
+    {
+      "h": "Average salary and EAPS",
+      "body": "Average Player Salary = Total Salaries divided by 396. Why 396? 30 teams x 13.2. EAPS, the Estimated Average Player Salary, is 104.5% of the prior year's Average Player Salary. For 2026-27, EAPS is $15,163,000."
+    },
+    {
+      "h": "Room and Season",
+      "body": "'Room' means how far Team Salary is below the Cap, or the Exceptions a team can use (DPE, BAE, NTMLE, TMLE, Room MLE, TPE). A 'Season' runs from the first day of training camp to the last game of the NBA Finals."
+    }
+  ],
+  "analogy": "YOS works like a loyalty card. One stamp per season if you show up even once, but it's only stamped on July 1.",
+  "numbers": [
+    ["EAPS", "$15,163,000", "2026-27"],
+    ["Divisor for Average Player Salary", "396 (30 x 13.2)", "rule"],
+    ["EAPS formula", "104.5% of prior year's average", "rule"]
+  ],
+  "example": "Work EAPS backward. EAPS for 2026-27 is $15,163,000, which is 104.5% of the prior year's average. So that average was about $15,163,000 / 1.045 = $14,510,048. Now a YOS case: a rookie is on the Inactive List for one Regular Season day in 2026-27. He gets 1 YOS, added July 1, 2027, not right away.",
+  "agentAngle": "Track your client's YOS before every negotiation. It decides his minimum salary and his max tier. A holdout of 30+ days can cost him a YOS and push his next tier back a year.",
+  "myth": [
+    "A player must play a minimum number of games to earn a Year of Service.",
+    "One day on the Active or Inactive List during the Regular Season is enough."
+  ],
+  "keys": [
+    "1 YOS = 1+ Regular Season days on the Active or Inactive List; credited July 1 next Cap Year.",
+    "No credit for a 30+ day holdout, an unsigned RFA past March 1, or a disapproved contract.",
+    "Average salary = Total Salaries / 396; EAPS = 104.5% of last year's average."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "When is a Year of Service added to a player's total?",
+      "o": ["Immediately after his first game", "At the end of the Regular Season", "On July 1 of the following Salary Cap Year", "At the trade deadline"],
+      "a": 2,
+      "w": "A credited YOS is added on July 1 of the following Salary Cap Year."
+    },
+    {
+      "type": "tf",
+      "q": "A player who withholds services for 30+ days during the Season does not get a YOS for that year.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Withholding services for 30+ days is one of the three no-credit cases."
+    },
+    {
+      "type": "mcq",
+      "q": "Why is Total Salaries divided by 396?",
+      "o": ["396 is the number of roster spots on 30 teams of 15", "30 teams x 13.2", "It's 1.045 x 379", "It's the number of Regular Season games x 30 / 2"],
+      "a": 1,
+      "w": "The CBA uses 30 teams times 13.2 players = 396."
+    },
+    {
+      "type": "mcq",
+      "q": "What is EAPS for 2026-27?",
+      "o": ["$14,510,000", "$15,235,500", "$21,228,200", "$15,163,000"],
+      "a": 3,
+      "w": "EAPS is $15,163,000. $15,235,500 is the Early Bird amount; $21,228,200 is 140% of EAPS."
+    },
+    {
+      "type": "tf",
+      "q": "Under the CBA definition, a 'Season' ends with the last Regular Season game.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "A Season runs from the first day of training camp through the last game of the NBA Finals."
+    }
+  ],
+  "cloze": {
+    "s": "EAPS equals ___% of the prior year's Average Player Salary.",
+    "a": ["104.5", "104.5%"]
+  },
+  "flash": [
+    {"front": "Years of Service (YOS)", "back": "One per year on an Active/Inactive List for 1+ Regular Season days; credited next July 1."},
+    {"front": "EAPS", "back": "Estimated Average Player Salary: 104.5% of prior year's average. $15,163,000 in 2026-27."},
+    {"front": "Room", "back": "How far Team Salary is under the Cap, or the Exceptions a team is entitled to use."}
+  ],
+  "interactive": {
+    "kind": "match",
+    "prompt": "Match each term to its definition.",
+    "pairs": [
+      ["Year of Service", "1+ Regular Season days on an Active or Inactive List"],
+      ["Average Player Salary", "Total Salaries divided by 396"],
+      ["EAPS", "104.5% of prior year's Average Player Salary"],
+      ["Season", "First day of training camp to last game of the Finals"],
+      ["Room", "Space under the Cap, or Exceptions the team can use"]
+    ]
+  },
+  "related": ["minimum-salary", "maximum-salary", "compensation-types", "veteran-extension-140", "qualifying-offers"]
+}

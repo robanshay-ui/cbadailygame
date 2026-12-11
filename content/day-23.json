@@ -1,0 +1,55 @@
+{
+  "id": "two-way-conversion",
+  "day": 23,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Converting a Two-Way",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/",
+    "https://cbaguide.com/eligibility/rosters/"
+  ],
+  "hook": "A conversion is the moment your Two-Way client gets a real NBA deal. Know which path pays more.",
+  "tldr": "Teams can convert a Two-Way at the minimum, or sign a new, richer Standard deal using room.",
+  "chunks": [
+    {"h": "Path 1: The conversion option", "body": "Every Two-Way includes a Two-Way Conversion Option. The team can use it after July 1 and before the start of its last regular-season game. The term stays the same. Your client gets his applicable minimum salary. The team doesn't need his agreement."},
+    {"h": "Path 2: A new Standard deal", "body": "Team and player can instead negotiate a brand-new Standard contract. It can be longer and pay more than the minimum, if the team has room or an exception to fund it. The Two-Way becomes void. The new deal can't include an Exhibit 10."},
+    {"h": "Playoffs", "body": "Two-Way players are playoff-ineligible. The fix: sign a Standard contract before the regular season ends. That timing matters for any contender wanting your client in the postseason."}
+  ],
+  "analogy": "Conversion is getting promoted at your current salary band. A new deal is renegotiating your offer letter with a raise and a longer term.",
+  "numbers": [
+    ["Conversion window opens", "After July 1", "rule"],
+    ["Conversion window closes", "Before team's last regular-season game", "rule"],
+    ["Conversion pay", "Player's applicable minimum", "rule"]
+  ],
+  "example": "In 2024-25, OKC had Ajay Mitchell on a 1-year Two-Way. They could have converted him at the minimum for the rest of the season. Instead, OKC and Mitchell agreed to a new 2-year deal above the minimum, funded with OKC's Room Mid-Level Exception. The Two-Way was voided and Mitchell gained a second contract year.",
+  "agentAngle": "The conversion is the team's call, at the minimum. Your job is to push for Path 2: a new deal with more years or money. Ask whether the team has an exception or room left. A contender also has to act before the season ends to use your client in the playoffs.",
+  "myth": ["A team needs the player's agreement to convert his Two-Way.", "The conversion option is unilateral. The team can exercise it without the player's agreement."],
+  "keys": [
+    "The Conversion Option runs after July 1 and before the team's last regular-season game; it keeps the term and pays the minimum.",
+    "A new Standard deal needs agreement plus room or an exception, voids the Two-Way, and can't include an Exhibit 10.",
+    "Two-Way players are playoff-ineligible unless they sign a Standard contract before the regular season ends."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When a team uses the Two-Way Conversion Option, what does the player earn?", "o": ["His applicable minimum salary", "The Two-Way salary", "The NTMLE amount", "Whatever is negotiated"], "a": 0, "w": "Conversion keeps the same term and pays the player's applicable minimum salary."},
+    {"type": "tf", "q": "The team must get the player's consent to convert his Two-Way.", "o": ["True", "False"], "a": 1, "w": "The conversion option is unilateral. The team can exercise it without the player's agreement."},
+    {"type": "mcq", "q": "What did OKC use to sign Ajay Mitchell to a new deal above the minimum?", "o": ["Bi-Annual Exception", "Minimum Exception", "Room Mid-Level Exception", "Full Bird rights"], "a": 2, "w": "OKC used its Room Mid-Level Exception to fund Mitchell's new 2-year deal."},
+    {"type": "tf", "q": "A new Standard contract that replaces a Two-Way can include an Exhibit 10.", "o": ["True", "False"], "a": 1, "w": "The new Standard contract can't include an Exhibit 10."},
+    {"type": "mcq", "q": "A contender wants its Two-Way player for the playoffs. What must happen?", "o": ["Nothing, Two-Ways are playoff-eligible", "Sign him to a Standard contract before the regular season ends", "Convert him before March 4", "Waive and re-sign him in the playoffs"], "a": 1, "w": "Two-Way players are playoff-ineligible unless they sign a Standard contract before the regular season ends."}
+  ],
+  "cloze": {"s": "When a Two-Way is converted, the term stays the same and the player is paid his applicable ___ salary.", "a": ["minimum"]},
+  "flash": [
+    {"front": "Conversion window", "back": "After July 1 and before the start of the team's last regular-season game."},
+    {"front": "Conversion vs. new deal", "back": "Conversion: team's choice, minimum pay, same term. New deal: needs agreement and room or an exception, can pay more and run longer."},
+    {"front": "Two-Way playoff rule", "back": "Ineligible unless he signs a Standard contract before the regular season ends."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client is on a 1-year Two-Way. In February his team says it wants him on a Standard deal. The team has part of its Room Mid-Level Exception left. The GM offers to 'just convert him.' Your client wants security beyond this season.",
+    "q": "What's the best move for your client?",
+    "o": ["Accept the conversion; it automatically adds a second year", "Push for a new Standard deal using the Room MLE, with an extra year and pay above the minimum", "Ask for an Exhibit 10 in the converted deal", "Wait until after the season to sign anything"],
+    "a": 1,
+    "w": "Conversion keeps the 1-year term at the minimum. A new deal funded by room or an exception can add years and money, as OKC did with Ajay Mitchell. Waiting would also cost playoff eligibility."
+  },
+  "related": ["two-way-contracts", "exhibit-10", "roster-rules", "room-mle-and-cap-space"]
+}

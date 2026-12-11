@@ -1,0 +1,64 @@
+{
+  "id": "ntmle",
+  "day": 44,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "Non-Taxpayer MLE",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/thresholds/apron/",
+    "https://cbaguide.com/transactions/signings/ufa/"
+  ],
+  "hook": "The NTMLE is the biggest check most over-the-cap teams can write to an outside free agent. Know its ceiling before you name a number.",
+  "tldr": "Teams under the First Apron can pay up to $15,044,000 for up to 4 years, then get hard-capped.",
+  "chunks": [
+    {"h": "The numbers", "body": "In 2026-27 the NTMLE is up to $15,044,000. Salary plus Unlikely Bonuses can't pass 9.12% of the cap. Deals run up to 4 seasons with raises or cuts of up to 5%. It can be split across several players. The name is old. It has nothing to do with paying tax."},
+    {"h": "Who gets it, and when", "body": "Only teams whose Apron Salary is below the First Apron. The team must not have used the Room MLE. It arises on the first day of the Cap Year and expires on the last day of the regular season. It can be used to sign, trade for, claim, or match an offer sheet."},
+    {"h": "The hard cap catch", "body": "Use it and the team is hard-capped at the First Apron for the year. One escape: if the signing fits TMLE terms (amount and length), the team can go over the First Apron. The signing is then treated as a TMLE deal instead."},
+    {"h": "Room beats exception", "body": "If a team's cap room is bigger than the exception, it must use room instead. A player valued above the NTMLE can only go to a team with enough cap space, or back to his prior team via Bird Rights or a sign-and-trade."}
+  ],
+  "analogy": "Like a company card with a fixed limit: handy when the main account is empty, but swiping it locks you into a spending ceiling for the year.",
+  "numbers": [
+    ["NTMLE max Year 1", "$15,044,000", "2026-27"],
+    ["Share of cap", "9.12%", "rule"],
+    ["Max length / raises", "4 seasons / 5%", "rule"],
+    ["Hard cap after use", "First Apron: $209,015,000", "2026-27"]
+  ],
+  "example": "A team offers your client the full NTMLE for 4 years. Raises are capped at 5% of Year 1, a fixed $752,200 a year. Years: $15,044,000, $15,796,200, $16,548,400, $17,300,600. Total: $64,689,200. After signing, the team can't go above $209,015,000 in Apron Salary all season.",
+  "agentAngle": "If your client is worth more than $15,044,000, only cap-space teams or his own team can top it. Use that to target suitors. If a team wants him on a 2-year deal under $6,064,000, remind them it can be re-treated as a TMLE, keeping their apron flexibility.",
+  "myth": ["The Non-Taxpayer MLE is for teams that don't pay luxury tax.", "Eligibility is about the First Apron, not the tax line. The name is a holdover from old rules."],
+  "keys": [
+    "Up to $15,044,000 (9.12% of cap) in 2026-27, 4 years max, 5% raises.",
+    "Only for teams below the First Apron; using it hard-caps them there.",
+    "A signing that fits TMLE terms can be re-treated as TMLE."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What is the longest NTMLE contract allowed?", "o": ["2 seasons", "3 seasons", "4 seasons", "5 seasons"], "a": 2, "w": "The NTMLE allows up to 4 seasons. The TMLE and BAE cap at 2; the Room MLE at 3."},
+    {"type": "tf", "q": "A team with $20M in cap room can choose to use its $15,044,000 NTMLE instead of its room.", "o": ["True", "False"], "a": 1, "w": "If cap room is larger than the exception, the team must use cap room."},
+    {"type": "mcq", "q": "After using the NTMLE, a team is hard-capped at:", "o": ["The Salary Cap", "The Luxury Tax", "The Second Apron", "The First Apron"], "a": 3, "w": "Using the NTMLE hard-caps the team at the First Apron, unless the deal fits TMLE terms."},
+    {"type": "tf", "q": "The NTMLE can be used to match an offer sheet.", "o": ["True", "False"], "a": 0, "w": "cbaguide lists signing, trade, waiver claim, and matching an offer sheet as uses."},
+    {"type": "mcq", "q": "When does the NTMLE expire?", "o": ["January 10", "The trade deadline", "The last day of the regular season", "June 30"], "a": 2, "w": "It arises on the first day of the Cap Year and expires on the last day of the regular season."}
+  ],
+  "cloze": {"s": "The NTMLE is capped at ___% of the salary cap.", "a": ["9.12"]},
+  "flash": [
+    {"front": "NTMLE 2026-27", "back": "Up to $15,044,000, 4 years, 5% raises, teams below First Apron."},
+    {"front": "NTMLE hard cap", "back": "First Apron, unless the signing fits TMLE terms and is re-treated as TMLE."},
+    {"front": "Player worth more than the NTMLE?", "back": "Only a cap-space team, or his prior team via Bird Rights or sign-and-trade, can pay him."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "A team below the First Apron signs your client with its NTMLE: 2 years, $5,000,000 in Year 1, 5% raise. In February the team wants a trade that would push its Apron Salary above the First Apron, but stay below the Second Apron.",
+    "q": "Can the team make the trade?",
+    "o": [
+      "No. Any NTMLE use hard-caps the team at the First Apron.",
+      "Yes. The deal fits TMLE terms, so it can be treated as a TMLE signing, which hard-caps at the Second Apron instead.",
+      "Yes. Hard caps end at the trade deadline.",
+      "No. Teams can never exceed the First Apron during the season."
+    ],
+    "a": 1,
+    "w": "Two years and under $6,064,000 fits TMLE terms. cbaguide says such NTMLE signings can be treated as TMLE, letting the team exceed the First Apron (TMLE hard cap is the Second Apron)."
+  },
+  "related": ["soft-cap-exception-rules", "tmle", "room-mle-and-cap-space", "hard-caps", "arenas-provision", "full-bird-rights"]
+}

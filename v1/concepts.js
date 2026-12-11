@@ -152,7 +152,7 @@ window.CBA = {
 },
 {
  id:"early-bird", t:"Early Bird rights", cat:"Re-signing", zone:"all",
- plain:"After two seasons, a team has Early Bird rights. It can re-sign the player over the cap for the greater of 175% of his previous salary or 105% of the league's average salary. The contract must be two to four years long.",
+ plain:"After two seasons, a team has Early Bird rights. It can re-sign the player over the cap for the greater of 175% of his previous salary or 105% of the league's average salary. The contract must be two to four years long, and the second year can't be an option.",
  analogy:"The junior version of the loyalty card: a smaller spending boost, but still over the limit.",
  nums:[["Seasons needed","2"],["Starting salary limit","Greater of 175% of prior salary or 105% of average salary"],["Length","2–4 years"]],
  agent:"Players on two-year deals often hit free agency with Early Bird rights. If your client is underpaid, the 175% cap can stop his team from matching a big outside offer.",
@@ -376,10 +376,10 @@ window.CBA = {
 },
 {
  id:"rfa-qo", t:"Restricted free agency and the qualifying offer", cat:"Free agency", zone:"all",
- plain:"When a first-round pick's rookie deal ends (or certain early-career veterans' deals end), his team can make him a restricted free agent by extending a qualifying offer, a one-year offer at a set amount. Other teams can sign him to an offer sheet, and his team gets a short window to match it. If he accepts the qualifying offer, he plays one year and becomes an unrestricted free agent.",
+ plain:"When a first-round pick's rookie deal ends (or certain early-career veterans' deals end), his team can make him a restricted free agent by extending a qualifying offer, a one-year offer at a set amount. Other teams can sign him to an offer sheet (at least two seasons), and his team has two days to match it. If he accepts the qualifying offer, he plays one year and becomes an unrestricted free agent.",
  analogy:"His current team holds the right of first refusal.",
- nums:[["Qualifying offer","Set amount, based on draft slot and playing-time criteria"]],
- agent:"Accepting the qualifying offer is the bet-on-yourself move: less money now, unrestricted next summer. Offer sheets only work if the other team has room or an exception and can wait out the matching window.",
+ nums:[["Qualifying offer","Set amount, based on draft slot and playing-time criteria"],["Matching window","2 days"]],
+ agent:"Accepting the qualifying offer is the bet-on-yourself move: less money now, unrestricted next summer. Offer sheets only work if the other team has room or an exception and can wait out the two-day matching window.",
  ex:"A fourth-year forward gets a qualifying offer. A cap-space team signs him to a four-year offer sheet. His team matches within the window.",
  myth:["Restricted free agents can't talk to other teams.","They can sign offer sheets. The original team can only match."],
  keys:["Qualifying offer makes the player restricted","Other teams sign offer sheets; original team can match","Accepting the QO leads to unrestricted free agency next year"],
@@ -456,7 +456,7 @@ window.CBA = {
 },
 {
  id:"sign-and-trade", t:"Sign-and-trade", cat:"Trades", zone:"a1",
- plain:"A free agent re-signs with his old team and is immediately traded to a new one. The contract must be three to four years, and the receiving team is hard-capped at the first apron. It lets a player join a team that has no cap room for him.",
+ plain:"A free agent re-signs with his old team and is immediately traded to a new one. The contract must be three to four years (only the first year has to be fully guaranteed), it has to happen before the regular season starts, and the receiving team is hard-capped at the first apron. It lets a player join a team that has no cap room for him.",
  analogy:"Using the old team's door to get into the new team's building.",
  nums:[["Length","3–4 years"],["Receiving team","Hard-capped at first apron"]],
  agent:"A sign-and-trade gets your client to his preferred team when it has no room. The old team usually wants assets for it, so it takes negotiating on all three sides.",
@@ -520,9 +520,9 @@ window.CBA = {
 },
 {
  id:"agent-rules", t:"Agent fees and NBPA certification", cat:"Agent's desk", zone:"all",
- plain:"NBA agents must be certified by the NBPA, which includes passing its written exam and meeting its application requirements. The NBPA caps an agent's fee on playing contracts at 4%. Marketing and endorsement fees aren't covered by that cap and are often higher.",
+ plain:"NBA agents must be certified by the NBPA, which includes passing its written exam and meeting its application requirements. The NBPA caps an agent's fee on playing contracts at 4% of the compensation negotiated, and at 2% when the player signs for the minimum. Marketing and endorsement fees aren't covered by that cap and are often higher.",
  analogy:"A license to practice, with a fee cap on the core job.",
- nums:[["Fee cap on NBA contracts","4%"]],
+ nums:[["Fee cap on NBA contracts","4%"],["Fee cap on minimum deals","2%"]],
  agent:"Many agents charge under 4% to compete. Your margin often comes from marketing and NIL, so build both sides of the business.",
  ex:"On a 4-year, $100M deal, a 4% fee is $4M. Many agents negotiate lower to win clients.",
  myth:["Agents can charge whatever they want on NBA contracts.","The NBPA caps it at 4%."],

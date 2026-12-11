@@ -1,0 +1,106 @@
+{
+  "id": "minimum-salary",
+  "day": 10,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "Minimum Salary Contracts",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/contractlimitations/",
+    "https://cbaguide.com/resources/amounts/",
+    "https://cbaguide.com/"
+  ],
+  "hook": "For a veteran on a minimum, the 1-year subsidy makes him cheaper for the team than his paycheck. That can be your selling point.",
+  "tldr": "Minimums rise with YOS. On a 1-year minimum, the team's books carry only the 2-YOS minimum.",
+  "chunks": [
+    {
+      "h": "Set by YOS",
+      "body": "Minimum Salary depends on Years of Service. Two-Way deals are the exception, with a set salary. For 2026-27: $1,357,763 at 0 YOS, $2,449,421 at 2 YOS, $3,876,529 at 10+ YOS."
+    },
+    {
+      "h": "No bonuses, small advances",
+      "body": "Minimum contracts (Exhibit 1A) bar bonuses except Trade Bonuses, Exhibit 10 bonuses and EIPPA. Advances are allowed only if the salary is protected. The cap is the lesser of 80% of the protected amount or 7.5% of Base Compensation."
+    },
+    {
+      "h": "The 1-year subsidy",
+      "body": "A player who signs a 1-year, Ten-Day or Rest-of-Season contract for the minimum counts at the 2-YOS minimum for Team Salary, Apron and Tax. He still earns his full minimum. The league-wide benefits fund pays the rest. Players under 2 YOS just count at their own minimum."
+    },
+    {
+      "h": "Two years? No subsidy",
+      "body": "Not every Minimum Exception deal is subsidized. Drew Eubanks signed a 2-year minimum in 2023. It counted at his full 5-YOS minimum. A 1-year deal would have counted at the 2-YOS amount. The subsidy exists to stop teams from favoring younger, cheaper players."
+    }
+  ],
+  "analogy": "It's like a store coupon the league hands the team: the vet gets full price, but the team only pays the sticker of a 2-year player.",
+  "numbers": [
+    ["Minimum, 0 YOS", "$1,357,763", "2026-27"],
+    ["Minimum, 2 YOS (subsidy cap hit)", "$2,449,421", "2026-27"],
+    ["Minimum, 10+ YOS", "$3,876,529", "2026-27"],
+    ["Advance cap on a minimum deal", "Lesser of 80% of protection or 7.5% of Base", "rule"]
+  ],
+  "example": "Your client has 10 YOS and signs a 1-year minimum for 2026-27. He earns $3,876,529. The team's Team Salary, Apron and Tax count only $2,449,421. The league-wide benefits fund covers $3,876,529 - $2,449,421 = $1,427,108. (cbaguide's Nance Jr. example uses 2025-26 figures: $3,634,153 earned, $2,296,274 counted.) Make it a 2-year deal and the team carries the full $3,876,529.",
+  "agentAngle": "Pitch a veteran on a 1-year minimum as costing the team the same as a 2-YOS player. If the team asks for a second year, know it loses the subsidy, so a 1-year deal may be easier to land.",
+  "myth": [
+    "A 10-year veteran on a minimum costs his team his full $3.9M against the cap.",
+    "On a 1-year minimum he counts only at the 2-YOS minimum; the league fund pays the difference."
+  ],
+  "keys": [
+    "Minimum salary rises with YOS: $1,357,763 (0), $2,449,421 (2), $3,876,529 (10+) in 2026-27.",
+    "Only Trade, Exhibit 10 and EIPPA bonuses are allowed in minimum deals.",
+    "1-year, Ten-Day and Rest-of-Season minimums count at the 2-YOS amount; multi-year minimums don't."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "A 10-YOS player signs a 1-year minimum in 2026-27. What counts on the team's Team Salary?",
+      "o": ["$3,876,529", "$1,357,763", "$2,449,421", "$1,427,108"],
+      "a": 2,
+      "w": "The 1-year subsidy lowers his Team Salary figure to the 2-YOS minimum, $2,449,421."
+    },
+    {
+      "type": "tf",
+      "q": "The subsidy also applies to Ten-Day and Rest-of-Season contracts at the minimum.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "The subsidy covers 1-year, Ten-Day and Rest-of-Season contracts for the Minimum Salary."
+    },
+    {
+      "type": "mcq",
+      "q": "Which bonus is allowed in a minimum contract?",
+      "o": ["An Unlikely performance bonus", "A Trade Bonus", "A signing bonus paid on signing", "A promotional appearance bonus"],
+      "a": 1,
+      "w": "Only Trade Bonuses, Exhibit 10 bonuses and EIPPA are permitted."
+    },
+    {
+      "type": "tf",
+      "q": "Every 2-year Minimum Exception contract for a veteran is subsidized to the 2-YOS minimum.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Eubanks' 2-year minimum counted at his full 5-YOS amount. Only 1-year (and Ten-Day/Rest-of-Season) minimums get the subsidy."
+    },
+    {
+      "type": "mcq",
+      "q": "A minimum contract's advance is capped at the lesser of what?",
+      "o": ["80% of protection or 50% of Base", "50% of protection or 25% of Base", "100% of protection or 10% of Base", "80% of protection or 7.5% of Base"],
+      "a": 3,
+      "w": "For minimum contracts, the limit is the lesser of 80% of the protected amount or 7.5% of Base Compensation."
+    }
+  ],
+  "cloze": {
+    "s": "On a 1-year minimum, a veteran counts on the cap at the ___-YOS minimum salary.",
+    "a": ["2", "two"]
+  },
+  "flash": [
+    {"front": "Who pays the subsidy gap?", "back": "The league-wide benefits fund reimburses the difference."},
+    {"front": "Why the subsidy exists", "back": "To stop teams from signing younger players just to save money and Team Salary."},
+    {"front": "2026-27 minimum at 0 YOS", "back": "$1,357,763."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "A 10+ YOS veteran signs a 1-year minimum for 2026-27. How much of his salary does the league-wide benefits fund reimburse?",
+    "answer": 1427108,
+    "tolerance": 1,
+    "unit": "$",
+    "w": "He earns the 10+ YOS minimum, $3,876,529. The team counts the 2-YOS minimum, $2,449,421. Fund pays $3,876,529 - $2,449,421 = $1,427,108."
+  },
+  "related": ["compensation-types", "yos-and-key-definitions", "maximum-salary", "which-salary-counts", "bae-and-minimum-exception", "ten-day-and-rest-of-season"]
+}

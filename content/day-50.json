@@ -1,0 +1,155 @@
+{
+  "id": "rfa-who-and-process",
+  "day": 50,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "Who Is an RFA",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/",
+    "https://cbaguide.com/governance/circumvention/"
+  ],
+  "hook": "Many young clients hit their first big payday as RFAs. Their old team can match any offer, so your strategy changes completely.",
+  "tldr": "Young players can be restricted: their prior team makes a QO and can then match any offer sheet.",
+  "chunks": [
+    {
+      "h": "Who is restricted",
+      "body": "Three groups: first-round picks finishing year 4 of a rookie scale deal, players finishing a Two-Way contract, and any other player with an expiring deal and 3 or fewer YOS. They can talk to all teams from 6:00 PM ET June 30, same as UFAs."
+    },
+    {
+      "h": "The three steps",
+      "body": "1. The prior team makes a Qualifying Offer (QO) to keep matching rights. 2. The player signs the QO, re-signs with his team, or signs an Offer Sheet with another team. 3. If he signs an Offer Sheet, the prior team matches or lets him go."
+    },
+    {
+      "h": "The UFA trap door",
+      "body": "If a team declines a first-rounder's rookie-scale team option, he becomes a UFA, not an RFA, even with 3 or fewer YOS. His prior team can then only re-sign him at the declined option amount."
+    }
+  ],
+  "analogy": "Like a house with a right of first refusal: you can shop for buyers, but the current owner can match any offer and keep it.",
+  "numbers": [
+    [
+      "QO deadline",
+      "5:00 PM, June 29",
+      "rule"
+    ],
+    [
+      "Negotiations open (all teams)",
+      "6:00 PM ET, June 30",
+      "rule"
+    ],
+    [
+      "YOS cutoff for other expiring players",
+      "3 or fewer",
+      "rule"
+    ]
+  ],
+  "example": "Your client was the 18th pick. His team picked up both rookie options, so he finishes year 4 as an RFA if his team makes a QO by June 29. A teammate drafted the same year had his 4th-year team option declined. He's a UFA a year early, and his old team can only re-sign him at that option amount.",
+  "agentAngle": "With an RFA, every outside offer is also a price you set for the prior team. Rival teams must commit cap room and wait out a match, so few bid. Plan early: will you seek an offer sheet, push a re-sign, or take the QO?",
+  "myth": [
+    "Every first-rounder coming off a rookie deal becomes an RFA.",
+    "If a rookie-scale team option was declined, he becomes a UFA instead."
+  ],
+  "keys": [
+    "RFAs: rookie-scale finishers, Two-Way finishers, and expiring players with 3 or fewer YOS.",
+    "Process: QO, then QO / re-sign / Offer Sheet, then match or not.",
+    "A declined rookie team option makes the player a UFA, not an RFA."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Which player is NOT restricted (assuming a QO is made)?",
+      "o": [
+        "A first-rounder finishing year 4 of his rookie deal",
+        "A player finishing a Two-Way contract",
+        "A player with 2 YOS whose deal expires",
+        "A first-rounder whose 3rd-year team option was declined"
+      ],
+      "a": 3,
+      "w": "A declined rookie team option makes the player a UFA."
+    },
+    {
+      "type": "tf",
+      "q": "The prior team keeps matching rights even if it never makes a QO.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "The QO is what keeps the right of first refusal. Without it, he becomes a UFA."
+    },
+    {
+      "type": "mcq",
+      "q": "What can an RFA do after receiving a QO?",
+      "o": [
+        "Only sign the QO",
+        "Sign the QO, re-sign, or sign an Offer Sheet",
+        "Only sign an Offer Sheet",
+        "Nothing until the prior team matches"
+      ],
+      "a": 1,
+      "w": "Step 2 gives him three paths: sign the QO, re-sign, or sign an Offer Sheet elsewhere."
+    },
+    {
+      "type": "tf",
+      "q": "An expiring player with 3 YOS can be an RFA.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Any player with an expiring contract and 3 or fewer YOS falls under RFA rules."
+    },
+    {
+      "type": "mcq",
+      "q": "A first-rounder's team option was declined. At what amount can his prior team re-sign him?",
+      "o": [
+        "Any amount using Bird Rights",
+        "His QO amount",
+        "The NTMLE",
+        "The rookie scale option amount"
+      ],
+      "a": 3,
+      "w": "cbaguide says the prior team may only re-sign him at the applicable rookie scale team option amount."
+    }
+  ],
+  "cloze": {
+    "s": "To keep matching rights, the prior team must make a ___ Offer.",
+    "a": [
+      "Qualifying",
+      "qualifying"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Three RFA groups",
+      "back": "Rookie-scale year-4 finishers, Two-Way finishers, expiring players with 3 or fewer YOS."
+    },
+    {
+      "front": "RFA three steps",
+      "back": "QO; player chooses QO, re-sign or Offer Sheet; prior team matches or not."
+    },
+    {
+      "front": "Declined rookie option",
+      "back": "Player becomes a UFA; prior team can re-sign only at the option amount."
+    }
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put a typical RFA summer in order.",
+    "steps": [
+      "Year 4 of his rookie scale deal ends",
+      "Prior team makes a QO by 5:00 PM June 29",
+      "Any team may negotiate from 6:00 PM ET June 30",
+      "He signs an Offer Sheet with another team",
+      "Prior team decides whether to match"
+    ]
+  },
+  "related": [
+    "rookie-scale-contracts",
+    "ufa-timing-and-tampering",
+    "qualifying-offers",
+    "offer-sheets",
+    "matching-rofr",
+    "two-way-contracts"
+  ]
+}

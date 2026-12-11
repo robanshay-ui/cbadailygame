@@ -1,0 +1,54 @@
+{
+  "id": "apron-team-salary",
+  "day": 78,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "Calculating Apron Salary",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/thresholds/apron/"],
+  "hook": "Teams near the aprons measure every signing to the dollar. Your client's deal may hinge on how Apron Salary is counted.",
+  "tldr": "Apron Salary starts at Team Salary, drops cap holds, then adds unlikely bonuses and other pending amounts.",
+  "chunks": [
+    {"h": "The thresholds", "body": "For 2026-27 the First Apron is $209,015,000 and the Second Apron is $221,686,000. Whether a team is over either line is measured with Apron Team Salary, not regular Team Salary."},
+    {"h": "Subtract and add bonuses", "body": "Start with Team Salary. Subtract applicable cap holds. Add Unlikely Bonuses, which Team Salary leaves out. Add any amount that could hit Team Salary from a grievance or settlement."},
+    {"h": "The young free agent bump", "body": "A free agent signed with 0 or 1 YOS counts as if he had 2 YOS. The team adds the gap up to the 2-YOS minimum. This covers standard, Exhibit 10, converted Two-Way and 10-Day deals. It doesn't apply to drafted players, even if acquired by trade."},
+    {"h": "Pending offers", "body": "Add the greater of an outstanding qualifying offer or a right of first refusal notice, each with Unlikely Bonuses. Add any outstanding Required Tender. Add back Second Round Pick Exception amounts left out of Team Salary from July 1 to July 30."}
+  ],
+  "analogy": "Apron Salary is like a strict lender's view of your budget: it ignores placeholder holds but counts every bill that might come due.",
+  "numbers": [
+    ["First Apron", "$209,015,000", "2026-27"],
+    ["Second Apron", "$221,686,000", "2026-27"],
+    ["0 YOS minimum salary", "$1,357,763", "2026-27"],
+    ["2 YOS minimum salary (apron floor for young FAs)", "$2,449,421", "2026-27"]
+  ],
+  "example": "In 2024-25, Brenden Carlson signed a mid-season minimum deal with 0 YOS. His prorated Team Salary was $990,895, but his Apron Salary was $1,787,599, using the 2-YOS amount. In 2025-26, Boston traded for John Tonje, whom Utah had drafted. No bump applied, part of how Boston aimed to slide just under the tax.",
+  "agentAngle": "Near an apron, an undrafted 0-YOS client counts as a 2-YOS player for apron purposes, while a drafted one doesn't. That makes a drafted client cheaper to a capped-out team. Also, your unlikely bonuses count here. Use that when structuring incentives.",
+  "myth": ["Unlikely bonuses don't count against the aprons, since they aren't in Team Salary.", "Apron Team Salary adds Unlikely Bonuses back in, along with QOs, tenders and the young-FA bump."],
+  "keys": [
+    "Apron Salary = Team Salary - cap holds + Unlikely Bonuses + grievance amounts.",
+    "0-1 YOS free agents count at the 2-YOS minimum; drafted players don't.",
+    "Add outstanding QO/ROFR amounts, Required Tenders and July 1-30 Second Round Exception amounts."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What is the 2026-27 Second Apron?", "o": ["$200,428,000", "$209,015,000", "$215,000,000", "$221,686,000"], "a": 3, "w": "$221,686,000. The First Apron is $209,015,000 and the tax line is $200,428,000."},
+    {"type": "tf", "q": "Cap holds count toward Apron Team Salary.", "o": ["True", "False"], "a": 1, "w": "Apron Team Salary subtracts applicable cap holds from Team Salary."},
+    {"type": "mcq", "q": "A team signs an undrafted free agent with 0 YOS. How does he count for the aprons?", "o": ["At his actual salary", "At the 2-YOS minimum", "At $0", "At the 10+ YOS minimum"], "a": 1, "w": "0-1 YOS free agents are treated as having 2 YOS, so the team adds the gap up to the 2-YOS minimum."},
+    {"type": "tf", "q": "The young-player bump also applies to a drafted rookie acquired by trade.", "o": ["True", "False"], "a": 1, "w": "It requires a free agent signing, so drafted players, and players acquired after being drafted, are exempt."},
+    {"type": "mcq", "q": "Which is added to Apron Team Salary?", "o": ["Cash sent in trades", "An outstanding Required Tender", "Likely bonuses not yet earned, twice", "The luxury tax bill"], "a": 1, "w": "Outstanding Required Tenders are added, along with QO/ROFR amounts and Unlikely Bonuses."}
+  ],
+  "cloze": {"s": "A free agent signed with 0 or 1 YOS counts for apron purposes as if he had ___ YOS.", "a": ["2", "two"]},
+  "flash": [
+    {"front": "Apron Team Salary starting point", "back": "Team Salary minus applicable cap holds."},
+    {"front": "Unlikely Bonuses and the aprons", "back": "Added to Apron Team Salary even though Team Salary excludes them."},
+    {"front": "QO in Apron Salary", "back": "Add the greater of the outstanding QO or ROFR notice, each with Unlikely Bonuses."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27. Team Salary is $206,000,000, including a $5,000,000 cap hold for an RFA with an outstanding $4,000,000 QO (no bonuses). Unlikely Bonuses total $2,000,000. The team also signed an undrafted 0-YOS free agent for a full season at $1,357,763. What is Apron Team Salary, in millions of dollars?",
+    "answer": 208.091658,
+    "tolerance": 0.001,
+    "unit": "$M",
+    "w": "$206,000,000 - $5,000,000 hold + $2,000,000 unlikely + $1,091,658 bump ($2,449,421 - $1,357,763) + $4,000,000 QO = $208,091,658. That's $923,342 under the First Apron."
+  },
+  "related": ["apron-limitations", "hard-caps", "which-salary-counts", "likely-vs-unlikely", "qualifying-offers", "five-thresholds"]
+}

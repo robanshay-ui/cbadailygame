@@ -1,0 +1,54 @@
+{
+  "id": "trade-basics",
+  "day": 64,
+  "week": 10,
+  "unit": "Trades I: Rules and Salary Matching",
+  "title": "Trade Basics",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/transactions/trades/traderules/"],
+  "hook": "Before you can sell a team on trading for your client, you need to know what makes a trade legal at all.",
+  "tldr": "Every team must send and receive a qualifying asset; 3+ team deals add the Touch Rule.",
+  "chunks": [
+    {"h": "Two-team deals", "body": "Each team must send and receive at least one qualifying asset: a player contract, a draft pick (protected up to the top 55), draft rights to an NBA Prospect, swap rights, or $110,000 in cash. A team can't just hand over a player for nothing back."},
+    {"h": "Three or more teams", "body": "Qualifying assets narrow: player contracts, picks that actually convey, NBA Prospect rights, or $1,100,000 in cash. Then the Touch Rule applies. Each team must touch at least two other teams, meaning it sends or receives a qualifying asset with each of them."},
+    {"h": "Roster spots", "body": "If a team takes in more players than it sends out, it needs an open roster spot before the trade. That holds even if it plans to waive the player right away. Requesting a waiver opens the spot before the player clears."},
+    {"h": "Salary and Bird rights", "body": "The receiving team takes the full salary for this season and all future seasons. A mid-season trade does not prorate it. Bird rights usually move with the player. The exception: a one-year deal that would make him a Full or Early Bird free agent, traded without the option exercised."}
+  ],
+  "analogy": "A trade is like a group gift swap where nobody leaves empty-handed, and in a big group everyone must swap with at least two people.",
+  "numbers": [
+    ["Minimum cash as qualifying asset, 2-team trade", "$110,000", "rule"],
+    ["Minimum cash as qualifying asset, 3+ team trade", "$1,100,000", "rule"],
+    ["Pick protection allowed in 2-team deal", "Up to top 55", "rule"],
+    ["Touch Rule", "Each team touches 2+ others", "rule"]
+  ],
+  "example": "Team A sends Player Z to Team B. Team B sends a 2028 first to Team A and Player Y to Team C. Team A only deals with B. Team C only deals with B. The Touch Rule fails. Add an unprotected 2029 second from Team C to Team A. Now A touches B and C, B touches A and C, and C touches A and B. The trade works.",
+  "agentAngle": "When your client is the piece in a three-team deal, check the Touch Rule and roster spots early. A deal that breaks on structure can collapse late. Also confirm Bird rights travel with him, since they shape his next contract.",
+  "myth": ["A team can dump a player into another team's open space and get nothing back.", "In a two-team trade, each team must send and receive at least one qualifying asset."],
+  "keys": [
+    "Two-team trades: each side sends and receives a qualifying asset ($110,000 cash counts).",
+    "3+ team trades: each team must touch at least two others; cash must be $1,100,000.",
+    "The receiver takes the full, unprorated salary, and Bird rights usually transfer."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "In a two-team trade, which counts as a qualifying asset?", "o": ["$50,000 cash", "A pick protected 1-58", "$110,000 cash", "A future promise to trade later"], "a": 2, "w": "Two-team deals accept $110,000 in cash. Picks can be protected only up to the top 55, and promises aren't assets."},
+    {"type": "tf", "q": "A player traded at midseason counts against the new team only for the prorated rest of the season.", "o": ["True", "False"], "a": 1, "w": "The receiving team takes the full current-season salary. It is not prorated for mid-season trades."},
+    {"type": "mcq", "q": "In a three-team trade, what does the Touch Rule require?", "o": ["Each team touches at least two other teams", "Each team sends a player", "Each team sends a first-round pick", "Only one team needs cap space"], "a": 0, "w": "Each team must send or receive a qualifying asset with at least two other teams."},
+    {"type": "tf", "q": "A team taking in more players than it sends out needs an open roster spot before the trade, even if it plans to waive someone right after.", "o": ["True", "False"], "a": 0, "w": "The open spot must exist before the trade. A waiver request opens it before the player clears."},
+    {"type": "mcq", "q": "When do Bird rights fail to transfer in a trade?", "o": ["Any time the player is traded mid-season", "When he signed a one-year deal that would give him Full or Early Bird rights and is traded without the option exercised", "When he has fewer than 3 YOS", "When the receiving team is under the cap"], "a": 1, "w": "That narrow case is the exception. Otherwise the receiving team keeps the Bird rights the sending team had."}
+  ],
+  "cloze": {"s": "In a trade with three or more teams, each team must touch at least ___ other teams.", "a": ["two", "2"]},
+  "flash": [
+    {"front": "Qualifying assets in a two-team trade", "back": "Player contracts, picks (protected up to top 55), NBA Prospect rights, swap rights, or $110,000 cash."},
+    {"front": "Touch Rule", "back": "In 3+ team trades, each team must send or receive a qualifying asset with at least two other teams."},
+    {"front": "Is traded salary prorated?", "back": "No. The receiving team takes the full salary for the current season and all future seasons."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Three-team trade. Team A sends Player Z to Team B. Team B sends a 2028 first-round pick to Team A and sends Player Y to Team C. Nothing else moves. All teams have open roster spots and the salary works.",
+    "q": "Is this trade legal as structured?",
+    "o": ["Yes, every team sends or receives something", "No, Teams A and C each touch only Team B", "No, picks can't move in three-team deals", "Yes, because Team B touches both other teams"],
+    "a": 1,
+    "w": "Each team must touch two others. A and C only deal with B. Having Team C send an unprotected 2029 second to Team A fixes it, since picks in 3+ team deals must actually convey."
+  },
+  "related": ["draft-pick-trading", "trade-restrictions", "standard-and-room-tpe", "trade-mechanics", "bird-clock", "roster-rules"]
+}

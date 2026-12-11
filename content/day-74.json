@@ -1,0 +1,58 @@
+{
+  "id": "cash-and-bonus-payments",
+  "day": 74,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "Cash in Trades and Who Pays Bonuses",
+  "level": "advanced",
+  "sources": ["https://cbaguide.com/transactions/trades/traderules/", "https://cbaguide.com/resources/amounts/", "https://cbaguide.com/thresholds/apron/"],
+  "hook": "When your client is traded, you need to know which team now owes his bonuses and how cash can grease the deal.",
+  "tldr": "Teams can send and receive up to $8,495,000 cash each in 2026-27; receivers pay most bonuses.",
+  "chunks": [
+    {"h": "The cash limit", "body": "Each team can send and receive up to 5.15% of the cap in cash each Cap Year. That's $8,495,000 for 2026-27. Sent and received are tracked separately and added up through the season, never netted. Cash hits only the owner's bottom line. It has no effect on Team Salary."},
+    {"h": "When cash counts", "body": "Cash counts in the year the trade is made, not when money changes hands. A conditional pick that turns into cash later still counts in the trade year. Paying cash-in-trade is a Second Apron restriction, so a team over the Second Apron can't send it."},
+    {"h": "Who pays bonuses", "body": "The receiving team pays a sign-and-trade signing bonus and any earned performance bonus. If the sending team covers part, that counts as cash-in-trade at the time of the trade. The sending team pays the trade bonus, but the receiving team counts it in Team Salary."},
+    {"h": "Options tied to trades", "body": "A player and sending team can amend the contract to exercise or decline an option, if he's traded within 48 hours. In June 2023, Kristaps Porzingis exercised his player option so the Wizards could trade him in a three-team deal with Memphis and Boston."}
+  ],
+  "analogy": "Cash-in-trade is like a yearly gift-card limit: one cap for gifts you give, a separate cap for gifts you get.",
+  "numbers": [
+    ["Cash-in-trade limit (5.15% of cap)", "$8,495,000 each way", "2026-27"],
+    ["Minimum cash as asset, 2-team trade", "$110,000", "rule"],
+    ["Option amendment window", "Traded within 48 hours", "rule"],
+    ["Team Salary effect of cash", "None", "rule"]
+  ],
+  "example": "In 2026-27, a team sends $3,000,000 in one trade and receives $4,000,000 in another. It can still send $8,495,000 - $3,000,000 = $5,495,000, and receive $8,495,000 - $4,000,000 = $4,495,000. A player with $1M in performance bonuses is traded, and the old team agrees to pay 25%. That $250,000 uses both teams' cash allowance now, earned or not.",
+  "agentAngle": "When your client is traded, confirm in writing who pays each bonus, and that the receiver is good for it. If his option blocks a trade he wants, the 48-hour amendment can unlock it. Use that as leverage on terms.",
+  "myth": ["Cash sent in a trade reduces the sending team's Team Salary.", "Cash has no effect on Team Salary. It only affects the owner's bottom line and the cash-in-trade allowance."],
+  "keys": [
+    "Up to $8,495,000 cash sent and received each in 2026-27, tracked separately; no Team Salary effect.",
+    "Second Apron teams can't send cash; cash counts in the year the trade is made.",
+    "Receiver pays signing and performance bonuses; sender pays the trade bonus."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the 2026-27 cash-in-trade limit for each direction?", "o": ["$5,000,000", "$6,064,000", "$8,495,000", "$15,044,000"], "a": 2, "w": "5.15% of the $164,961,000 cap is $8,495,000 for 2026-27."},
+    {"type": "tf", "q": "A team that sends $4M and receives $4M in cash has used none of its allowance because the amounts net out.", "o": ["True", "False"], "a": 1, "w": "Sent and received are tracked separately and added up, not netted."},
+    {"type": "mcq", "q": "Which team pays an earned performance bonus after a trade, by default?", "o": ["The sending team", "The receiving team", "Split by games played", "The league"], "a": 1, "w": "The receiving team pays. If the sender covers some, it counts as cash-in-trade."},
+    {"type": "tf", "q": "A team over the Second Apron can include cash in a trade.", "o": ["True", "False"], "a": 1, "w": "Paying cash-in-trade is a Second Apron restriction (item I)."},
+    {"type": "mcq", "q": "A player amends his deal to exercise an option so he can be traded. How soon must the trade happen?", "o": ["Within 48 hours", "Within 7 days", "Before the deadline", "Within 30 days"], "a": 0, "w": "The contract must be traded within 48 hours of the amendment."}
+  ],
+  "cloze": {"s": "Cash-in-trade affects the owner's bottom line but has no effect on ___.", "a": ["Team Salary", "team salary", "the cap"]},
+  "flash": [
+    {"front": "Cash-in-trade limit 2026-27", "back": "$8,495,000 sent and $8,495,000 received, tracked separately (5.15% of the cap)."},
+    {"front": "Sign-and-trade signing bonus", "back": "The receiving team pays; any part paid by the sender counts as cash-in-trade."},
+    {"front": "Trade bonus payment", "back": "The sending team pays it; the receiving team adds it to Team Salary."}
+  ],
+  "interactive": {
+    "kind": "match",
+    "prompt": "Match each trade item to the rule that applies.",
+    "pairs": [
+      ["Cash limit, 2026-27", "$8,495,000 sent and received, tracked separately"],
+      ["Earned performance bonus", "Receiving team pays by default"],
+      ["Trade bonus", "Sending team pays; receiver counts it"],
+      ["Team over the Second Apron", "Can't send cash"],
+      ["Option amendment", "Trade must happen within 48 hours"],
+      ["Cash in a trade", "No effect on Team Salary"]
+    ]
+  },
+  "related": ["trade-bonus", "sign-and-trade", "trade-basics", "apron-limitations", "signing-bonuses", "options-and-etos"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "draft-eligibility",
+  "day": 29,
+  "week": 5,
+  "unit": "Draft and Rookie Contracts",
+  "title": "Who Can Be Drafted",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/eligibility/playereligibility/"
+  ],
+  "hook": "Before you advise a prospect on the draft, you must know if he's even eligible. It's a two-step test.",
+  "tldr": "Pass both age and high-school timing, then meet one of seven criteria, to be draft-eligible.",
+  "chunks": [
+    {"h": "Step one: both required", "body": "Your prospect must be 19 during the calendar year of the draft. And, unless he's an International Player, at least one NBA season must have passed since his high school class graduated. If he didn't graduate, use the later of the class he first enrolled in or his last high school class."},
+    {"h": "Step two: any one of seven", "body": "He declares early (most common). Or he graduates from a four-year U.S. college with no eligibility left. Or his original college class graduates and he has no eligibility left. Or four years have passed since his U.S. high school graduation with no college, or, if he didn't graduate from a U.S. high school, since his would-be class finished. Or he's 22 with a pro contract, or 22 and International."},
+    {"h": "Early entry withdrawal", "body": "An early entrant can withdraw up to 10 days before the draft. But he can't withdraw from more than two drafts. Use those chances carefully."},
+    {"h": "International Player", "body": "He is an International Player only if all three are true: he lived outside the U.S. for at least 3 years before the draft while playing basketball there, never enrolled in a U.S. college, and didn't complete high school in the U.S."}
+  ],
+  "analogy": "Draft eligibility is like boarding a flight: first you clear security (age and HS timing), then you need one valid ticket (one of seven criteria).",
+  "numbers": [
+    ["Minimum age in draft year", "19", "rule"],
+    ["Time since HS class graduated", "1 NBA season", "rule"],
+    ["Early entry withdrawal deadline", "10 days before the draft", "rule"],
+    ["Max drafts withdrawn from", "2", "rule"],
+    ["International residency requirement", "3+ years outside U.S.", "rule"]
+  ],
+  "example": "Cooper Flagg was born in December 2006. He reclassified from the class of 2025 to 2024, played at Duke in 2024-25, and entered the 2025 draft. Step one: he turned 19 in calendar 2025, just meeting the age test, and one season had passed since his 2024 class graduated. Step two: he declared as an early entrant.",
+  "agentAngle": "For a borderline prospect, the withdrawal deadline and the two-withdrawal cap shape strategy. Testing the draft once is fine. Burning both withdrawals early leaves no safety net. For overseas clients, confirm International Player status: it changes the age-22 path.",
+  "myth": ["A player has to formally 'declare' to be draft-eligible.", "Players don't have to declare. Many become eligible automatically, such as by graduating or reaching four years after high school."],
+  "keys": [
+    "Step one: age 19 in the draft year, and (non-international) one NBA season since his HS class graduated.",
+    "Step two: meet one of seven criteria, like early entry, college graduation, four years since HS, or age 22.",
+    "International Player = 3+ years living outside the U.S. while playing, no U.S. college, no U.S. high school completion."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "How old must a prospect be during the draft's calendar year?", "o": ["18", "19", "20", "21"], "a": 1, "w": "He must be 19 during the calendar year of the draft. Flagg, born in December, just made it."},
+    {"type": "tf", "q": "An early entrant can withdraw from as many drafts as he wants.", "o": ["True", "False"], "a": 1, "w": "He can withdraw up to 10 days before a draft, but not from more than two drafts."},
+    {"type": "mcq", "q": "Which player is NOT an International Player?", "o": ["Lived in Spain 4 years playing pro ball, no U.S. school", "Lived in France 3 years playing club ball, no U.S. school", "Lived in Serbia 5 years, then played one season at a U.S. college", "Lived in Australia 3 years playing amateur ball, no U.S. school"], "a": 2, "w": "Enrolling in a U.S. college disqualifies a player from International Player status."},
+    {"type": "tf", "q": "The one-season-after-high-school rule doesn't apply to International Players.", "o": ["True", "False"], "a": 0, "w": "The time-since-high-school requirement applies to non-International Players only."},
+    {"type": "mcq", "q": "A 22-year-old American signed and played under a European pro contract before January 1 of the draft year. Is he eligible?", "o": ["No, Americans can't use that route", "Only if he declares", "Only if he has a U.S. college degree", "Yes, via the age-22 non-NBA contract criterion"], "a": 3, "w": "A player who is 22 in the draft year and played under a non-NBA pro contract before January 1 meets a step-two criterion."}
+  ],
+  "cloze": {"s": "An early entrant can withdraw from the draft up to ___ days before it.", "a": ["10", "ten"]},
+  "flash": [
+    {"front": "Draft eligibility step one", "back": "Age 19 in the draft year AND (non-international) one NBA season since his HS class graduated."},
+    {"front": "Most common step-two route", "back": "Early entrant: he declares for the draft."},
+    {"front": "International Player test", "back": "3+ years residing and playing outside the U.S., never enrolled in U.S. college, didn't complete U.S. high school."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your prospect was born in March 2008 and graduates from a U.S. high school in June 2026. He wants to skip college and enter the June 2026 draft. He has never signed a pro contract.",
+    "q": "Is he eligible for the 2026 draft?",
+    "o": ["Yes, he's 18 and declaring is enough", "No: he's only 18 in 2026 and no NBA season has passed since his class graduated", "Yes, as an International Player", "Yes, via the four-years-after-high-school route"],
+    "a": 1,
+    "w": "He fails step one twice: he turns 18, not 19, in 2026, and one NBA season hasn't passed since his class graduated. Declaring only helps after step one is met."
+  },
+  "related": ["draft-rights-tender", "draft-and-stash", "international-buyouts", "second-round-and-undrafted"]
+}

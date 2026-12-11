@@ -1,0 +1,61 @@
+{
+  "id": "exhibit-9-and-summer",
+  "day": 25,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Exhibit 9 and Summer Contracts",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/"
+  ],
+  "hook": "Most camp invites come on Exhibit 9 and Summer contracts. Know what your client is really guaranteed: nothing.",
+  "tldr": "Camp deals cost the team almost nothing: no pay until the season, no protection, no Team Salary.",
+  "chunks": [
+    {"h": "Exhibit 9: the camp deal", "body": "An Exhibit 9 lets a team bring your client to camp without owing Base Compensation unless he's on the roster when the season starts. Terms: one season, minimum salary with no bonuses (or Two-Way salary), and no protection of any kind. No player may attend camp without a contract."},
+    {"h": "Exhibit 9 limits", "body": "The team must already have at least 14 players on Standard contracts for the season. Two-Ways and non-guaranteed camp deals don't count toward the 14. A team can carry at most six non-guaranteed training camp contracts."},
+    {"h": "Summer contracts", "body": "A Summer contract signs camp invitees without room or an exception. Window: July 1 to the day before the season. No pay or protection before opening day. It doesn't count toward Team Salary. He must clear waivers before the season unless the team has room to keep him."},
+    {"h": "Pairing rules", "body": "Most Summer contracts include an Exhibit 9 to protect the team if a player is hurt in camp. An Exhibit 9 can pair with an Exhibit 10. But if the deal converts to a Two-Way, the Exhibit 9 is void. A returning veteran's Summer deal must be one season at his minimum."}
+  ],
+  "analogy": "An Exhibit 9 is an unpaid audition. You only get the job, and the paycheck, if you're still in the cast on opening night.",
+  "numbers": [
+    ["Standard contracts needed before Exhibit 9", "14", "rule"],
+    ["Max non-guaranteed camp contracts", "6", "rule"],
+    ["Summer contract window", "July 1 to day before season", "rule"],
+    ["Pay before opening day", "$0", "rule"]
+  ],
+  "example": "A team has 14 Standard contracts and wants two camp bodies. It signs your client to a Summer contract with an Exhibit 9 and an Exhibit 10. He gets hurt in camp. Because of the Exhibit 9, the team owes no Base Compensation. If it waives him, he can still chase his Exhibit 10 bonus with the affiliate.",
+  "agentAngle": "Treat an Exhibit 9-only offer as a tryout, not a job. Push to add an Exhibit 10 so your client has a bonus or Two-Way path. Count the team's Standard contracts and camp deals to judge his real odds of sticking.",
+  "myth": ["A training camp contract guarantees the player some pay for camp.", "An Exhibit 9 deal owes no Base Compensation unless he's on the roster when the season starts."],
+  "keys": [
+    "Exhibit 9 = one season, minimum or Two-Way salary, no protection, no pay unless on the opening roster.",
+    "Team needs 14 Standard contracts first and can carry at most six non-guaranteed camp contracts.",
+    "Summer contracts (July 1 to day before season) need no room or exception and don't count toward Team Salary."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When does an Exhibit 9 player start earning Base Compensation?", "o": ["On signing", "When camp opens", "Only if he's on the roster when the season starts", "After 60 days"], "a": 2, "w": "No Base Compensation is owed unless he's on the roster when the regular season starts."},
+    {"type": "tf", "q": "A team needs at least 14 players on Standard contracts before signing Exhibit 9 deals.", "o": ["True", "False"], "a": 0, "w": "Two-Ways and non-guaranteed camp deals don't count toward that 14."},
+    {"type": "mcq", "q": "What happens to an Exhibit 9 if the contract converts to a Two-Way?", "o": ["It becomes guaranteed", "It's void", "It turns into an Exhibit 10", "Nothing changes"], "a": 1, "w": "If a deal with both exhibits converts to a Two-Way, the Exhibit 9 becomes void."},
+    {"type": "tf", "q": "A Summer contract requires the team to use cap room or an exception.", "o": ["True", "False"], "a": 1, "w": "Summer contracts let teams sign camp invitees without room or an exception."},
+    {"type": "mcq", "q": "What's the maximum number of non-guaranteed training camp contracts per team?", "o": ["Three", "Four", "Six", "Fifteen"], "a": 2, "w": "No more than six non-guaranteed training camp contracts."}
+  ],
+  "cloze": {"s": "Summer contracts can be signed from July 1 through the day before the ___ starts.", "a": ["regular season", "season"]},
+  "flash": [
+    {"front": "Exhibit 9 terms", "back": "One season; minimum salary with no bonuses or Two-Way salary; no protection of any kind."},
+    {"front": "Summer contract", "back": "Signs camp invitees with no room or exception; no pay before opening day; outside Team Salary."},
+    {"front": "Returning veteran on a Summer deal", "back": "Must be one season at his applicable minimum."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Which contract type does each rule describe?",
+    "buckets": ["Exhibit 9", "Summer contract"],
+    "items": [
+      {"t": "Team must have 14 Standard contracts first", "b": 0},
+      {"t": "Signs camp invitees without room or an exception", "b": 1},
+      {"t": "Becomes void if the deal converts to a Two-Way", "b": 0},
+      {"t": "Signing window: July 1 to the day before the season", "b": 1},
+      {"t": "Can pay Two-Way salary instead of the minimum", "b": 0},
+      {"t": "Player must clear waivers before the season unless the team has room", "b": 1}
+    ]
+  },
+  "related": ["exhibit-10", "two-way-contracts", "ten-day-and-rest-of-season", "protection-types"]
+}

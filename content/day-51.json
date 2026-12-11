@@ -1,0 +1,170 @@
+{
+  "id": "qualifying-offers",
+  "day": 51,
+  "week": 8,
+  "unit": "Restricted Free Agency",
+  "title": "Qualifying Offers",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/signings/rfa/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "The QO is your RFA client's floor and his escape hatch. Know its deadlines and how it's priced.",
+  "tldr": "A QO is a 1-year, fully protected offer due June 29, priced by draft slot and Starter Criteria.",
+  "chunks": [
+    {
+      "h": "Deadlines",
+      "body": "The team can make the QO any time after the Finals, but by 5:00 PM June 29, or he's a UFA. He has until October 1 to accept. The team can extend that, but not past March 1. Through July 13 the team can pull the QO alone. After that it needs his consent."
+    },
+    {
+      "h": "Starter Criteria",
+      "body": "Met if he started 41+ games or played 2,000+ minutes in year 4, or averaged that over years 3 and 4. Criteria met: picks 1-9 use their own slot; picks 10-30 use the 9th pick's; 31-60 and undrafted with 2 or 3 YOS use the 21st pick's. Not met: picks 1-14 use the 15th pick's; 15-30 their own."
+    },
+    {
+      "h": "Second-rounders and terms",
+      "body": "Non-starter second-rounders and undrafted players get the greater of 135% of prior salary (plus bonuses) or the season's minimum plus $200K. Every standard QO: 1 year, full protection, default pay schedule. Withdrawing makes him a UFA. A deficient QO gets 5 business days to cure."
+    },
+    {
+      "h": "Signing the QO",
+      "body": "In 2025 Cam Thomas couldn't land an offer sheet, so he signed his 1-year QO with Brooklyn. He turned down extra pay to waive the QO's no-trade protection, keeping control of where he'd play next."
+    }
+  ],
+  "analogy": "Like a standing job offer from your current boss: guaranteed, short, and the price of keeping the right to match anyone else.",
+  "numbers": [
+    [
+      "QO due",
+      "5:00 PM, June 29",
+      "rule"
+    ],
+    [
+      "Team may withdraw alone until",
+      "July 13",
+      "rule"
+    ],
+    [
+      "Player accepts by",
+      "October 1 (extendable to March 1)",
+      "rule"
+    ],
+    [
+      "Non-starter 2nd-rounder add-on",
+      "Minimum + $200,000",
+      "rule"
+    ],
+    [
+      "Minimum salary, 2 YOS",
+      "$2,449,421",
+      "2026-27"
+    ]
+  ],
+  "example": "2026-27. Your client, a second-rounder, missed Starter Criteria and earned $1,900,000. Assume his applicable minimum is the 2 YOS figure. Option A: 135% x $1,900,000 = $2,565,000. Option B: $2,449,421 + $200,000 = $2,649,421. The QO is the greater: $2,649,421, one year, fully protected.",
+  "agentAngle": "Use the QO as leverage. If no good offer sheet comes, he can sign it: one fully protected year with built-in no-trade protection. Track July 13: after it, the team can't pull the QO without your client's consent.",
+  "myth": [
+    "Once a team makes a QO, it's locked in all summer.",
+    "The team can withdraw it on its own through July 13. Withdrawal makes the player a UFA immediately."
+  ],
+  "keys": [
+    "QO due 5:00 PM June 29; team can withdraw alone through July 13; player accepts by October 1.",
+    "Amount depends on draft slot and Starter Criteria (41 starts or 2,000 minutes).",
+    "QO terms: 1 year, fully protected."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What happens if no QO is made by 5:00 PM June 29?",
+      "o": [
+        "The player becomes a UFA",
+        "The QO is set at the minimum",
+        "The team gets 5 more days",
+        "The player stays restricted"
+      ],
+      "a": 0,
+      "w": "Without a timely QO, the team loses matching rights and he becomes a UFA."
+    },
+    {
+      "type": "tf",
+      "q": "On July 20 a team can withdraw its QO without the player's consent.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Unilateral withdrawal is allowed only through July 13."
+    },
+    {
+      "type": "mcq",
+      "q": "Which meets the Starter Criteria?",
+      "o": [
+        "35 starts and 1,800 minutes in year 4",
+        "41 starts in year 3 only",
+        "2,000+ minutes in year 4",
+        "30 starts in each of years 3 and 4"
+      ],
+      "a": 2,
+      "w": "41+ starts or 2,000+ minutes in year 4, or that average across years 3 and 4."
+    },
+    {
+      "type": "mcq",
+      "q": "How long is a standard QO?",
+      "o": [
+        "2 years",
+        "1 year with a team option",
+        "Until March 1",
+        "1 year"
+      ],
+      "a": 3,
+      "w": "A standard QO is one year with full protection."
+    },
+    {
+      "type": "tf",
+      "q": "The team can extend the QO acceptance deadline, but not past March 1.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "The default is October 1; extensions can't go past March 1."
+    }
+  ],
+  "cloze": {
+    "s": "A team may withdraw its QO without consent through July ___.",
+    "a": [
+      "13",
+      "13th"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Starter Criteria",
+      "back": "41+ starts or 2,000+ minutes in year 4, or that average over years 3 and 4."
+    },
+    {
+      "front": "QO terms",
+      "back": "1 year, full protection (skill, injury, illness), default payment schedule."
+    },
+    {
+      "front": "Non-starter 2nd-rounder QO",
+      "back": "Greater of 135% of prior salary/bonuses or current minimum + $200K."
+    }
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client was the 12th pick. In his 4th season he started 45 games. His team makes a QO before the June 29 deadline.",
+    "q": "Which pick's salary is the starting point for his QO?",
+    "o": [
+      "His own pick (12th)",
+      "The 9th pick",
+      "The 15th pick",
+      "The 21st pick"
+    ],
+    "a": 1,
+    "w": "45 starts meets Starter Criteria. For picks 10-30 who meet them, the QO is built from the 9th pick's salary."
+  },
+  "related": [
+    "rfa-who-and-process",
+    "max-qo-and-two-way-qo",
+    "offer-sheets",
+    "rookie-scale-contracts",
+    "free-agent-cap-holds"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "roster-rules",
+  "day": 27,
+  "week": 4,
+  "unit": "The Roster Edge: Two-Way, Exhibit 10, Camp Deals",
+  "title": "Roster Size and Assignments",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/eligibility/rosters/"
+  ],
+  "hook": "Open roster spots create jobs. Knowing the roster rules tells you which teams must sign someone soon.",
+  "tldr": "Teams carry 14-15 standard players in season, plus up to three Two-Ways; offseason max is 21.",
+  "chunks": [
+    {"h": "Five lists", "body": "Every player sits on one of five lists: Active, Inactive, Two-Way, Voluntarily Retired or Suspended. Two-Way players are on the Active or Inactive List when serving the NBA team, and the Two-Way List otherwise."},
+    {"h": "In-season sizes", "body": "Teams must carry 14 or 15 players (Active plus Inactive). They may drop to 12 or 13 for up to two consecutive weeks and 28 total days. The Active List must hold 12 to 15. Up to three Two-Ways sit on top and don't count toward these limits. Offseason max: 21, Two-Ways included."},
+    {"h": "G League assignments", "body": "A team can assign a Standard-contract player with fewer than 3 YOS to the G League without his consent. With 3 or more YOS, he and the NBPA must consent. Assigned players go on the Inactive List. Assignments can't be disciplinary."},
+    {"h": "Playoff eligibility", "body": "A player waived after 11:59 p.m. on March 1 can't be playoff-eligible for a new team. Exception: the signing team's Active List has dropped to 8 due to injury or illness. Two-Ways are ineligible unless signed to a Standard deal before the season ends."}
+  ],
+  "analogy": "Roster rules are like a restaurant's staffing minimums: drop below the floor and you must hire quickly, even if it's a temp.",
+  "numbers": [
+    ["Regular-season roster", "14-15", "rule"],
+    ["Short-roster allowance", "12-13 for 2 straight weeks / 28 total days", "rule"],
+    ["Active List", "12-15", "rule"],
+    ["Two-Way slots", "Up to 3", "rule"],
+    ["Offseason max", "21", "rule"]
+  ],
+  "example": "A team has 13 standard players after a trade. It can stay at 13 for up to two straight weeks and 28 days in total, then must get back to 14. That's a job opening: your Ten-Day or Rest-of-Season candidate is suddenly in demand. In 2025-26, the Pacers signed their 19th and 20th players under the hardship exception.",
+  "agentAngle": "Track teams at 13 players: they must add someone. If your client is a buyout candidate, get him waived before March 1 so a contender can use him in the playoffs. For a client with 3+ YOS, he can refuse a G League assignment.",
+  "myth": ["Any player can be sent to the G League whenever the team wants.", "Players with 3 or more YOS need to consent, along with the NBPA."],
+  "keys": [
+    "In season: 14-15 standard players (12-13 briefly), Active List 12-15, plus up to three Two-Ways; offseason max 21.",
+    "Under 3 YOS on a Standard deal: G League assignment without consent; 3+ YOS needs player and NBPA consent.",
+    "Waived after March 1 means no playoffs for a new team, unless its Active List falls to 8."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "How many players (Active plus Inactive) must a team normally carry in the regular season?", "o": ["12 or 13", "13 to 17", "15 to 18", "14 or 15"], "a": 3, "w": "Teams must carry 14 or 15, with a short allowance for 12 or 13."},
+    {"type": "tf", "q": "Two-Way players count toward the 15-player roster maximum.", "o": ["True", "False"], "a": 1, "w": "Up to three Two-Ways can be carried and they don't count toward min/max roster limits."},
+    {"type": "mcq", "q": "Your client has 4 YOS on a Standard deal. Can his team send him to the G League?", "o": ["Yes, anytime", "Only with his consent and the NBPA's", "Only as discipline", "Never"], "a": 1, "w": "Players with 3+ YOS need player and NBPA consent. Assignments can't be disciplinary."},
+    {"type": "tf", "q": "A player waived on March 3 can still be playoff-eligible for a new team if its Active List has fallen to 8 from injury or illness.", "o": ["True", "False"], "a": 0, "w": "The March 1 cutoff doesn't apply when the signing team's Active List drops to 8 from injury or illness."},
+    {"type": "mcq", "q": "What's the offseason roster maximum?", "o": ["15", "18", "21", "24"], "a": 2, "w": "After the final regular-season game, teams can carry up to 21, including Two-Ways."}
+  ],
+  "cloze": {"s": "A player waived after 11:59 p.m. on ___ is playoff-ineligible if he signs with a new team.", "a": ["March 1", "March 1st"]},
+  "flash": [
+    {"front": "The five lists", "back": "Active, Inactive, Two-Way, Voluntarily Retired, Suspended."},
+    {"front": "Active List size", "back": "12 to 15 (11 allowed for up to 2 straight weeks and 28 total days)."},
+    {"front": "G League assignment consent", "back": "Under 3 YOS: none needed. 3+ YOS: player and NBPA must consent."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "Your client, a 6-YOS veteran, is negotiating a buyout with a rebuilding team. Two contenders are interested. It's late February. One contender has a healthy roster. The buyout talks could drag on into March.",
+    "q": "What timing matters most for his playoff eligibility?",
+    "o": ["He must be waived by 11:59 p.m. on March 1", "He must sign before the trade deadline only", "He must sign a Two-Way first", "Timing doesn't matter for veterans"],
+    "a": 0,
+    "w": "A player waived after 11:59 p.m. March 1 can't be playoff-eligible for a new team, unless its Active List drops to 8 from injury or illness. A healthy contender won't qualify for that exception."
+  },
+  "related": ["two-way-contracts", "two-way-conversion", "ten-day-and-rest-of-season", "waivers-process", "buyouts-and-set-off"]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "trade-mechanics",
+  "day": 76,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "Getting a Trade Done",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/trades/traderules/",
+    "https://cbaguide.com/transactions/trades/tpe/"
+  ],
+  "hook": "Agreed trades still fall apart on paperwork and physicals. Knowing the steps helps you protect your client in the gap.",
+  "tldr": "Notify the league, swap health info, confirm terms on a league call, then get written confirmation.",
+  "chunks": [
+    {
+      "h": "The trade call",
+      "body": "Teams notify the league at least two hours ahead, if possible. For a weekend call, notice is due by 6:00 PM ET Friday, or the call waits until Monday. Holidays work the same way. Before the call, teams exchange health information. On the call, all terms are disclosed and agreed."
+    },
+    {
+      "h": "After the call",
+      "body": "The teams email the league confirming the terms. The league emails back confirming every condition needed to complete the trade. The sending team pays salary through the day of the trade, unless he dresses for the new team that day."
+    },
+    {
+      "h": "Physicals",
+      "body": "Any trade can depend on passing a physical. Mark Williams failed his physical after a trade to the Lakers, and they rescinded it. Teams can also adjust terms instead. In 2025, two seconds were dropped from the Simons-for-Holiday deal after poor physical results."
+    },
+    {
+      "h": "Clean breaks and splits",
+      "body": "Before trading a player, the team must end any financial arrangements with him, except loans and pay already earned. Each team's side is analyzed alone, and one deal can be split into several trades. Coaches and GMs can be traded, but only for future picks or cash."
+    }
+  ],
+  "analogy": "A trade call is like closing on a house: the deal isn't real until the inspection clears and the paperwork is signed.",
+  "numbers": [
+    [
+      "League notice before trade call",
+      "At least 2 hours, if possible",
+      "rule"
+    ],
+    [
+      "Weekend trade call notice",
+      "By 6:00 PM ET Friday",
+      "rule"
+    ],
+    [
+      "Doc Rivers release, 2013",
+      "For a 2015 first-round pick",
+      "2013"
+    ]
+  ],
+  "example": "On a Saturday, two teams agree to trade your client. They notified the league at 5:00 PM ET Friday, so the call can happen this weekend. Health files go out first. The call confirms terms, including a physical contingency. If he fails, the trade can be rescinded or reworked. Williams's deal came right at the deadline, so it couldn't be redone.",
+  "agentAngle": "Get your client's medical records in order before deadline week. A failed physical can undo a trade or cut its value. If a team relies on your client's loan or side arrangement, remember the sending team must end those before the trade.",
+  "myth": [
+    "Once teams agree and it's reported, the trade is final.",
+    "A trade isn't done until the league call and confirmation. Physical contingencies can still void or change it."
+  ],
+  "keys": [
+    "Notify the league 2+ hours ahead; weekend calls need notice by 6 PM ET Friday.",
+    "Health info is exchanged before the call; trades can hinge on a physical.",
+    "Sending team ends side arrangements except loans and earned pay; personnel trade only for future picks or cash."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "Teams want a Sunday trade call. When must they notify the league?",
+      "o": [
+        "By 6:00 PM ET Friday",
+        "Two hours before",
+        "By noon Saturday",
+        "24 hours before"
+      ],
+      "a": 0,
+      "w": "Weekend calls need notice by 6:00 PM ET Friday, or the call waits until Monday."
+    },
+    {
+      "type": "tf",
+      "q": "A trade can be conditioned on the player passing a physical.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "Any trade can be. The Lakers rescinded the Mark Williams trade after a failed physical."
+    },
+    {
+      "type": "mcq",
+      "q": "What can a team trade its head coach for?",
+      "o": [
+        "A player contract",
+        "Nothing; coaches can't be traded",
+        "Cap space",
+        "Only future picks or cash"
+      ],
+      "a": 3,
+      "w": "Personnel trade only for future picks or cash. Boston released Doc Rivers to the Clippers for a 2015 first."
+    },
+    {
+      "type": "tf",
+      "q": "The sending team can keep a side business deal with the player after trading him.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "It must end financial arrangements with the player before the trade, except loans and pay already earned."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens right after the trade call?",
+      "o": [
+        "The player signs a new contract",
+        "Teams email the league confirming terms",
+        "The trade goes to arbitration",
+        "The trade is announced and final"
+      ],
+      "a": 1,
+      "w": "Teams send a follow-up email confirming terms, then the league confirms all conditions."
+    }
+  ],
+  "cloze": {
+    "s": "For a weekend trade call, teams must notify the league by ___ ET on Friday.",
+    "a": [
+      "6:00 PM",
+      "6 PM",
+      "6:00 P.M.",
+      "6pm"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Physical contingency",
+      "back": "A trade can depend on a physical; failure can rescind it (Mark Williams) or change terms (Simons-Holiday)."
+    },
+    {
+      "front": "Splitting a trade",
+      "back": "Each team's side is analyzed alone; one deal can be split into several trades if each passes."
+    },
+    {
+      "front": "Trading team personnel",
+      "back": "Allowed only for future draft picks or cash (Doc Rivers, 2013)."
+    }
+  ],
+  "interactive": {
+    "kind": "order",
+    "prompt": "Put the steps of completing a trade in order.",
+    "steps": [
+      "Notify the league at least two hours ahead",
+      "Exchange the players' health information",
+      "Disclose and agree on all terms on a league conference call",
+      "Teams email the league confirming the terms",
+      "League emails confirmation of all conditions to complete the trade"
+    ]
+  },
+  "related": [
+    "trade-basics",
+    "expanded-and-aggregated-tpe",
+    "trade-restrictions",
+    "cash-and-bonus-payments",
+    "payment-schedule-deferred-loans",
+    "draft-pick-trading"
+  ]
+}

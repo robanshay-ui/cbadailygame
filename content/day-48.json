@@ -1,0 +1,61 @@
+{
+  "id": "dpe-and-other-exceptions",
+  "day": 48,
+  "week": 7,
+  "unit": "Unrestricted Free Agency and the Exceptions",
+  "title": "DPE and the Lesser Exceptions",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/thresholds/salarycap/"
+  ],
+  "hook": "A team's injury can open a roster spot and a pot of money for your client mid-season. The DPE has strict rules on how it's spent.",
+  "tldr": "A DPE equals the lesser of half the injured player's salary or the NTMLE, for one-year deals by March 10.",
+  "chunks": [
+    {"h": "Getting a DPE", "body": "The team requests it between July 1 and January 15. The league grants it if a doctor finds the injured player is substantially more likely than not to be out through June 15. Once granted, the DPE amount is added to Team Salary."},
+    {"h": "Amount and use", "body": "It's worth the lesser of 50% of the injured player's current salary or the NTMLE. The team has until March 10 to use it. Options: sign a player to a 1-year deal, or trade for or claim a player with only one year left. It doesn't prorate."},
+    {"h": "If he comes back", "body": "The injured player can still return. But if the DPE hasn't been used before he returns, it's gone."},
+    {"h": "Lesser exceptions", "body": "Existing Contracts: teams can exceed the cap to keep current deals. Reinstatement: re-sign a banned-then-reinstated player over the cap, 5% raises. Terminated Rookie Scale: if a team declined a 3rd- or 4th-year rookie option, it can re-sign him over the cap up to that option amount, 5% raises."}
+  ],
+  "analogy": "Like an insurance payout: you get up to half the lost value, capped, and it must buy a one-season rental before a deadline.",
+  "numbers": [
+    ["Request window", "July 1 to January 15", "rule"],
+    ["Must use by", "March 10", "rule"],
+    ["DPE amount", "Lesser of 50% of salary or NTMLE", "rule"],
+    ["NTMLE (DPE ceiling)", "$15,044,000", "2026-27"]
+  ],
+  "example": "A starter earning $20,000,000 tears his ACL in November. Half his salary is $10,000,000, below the $15,044,000 NTMLE, so the DPE is $10,000,000. A star earning $40,000,000? Half is $20,000,000, so his DPE caps at the NTMLE: $15,044,000. Granted in December, it's still worth the full amount in February.",
+  "agentAngle": "When a team gets a DPE, your free agent client is a target, but only on a 1-year deal. Pitch the full DPE amount: it doesn't prorate, so a late signing isn't cheaper for the team. Push to sign before March 10.",
+  "myth": ["A DPE can be used to sign a replacement to a multi-year deal.", "DPE signings are 1-year only; trades or claims must be for players with one year left."],
+  "keys": [
+    "Requested July 1 to January 15; doctor must find him likely out through June 15.",
+    "Worth the lesser of 50% of salary or the NTMLE; doesn't prorate.",
+    "Used by March 10 on a 1-year signing, or a trade/claim of a player with one year left."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "An injured player earns $24,000,000. What is the DPE in 2026-27?", "o": ["$24,000,000", "$15,044,000", "$12,000,000", "$6,064,000"], "a": 2, "w": "50% is $12,000,000, which is less than the $15,044,000 NTMLE, so the DPE is $12,000,000."},
+    {"type": "tf", "q": "A DPE granted in December prorates down after January 10.", "o": ["True", "False"], "a": 1, "w": "The DPE doesn't prorate."},
+    {"type": "mcq", "q": "By what date must a team use a granted DPE?", "o": ["January 15", "The trade deadline", "March 1", "March 10"], "a": 3, "w": "January 15 is the request deadline; March 10 is the use deadline."},
+    {"type": "tf", "q": "If the injured player returns before the DPE is used, the DPE is extinguished.", "o": ["True", "False"], "a": 0, "w": "He can return, but an unused DPE disappears when he does."},
+    {"type": "mcq", "q": "A team declined a 4th-year rookie option. Under the Terminated Rookie Scale exception it can re-sign him over the cap for up to:", "o": ["The declined option amount", "The NTMLE", "His max salary", "The minimum salary only"], "a": 0, "w": "The prior team can re-sign him for up to what he would have earned in the option year, with 5% raises."}
+  ],
+  "cloze": {"s": "A DPE can be requested from July 1 through January ___.", "a": ["15", "15th"]},
+  "flash": [
+    {"front": "DPE amount", "back": "Lesser of 50% of injured player's current salary or the NTMLE."},
+    {"front": "DPE uses", "back": "1-year signing, or trade/claim of a player with one year left; by March 10."},
+    {"front": "Reinstatement Exception", "back": "Re-sign a banned-then-reinstated player over the cap; raises limited to 5%."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "In November a team was granted a $10,000,000 DPE. Your client, a free agent, wants 2 years at $9,000,000 per year. The team is over the cap. It's now February 20.",
+    "q": "What can the team offer with the DPE?",
+    "o": [
+      "2 years at $9,000,000, since it fits under $10,000,000",
+      "Nothing; DPEs expire on January 15",
+      "1 year at up to $10,000,000, signed by March 10",
+      "1 year at a prorated amount below $10,000,000"
+    ],
+    "a": 2,
+    "w": "DPE signings are 1-year only. January 15 is the request deadline, March 10 the use deadline, and the DPE doesn't prorate, so the full $10,000,000 is available."
+  },
+  "related": ["ntmle", "bae-and-minimum-exception", "rookie-scale-contracts", "options-and-etos", "soft-cap-exception-rules"]
+}

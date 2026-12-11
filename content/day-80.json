@@ -1,0 +1,53 @@
+{
+  "id": "hard-caps",
+  "day": 80,
+  "week": 12,
+  "unit": "Aprons, Hard Caps and the Tax",
+  "title": "Hard Caps",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/thresholds/apron/", "https://cbaguide.com/thresholds/salarycap/"],
+  "hook": "Once a team triggers a hard cap, it can't spend past that line all year. That can freeze your client's market.",
+  "tldr": "Using an apron-restricted tool hard-caps the team at that apron for the rest of the Cap Year.",
+  "chunks": [
+    {"h": "The trigger", "body": "A team that makes a move on the apron restriction list is hard-capped at that apron for the rest of the Cap Year. In July 2025, Sacramento acquired Dennis Schröder by sign-and-trade, a First Apron item. The Kings were hard-capped at the First Apron for 2025-26."},
+    {"h": "Moves after the season", "body": "A restricted move after the regular season, before the new Cap Year, must keep the team under the apron in both years. That hard-caps both years. For next year: keep this year's apron amounts, treat all team and player options as exercised, and don't exercise any ETOs."},
+    {"h": "More projection rules", "body": "Ignore any other moves for the rest of the current year. Assume players hit any Higher Max Criteria in their contracts. In June 2025, Orlando used the Aggregated TPE to get Desmond Bane, so the Magic are hard-capped at the Second Apron for 2025-26."},
+    {"h": "The NTMLE escape hatch", "body": "Having the NTMLE doesn't hard-cap a team by itself. If a team uses part of it but the signing fits TMLE terms, it can call it a TMLE signing. Then it can exceed the First Apron instead of being hard-capped there."}
+  ],
+  "analogy": "A hard cap is like a spending freeze after you use a store promo: the deal comes with a strict budget for the rest of the year.",
+  "numbers": [
+    ["First Apron hard cap", "$209,015,000", "2026-27"],
+    ["Second Apron hard cap", "$221,686,000", "2026-27"],
+    ["Hard cap length", "Rest of the Cap Year (both years if after the season)", "rule"]
+  ],
+  "example": "It's June 2027. A team wants to use the Aggregated TPE. This year it's under the $221,686,000 Second Apron. Next year it projects $214,000,000, plus a star's $10,000,000 player option. The option counts as exercised: $224,000,000, over the line. The trade is barred, even if the star plans to opt out.",
+  "agentAngle": "If a team triggered a hard cap, its spending room under that apron is all it has for your client. Ask where it stands. Early in free agency, a team may avoid a hard cap to keep flexibility, which shapes which exception it offers you.",
+  "myth": ["A hard cap lifts after the trade deadline.", "It lasts for the rest of the Cap Year, and post-season moves can hard-cap the next year too."],
+  "keys": [
+    "Using any apron-restricted tool hard-caps the team at that apron for the rest of the Cap Year.",
+    "Post-season moves must fit under the apron in both years; options count as exercised, ETOs don't.",
+    "An NTMLE signing that fits TMLE terms can be re-labeled TMLE to avoid the First Apron hard cap."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "A team acquires a player via sign-and-trade in July. What's its hard cap?", "o": ["None", "The Salary Cap", "The First Apron for the rest of the Cap Year", "The Second Apron until the deadline"], "a": 2, "w": "Sign-and-trade acquisition is a First Apron item, so the team is hard-capped there for the rest of the year."},
+    {"type": "tf", "q": "For a June move, a pending player option is assumed declined when projecting next year.", "o": ["True", "False"], "a": 1, "w": "All team and player options are treated as exercised. Outstanding ETOs are not exercised."},
+    {"type": "mcq", "q": "A team in June uses a Second Apron tool. Which years are hard-capped?", "o": ["Only the current Cap Year", "Only next Cap Year", "Both the current and next Cap Year", "No years"], "a": 2, "w": "Post-season, pre-new-year moves must fit under the apron in both years and hard-cap both. Orlando's Bane trade is the example."},
+    {"type": "tf", "q": "Having the NTMLE available automatically hard-caps a team at the First Apron.", "o": ["True", "False"], "a": 1, "w": "Only using a restricted tool triggers it. An NTMLE signing that fits TMLE terms can be treated as TMLE."},
+    {"type": "mcq", "q": "When projecting next year for a post-season move, which apron amount is used?", "o": ["Next year's projected apron", "This year's apron amounts", "The tax line", "The salary cap"], "a": 1, "w": "cbaguide says to keep the current year's apron amounts when testing the next year."}
+  ],
+  "cloze": {"s": "A restricted move hard-caps the team at that apron for the rest of the ___.", "a": ["Cap Year", "Salary Cap Year", "season", "year"]},
+  "flash": [
+    {"front": "What triggers a hard cap?", "back": "Making any move on the apron restriction list hard-caps the team at that apron for the rest of the Cap Year."},
+    {"front": "Post-season move projection: options and ETOs", "back": "Treat all team and player options as exercised; don't exercise outstanding ETOs."},
+    {"front": "Kings and Schröder, July 2025", "back": "A sign-and-trade acquisition hard-capped Sacramento at the First Apron for 2025-26."}
+  ],
+  "interactive": {
+    "kind": "scenario",
+    "setup": "June 2027, after the regular season. A team wants to aggregate two players to land your client using the Aggregated TPE. Its current Apron Salary is under the Second Apron. Next year it projects $214,000,000 before a teammate's $10,000,000 player option, which he says he'll decline. No ETOs are pending.",
+    "q": "Can the team make the trade?",
+    "o": ["Yes, the player says he'll decline the option", "No, the option counts as exercised, putting next year at $224,000,000", "Yes, only the current year matters", "No, Aggregated TPEs can't be used in June"],
+    "a": 1,
+    "w": "Options are treated as exercised: $214M + $10M = $224M, over the $221,686,000 Second Apron (using this year's amount). It must fit in both years."
+  },
+  "related": ["apron-limitations", "apron-team-salary", "second-apron-pick-penalties", "ntmle", "tmle", "sign-and-trade"]
+}

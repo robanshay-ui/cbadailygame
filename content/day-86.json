@@ -1,0 +1,163 @@
+{
+  "id": "dead-salary",
+  "day": 86,
+  "week": 13,
+  "unit": "Endgame: Waivers, Dead Money and Integrity",
+  "title": "Dead Salary and the Cutdown Date",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/transactions/waivers/",
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "hook": "For a non-guaranteed client, January 10 is the day his whole season's salary locks in. Know the dates.",
+  "tldr": "Protected pay owed after a waiver is Dead Salary; non-guaranteed salary locks in fully on January 10.",
+  "chunks": [
+    {
+      "h": "Dead Salary",
+      "body": "When a waived player clears, he's still owed his remaining protected compensation. That stays on the team's books as Dead Salary. Unprotected base pay and unearned bonuses aren't owed. ETOs count as guaranteed. Team options aren't owed if he's cut before the option is exercised."
+    },
+    {
+      "h": "Before January 10",
+      "body": "Cut a non-guaranteed player before January 10 and only a per-day hit remains: salary / 174 days x the days that count. Dead Salary is the greater of that or any partial guarantee. Waive him by 5:00 PM, two days before the season starts, to avoid even that."
+    },
+    {
+      "h": "January 10 and after",
+      "body": "January 10 is the cutdown date. A player cut for lack of skill from then on is owed his full base pay for the season. To dodge that, he must clear waivers before January 10, so he must be cut by January 7."
+    },
+    {
+      "h": "When he gets paid",
+      "body": "Payment is separate from cap treatment. Owed $500,000 or less: paid on the normal schedule. Over $500,000: this season's pay follows the contract, and the rest is spread evenly over twice the remaining seasons plus one, the Mandatory Stretch."
+    }
+  ],
+  "analogy": "January 10 is like a nonrefundable deadline for a hotel booking: cancel before and you pay for nights used; after, you owe the whole stay.",
+  "numbers": [
+    [
+      "Regular-season days for per-day math",
+      "174",
+      "rule"
+    ],
+    [
+      "Cutdown date (full salary locks)",
+      "January 10",
+      "rule"
+    ],
+    [
+      "Last day to cut and clear before Jan 10",
+      "January 7",
+      "rule"
+    ],
+    [
+      "Mandatory Stretch payment threshold",
+      "Over $500,000",
+      "rule"
+    ]
+  ],
+  "example": "Bruno Fernando (2024-25) was waived on the cutdown date with a $2,425,403 non-guaranteed salary. $2,425,403 / 174 = $13,939.10 per day. Times 80 days = $1,115,128 in Dead Salary. Payment example: a player waived December 1 is owed $14.0M for later years. Spread over (2 x 3) + 1 = 7 seasons, he receives $2.0M a year.",
+  "agentAngle": "For a non-guaranteed client, every day on the roster before January 10 adds pay, and January 10 makes the season fully his. Negotiate partial guarantees so a cut still pays something. Guaranteed money on waiver is paid over years, which affects his cash flow.",
+  "myth": [
+    "A non-guaranteed player cut in December gets nothing.",
+    "He's owed the per-day share for days that count, or his partial guarantee if that's larger."
+  ],
+  "keys": [
+    "Protected pay becomes Dead Salary; ETOs count as guaranteed; unexercised team options don't.",
+    "Before January 10: salary / 174 x days; from January 10: full season salary.",
+    "Over $500,000 owed: future years paid over twice remaining seasons plus one."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What's the last day to cut a non-guaranteed player so he clears before January 10?",
+      "o": [
+        "January 5",
+        "January 7",
+        "January 9",
+        "January 10"
+      ],
+      "a": 1,
+      "w": "Waivers take 48 hours, so he must be cut by January 7 to clear before January 10."
+    },
+    {
+      "type": "tf",
+      "q": "A team option year is owed if the player is cut before the option is exercised.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "w": "Team options aren't owed if he's cut before exercise. ETOs, by contrast, count as guaranteed."
+    },
+    {
+      "type": "mcq",
+      "q": "To avoid any per-day cap hit on a non-guaranteed player, when must he be waived?",
+      "o": [
+        "By opening night",
+        "By January 7",
+        "By December 15",
+        "By 5:00 PM, two days before the season starts"
+      ],
+      "a": 3,
+      "w": "Waive by 5:00 PM two days before the first day of the regular season."
+    },
+    {
+      "type": "tf",
+      "q": "A waived player owed more than $500,000 has his future-year pay spread over twice the remaining seasons plus one.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "w": "That's the Mandatory Stretch payment schedule, separate from the cap treatment."
+    },
+    {
+      "type": "mcq",
+      "q": "P.J. Dozier's per-day pay came to $1,051,255, and he had a $1M guarantee. What was his Dead Salary?",
+      "o": [
+        "$1,051,255",
+        "$1,000,000",
+        "$2,051,255",
+        "$51,255"
+      ],
+      "a": 0,
+      "w": "Dead Salary is the greater of earned per-day pay or remaining protected pay: $1,051,255."
+    }
+  ],
+  "cloze": {
+    "s": "From ___, a non-guaranteed player cut for lack of skill is owed his full season's base pay.",
+    "a": [
+      "January 10",
+      "Jan 10",
+      "January 10th"
+    ]
+  },
+  "flash": [
+    {
+      "front": "Per-day cap hit",
+      "back": "Salary / 174 regular-season days, times the days that count."
+    },
+    {
+      "front": "ETOs on waiver",
+      "back": "Early termination options count as guaranteed salary."
+    },
+    {
+      "front": "Mandatory Stretch (payment)",
+      "back": "Owed over $500K: future pay spread evenly over twice the remaining seasons plus one."
+    }
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "Your client has a $2,610,000 non-guaranteed salary and no partial guarantee. He's waived before January 10, and 60 days count toward his pay. What is his Dead Salary, in dollars?",
+    "answer": 900000,
+    "tolerance": 1,
+    "unit": "$",
+    "w": "$2,610,000 / 174 = $15,000 per day. $15,000 x 60 days = $900,000."
+  },
+  "related": [
+    "waivers-process",
+    "stretch-provision",
+    "buyouts-and-set-off",
+    "protection-types",
+    "options-and-etos",
+    "minimum-salary"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "payment-schedule-deferred-loans",
+  "day": 20,
+  "week": 3,
+  "unit": "Guarantees, Bonuses and Getting Paid",
+  "title": "Payday Rules: Advances, Deferrals, Loans",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/paymentarrangements/"
+  ],
+  "hook": "When your client gets paid can matter as much as how much. Advances, deferrals and loans all have hard limits.",
+  "tldr": "Default: 24 semi-monthly checks from November 1. Advances, deferrals (25% max) and loans are capped and banned in some deals.",
+  "chunks": [
+    {
+      "h": "The default schedule",
+      "body": "Pay comes in 24 equal semi-monthly payments starting November 1. It can be changed to 12 or 36. Minimum and Two-Way deals can't change it. At least 10% of Salary (excluding Likely and Trade Bonuses) must stay on the regular schedule."
+    },
+    {
+      "h": "Advances",
+      "body": "Standard deals: the lesser of 80% of protected Compensation or 50% of that season's Base Compensation. No more than 25% of Base can be paid before October 1. Minimum deals: lesser of 80% of protection or 7.5% of Base. Two-Way: 50% of protected Base."
+    },
+    {
+      "h": "Deferred compensation",
+      "body": "Money earned in a season can be paid after May 1 of that season. It can't exceed 25% of that season's Compensation. It counts as Salary in the season it's earned, not when it's paid. Two-Way deals can't defer."
+    },
+    {
+      "h": "Loans",
+      "body": "A loan can't exceed the current Cap Year's salary protected for lack of skill. The Target Rate is Prime + 1%, never below 7% or above 9%. The gap between the loan's rate and the Target Rate counts as Salary; the principal doesn't. No loans in Two-Way, Rookie Scale or Minimum deals."
+    }
+  ],
+  "analogy": "Think of a paycheck with guardrails: you can get some early, push some late, or borrow against it, but each lane has a speed limit.",
+  "numbers": [
+    ["Default installments", "24 semi-monthly from Nov 1", "rule"],
+    ["Advance cap (standard)", "Lesser of 80% protected or 50% Base", "rule"],
+    ["Max paid before October 1", "25% of Base", "rule"],
+    ["Deferred comp cap", "25% of season's Compensation", "rule"],
+    ["Loan Target Rate", "Prime + 1%, within 7%-9%", "rule"]
+  ],
+  "example": "Your client's season Base is $20,000,000, fully protected. Advance cap: 80% x $20M = $16M vs. 50% x $20M = $10M. The lesser is $10,000,000. Of that, only 25% x $20M = $5,000,000 can come before October 1. He can also defer up to 25% x $20M = $5,000,000 past May 1, and it still counts as this season's Salary.",
+  "agentAngle": "For a client who needs cash early, ask for an advance and know the 50% and 25% ceilings. For a team tight on cash, offer deferral; it doesn't lower this season's cap number, but it does move the payment date.",
+  "myth": [
+    "Deferring pay to a later year lowers this season's cap hit.",
+    "Deferred compensation counts as Salary in the season it's earned, not when it's paid."
+  ],
+  "keys": [
+    "24 semi-monthly payments from November 1 by default; 12 or 36 allowed; 10% must stay regular.",
+    "Advance: lesser of 80% protected or 50% Base; max 25% of Base before October 1.",
+    "Deferral max 25%, counted when earned; loans capped at lack-of-skill-protected salary."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "When does the default payment schedule start?",
+      "o": ["October 1", "November 1", "July 1", "The first game"],
+      "a": 1,
+      "w": "Default: 24 equal semi-monthly payments beginning November 1."
+    },
+    {
+      "type": "mcq",
+      "q": "Base Compensation is $12,000,000, fully protected. What's the max advance in a standard deal?",
+      "o": ["$9,600,000", "$3,000,000", "$900,000", "$6,000,000"],
+      "a": 3,
+      "w": "Lesser of 80% x $12M ($9.6M) or 50% x $12M ($6M) = $6,000,000."
+    },
+    {
+      "type": "tf",
+      "q": "Deferred compensation can be up to 25% of that season's Compensation.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Deferred compensation can't exceed 25% of the season's Compensation."
+    },
+    {
+      "type": "mcq",
+      "q": "Which contract type can include a loan?",
+      "o": ["Two-Way", "Rookie Scale", "A veteran Standard deal above the minimum", "Minimum contract"],
+      "a": 2,
+      "w": "Loans are prohibited in Two-Way, Rookie Scale and Minimum contracts."
+    },
+    {
+      "type": "tf",
+      "q": "The full loan principal counts as Salary.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Only the gap between the loan's interest rate and the Target Rate counts as Salary, not the principal."
+    }
+  ],
+  "cloze": {
+    "s": "No more than ___% of Base Compensation may be advanced before October 1.",
+    "a": ["25", "25%", "twenty-five"]
+  },
+  "flash": [
+    {"front": "Payment schedule options", "back": "24 semi-monthly by default; can switch to 12 or 36 (not in Minimum or Two-Way deals)."},
+    {"front": "Loan Target Rate", "back": "Prime Rate + 1%, never below 7% or above 9%."},
+    {"front": "Deferred compensation", "back": "Paid after May 1; max 25% of the season's Compensation; counts when earned."}
+  ],
+  "interactive": {
+    "kind": "match",
+    "prompt": "Match each payment rule to its limit.",
+    "pairs": [
+      ["Default schedule", "24 semi-monthly payments from November 1"],
+      ["Standard-deal advance", "Lesser of 80% protected or 50% of Base"],
+      ["Paid before October 1", "No more than 25% of Base"],
+      ["Deferred compensation", "Max 25% of the season's Compensation"],
+      ["Loan amount", "Up to salary protected for lack of skill"],
+      ["Loan Target Rate", "Prime + 1%, between 7% and 9%"]
+    ]
+  },
+  "related": ["signing-bonuses", "protection-types", "minimum-salary", "two-way-contracts", "compensation-types"]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sign-and-trade",
+  "day": 72,
+  "week": 11,
+  "unit": "Trades II: Bonuses, Sign-and-Trades, Protections",
+  "title": "Sign-and-Trade",
+  "level": "expert",
+  "sources": ["https://cbaguide.com/transactions/trades/signandtrade/", "https://cbaguide.com/thresholds/apron/", "https://cbaguide.com/contractanatomy/terms/contractlimitations/", "https://cbaguide.com/transactions/trades/traderules/"],
+  "hook": "A sign-and-trade gets your free agent client to the team he wants when that team lacks the space to sign him outright.",
+  "tldr": "The old team re-signs the player and trades him; strict length, guarantee and apron rules apply.",
+  "chunks": [
+    {"h": "What it is", "body": "A free agent signs with his prior team on the condition that he's traded to a new team. The new team gets to use the prior team's Bird rights. It must be signed before the regular season. The player must have finished last season on the sending team's roster."},
+    {"h": "Contract rules", "body": "3 to 4 seasons, excluding options. First season fully guaranteed. Raises capped at 5%. Can't use the NTMLE or Room MLE. A 5th-year-eligible player meeting the Higher Max Criteria is still capped at 25% of the cap. No Exhibit 6, but the trade can depend on passing a physical."},
+    {"h": "Receiving team", "body": "It needs room or a TPE for the salary plus Unlikely Bonuses. Acquiring by sign-and-trade is a First Apron restriction, so the receiver is hard-capped at the First Apron. Using a TPE created by a sign-and-trade is a Second Apron restriction. Any signing bonus the sender pays counts as cash-in-trade."},
+    {"h": "Trade lock", "body": "The acquired player can't be traded again until the later of three months or December 15. A Bird sign-and-trade with a raise over 120%, above the minimum, waits until the later of three months or January 15."}
+  ],
+  "analogy": "It's like buying a car through the dealer who has the trade-in credit, then driving it straight to your house.",
+  "numbers": [
+    ["Contract length", "3-4 seasons, excluding options", "rule"],
+    ["Raise limit", "5%", "rule"],
+    ["Ceiling for 5th-year-eligible players (25% of cap)", "$41,240,250", "2026-27"],
+    ["Receiving team hard cap", "First Apron, $209,015,000", "2026-27"]
+  ],
+  "example": "Your client wants Team B, which is over the cap. His old team, Team A, holds his Bird rights. Team A signs him to 4 years, first year $20,000,000 fully guaranteed, with 5% raises. Team A trades him to Team B, which absorbs him with a TPE. Team B is now hard-capped at the First Apron, $209,015,000, for the rest of 2026-27.",
+  "agentAngle": "When your client's preferred team has no space, pitch a sign-and-trade to both teams. Know the costs to the buyer: a First Apron hard cap, and a 25% ceiling for 5th-year-eligible players. Those set how high and how long you can push.",
+  "myth": ["A sign-and-trade can be a two-year deal if both teams agree.", "It must run at least 3 and at most 4 seasons, excluding options, with a fully guaranteed first year."],
+  "keys": [
+    "Before the regular season; player finished last season with the sending team.",
+    "3-4 seasons, first year guaranteed, 5% raises, no NTMLE/Room MLE; 5th-year-eligible players capped at 25%.",
+    "Receiver is hard-capped at the First Apron; a TPE it creates is a Second Apron restriction."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "What's the longest a sign-and-trade contract can run, excluding options?", "o": ["2 seasons", "3 seasons", "4 seasons", "5 seasons"], "a": 2, "w": "Sign-and-trades run 3 to 4 seasons, excluding any option years."},
+    {"type": "tf", "q": "A team can use its NTMLE to sign a player in a sign-and-trade.", "o": ["True", "False"], "a": 1, "w": "The NTMLE and Room MLE can't be used to sign a sign-and-trade player."},
+    {"type": "mcq", "q": "A team acquires a player by sign-and-trade. What's its hard cap for the rest of the Cap Year?", "o": ["The Salary Cap", "The Tax line", "The First Apron", "The Second Apron"], "a": 2, "w": "Acquiring via sign-and-trade is a First Apron restriction, so the team is hard-capped there."},
+    {"type": "tf", "q": "A 5th-year-eligible player (4 YOS) who meets the Higher Max Criteria can sign a sign-and-trade at 30% of the cap.", "o": ["True", "False"], "a": 1, "w": "He's still limited to 25% of the cap in a sign-and-trade."},
+    {"type": "mcq", "q": "Which is allowed in a sign-and-trade?", "o": ["An Exhibit 6 physical clause", "A trade conditioned on passing a physical", "A partially guaranteed first season", "Signing after the regular season starts"], "a": 1, "w": "Exhibit 6 is banned, but the trade itself can depend on a physical. The first year must be guaranteed and signed pre-season."}
+  ],
+  "cloze": {"s": "A team that acquires a player via sign-and-trade is hard-capped at the ___ Apron.", "a": ["First", "1st"]},
+  "flash": [
+    {"front": "Sign-and-trade timing", "back": "Must be signed before the regular season starts."},
+    {"front": "Sign-and-trade raises", "back": "Capped at 5% per year."},
+    {"front": "TPE created by a sign-and-trade", "back": "Using it is a Second Apron restriction (item J)."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Sort each term into whether it's allowed in a sign-and-trade.",
+    "buckets": ["Allowed", "Not allowed"],
+    "items": [
+      {"t": "4-year deal with 5% raises", "b": 0},
+      {"t": "3-year deal plus a player option year", "b": 0},
+      {"t": "Trade conditioned on passing a physical", "b": 0},
+      {"t": "2-year deal", "b": 1},
+      {"t": "Signed using the NTMLE", "b": 1},
+      {"t": "First season only half guaranteed", "b": 1},
+      {"t": "Exhibit 6 physical clause", "b": 1},
+      {"t": "Signed in November, after the season starts", "b": 1}
+    ]
+  },
+  "related": ["full-bird-rights", "standard-and-room-tpe", "extend-and-trade", "apron-limitations", "hard-caps", "trade-salary-adjustments"]
+}

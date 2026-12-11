@@ -1,0 +1,111 @@
+{
+  "id": "options-and-etos",
+  "day": 13,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "Options and ETOs",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/terms/options/",
+    "https://cbaguide.com/"
+  ],
+  "hook": "A player option is your client's escape hatch. Miss the deadline or the rules, and the hatch is welded shut.",
+  "tldr": "One option year, fixed terms, no conditions. Exercise by 5 PM ET June 29. ETOs can't take effect before Season 4.",
+  "chunks": [
+    {
+      "h": "One option, locked terms",
+      "body": "A Standard Contract can have only one option year (Rookie Scale deals get two automatic Team Options). It's a Team Option or Player Option. It covers 1 year. Salary and bonuses can't be lower than the prior year. All other terms, including protection, stay the same, except the payment schedule. No conditions allowed."
+    },
+    {
+      "h": "Deadlines",
+      "body": "Options: by 5:00 PM ET on June 29 before the option season. A Player Option that would make him an RFA if declined: before June 25. Rookie Scale Team Options: by October 31 of the season before the option year."
+    },
+    {
+      "h": "Early Termination Options",
+      "body": "An ETO lets the player end the contract early. It must be a fixed right with no conditions. It can't take effect before his 4th Season. Exercise deadline: 5:00 PM ET June 29."
+    },
+    {
+      "h": "ETOs and extensions",
+      "body": "If he signs a Veteran Extension, the ETO must be removed. If he exercises an ETO, he can no longer sign an Extension. A Rookie Scale Extension can add an ETO, but only at the end of the 4th season of the extended term."
+    }
+  ],
+  "analogy": "An option is a one-time coupon with fixed terms printed on it. You can't edit it, attach conditions, or use it after the expiry time.",
+  "numbers": [
+    ["Option and ETO deadline", "5:00 PM ET, June 29", "rule"],
+    ["RFA-triggering Player Option deadline", "Before June 25", "rule"],
+    ["Rookie Scale Team Option deadline", "October 31, season before", "rule"],
+    ["Option years allowed (Standard)", "1", "rule"]
+  ],
+  "example": "Your client's 3-year deal pays $12,000,000, $12,960,000, then a Player Option. Could the option year pay $12,500,000? No: option salary can't be less than the prior year's $12,960,000. Could it say 'option vests if he plays 60 games'? No: options can't have conditions. Deadline to exercise: 5:00 PM ET, June 29 before that season.",
+  "agentAngle": "Put the June 29 deadline (June 25 if declining makes him an RFA) on your calendar every year. Before your client signs a Veteran Extension, remember his ETO disappears. Use that as leverage for something in return.",
+  "myth": [
+    "You can write a player option that only vests if he hits a games-played target.",
+    "Options and ETOs must be fixed rights. No conditions are allowed."
+  ],
+  "keys": [
+    "One option year; salary can't drop; other terms unchanged; no conditions.",
+    "Deadlines: June 29, 5 PM ET; June 25 if RFA-triggering; Oct 31 for rookie-scale Team Options.",
+    "ETO: not before Season 4; wiped by Vet Extension; exercising it ends extension eligibility."
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "q": "What's the general option exercise deadline?",
+      "o": ["5:00 PM ET, June 29", "Midnight, June 30", "July 6", "The day after the Finals"],
+      "a": 0,
+      "w": "Options must be exercised by 5:00 PM ET on June 29 before the season the option covers."
+    },
+    {
+      "type": "tf",
+      "q": "A Standard Contract may include two option years if one is a Team Option and one is a Player Option.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "Only one option year is allowed in a Standard Contract."
+    },
+    {
+      "type": "mcq",
+      "q": "If declining a Player Option would make him an RFA, when must it be exercised?",
+      "o": ["By June 29", "By October 31", "Before June 25", "By July 1"],
+      "a": 2,
+      "w": "RFA-triggering Player Options must be exercised before June 25."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens to an ETO when the player signs a Veteran Extension?",
+      "o": ["It moves to the new final year", "It becomes a Player Option", "Nothing", "It must be eliminated"],
+      "a": 3,
+      "w": "If a Veteran Extension is signed, the ETO must be eliminated."
+    },
+    {
+      "type": "tf",
+      "q": "After a player exercises an ETO, he is no longer eligible for an Extension.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "An exercised ETO ends Extension eligibility."
+    }
+  ],
+  "cloze": {
+    "s": "Rookie Scale Team Options must be exercised by October ___ of the season before the option year.",
+    "a": ["31", "31st"]
+  },
+  "flash": [
+    {"front": "ETO", "back": "Early Termination Option: lets the player end the contract early; not before his 4th Season."},
+    {"front": "What can change in an option year?", "back": "Only the payment schedule. Salary can't drop; all other terms stay the same."},
+    {"front": "Rookie Scale options", "back": "Two automatic Team Options, exercised by October 31 of the prior season."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Allowed or not allowed under the option and ETO rules?",
+    "buckets": ["Allowed", "Not allowed"],
+    "items": [
+      {"t": "A 1-year Team Option at the end of a Standard Contract", "b": 0},
+      {"t": "Option-year salary lower than the prior year", "b": 1},
+      {"t": "A Player Option that vests only after 60 games played", "b": 1},
+      {"t": "Changing the payment schedule in the option year", "b": 0},
+      {"t": "Keeping an ETO after signing a Veteran Extension", "b": 1},
+      {"t": "Signing an Extension after exercising an ETO", "b": 1},
+      {"t": "Two automatic Team Options in a Rookie Scale deal", "b": 0}
+    ]
+  },
+  "related": ["raises-and-length", "conditional-guarantees", "rookie-scale-contracts", "veteran-extension-eligibility", "rookie-scale-extensions", "rfa-who-and-process"]
+}

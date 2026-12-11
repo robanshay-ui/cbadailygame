@@ -1,0 +1,59 @@
+{
+  "id": "other-holds-and-renouncing",
+  "day": 41,
+  "week": 6,
+  "unit": "Bird Rights and Cap Holds",
+  "title": "Pick Holds, Roster Holds, Renouncing",
+  "level": "advanced",
+  "sources": [
+    "https://cbaguide.com/thresholds/teamsalary/",
+    "https://cbaguide.com/thresholds/salarycap/",
+    "https://cbaguide.com/resources/amounts/"
+  ],
+  "hook": "Hidden holds can eat a team's cap space. Renouncing frees it, but can cost your client his Bird rights.",
+  "tldr": "Pick, roster-spot and exception holds also eat space; renouncing a hold frees room but forfeits Bird rights.",
+  "chunks": [
+    {"h": "Pick and roster holds", "body": "A first-round pick carries a hold of 120% of his scale amount, added the moment he's drafted. Roster-spot holds: count Standard contracts, free agent holds, first-round pick holds and offer-sheet players. If fewer than 12, each empty spot carries the 0-YOS minimum ($1,357,763 in 2026-27)."},
+    {"h": "Exception holds", "body": "These stop a team from using cap space and then an exception too. If a team has exceptions available and is below the cap by less than their total, the exception amounts are added to Team Salary until used or lost."},
+    {"h": "Renouncing", "body": "A team renounces in writing, effective no earlier than July 1. Renouncing a free agent hold forfeits Bird rights; the team needs space or an exception to re-sign him. An RFA can't be renounced: the team relinquishes its matching right, making him a UFA. Teams may 'renounce down' from Early Bird to Non-Bird."},
+    {"h": "Unrenouncing", "body": "If a team renounced to make room for an offer sheet, the other team matched, and the team unrenounces within two days of the match, it keeps Bird rights. Not if restoring the hold would push it over the cap or above its earlier Team Salary."}
+  ],
+  "analogy": "Renouncing is like giving up a reserved parking spot to free up space: you get room now, but you can't reclaim the reservation later.",
+  "numbers": [
+    ["First-round pick hold", "120% of scale amount", "rule"],
+    ["Roster-spot hold threshold", "Fewer than 12 counted spots", "rule"],
+    ["Each empty spot (0-YOS minimum)", "$1,357,763", "2026-27"],
+    ["Renouncing effective from", "July 1", "rule"],
+    ["Unrenounce window after a match", "2 days", "rule"]
+  ],
+  "example": "Team A is $18,000,000 under the cap before holds. It has a $14.1M NTMLE and a $5.1M Bi-Annual Exception (cbaguide's figures). Total: $19.2M. Because that's more than its space, both are added as holds, putting it $1.2M over the cap. To use its $18M of space on your client, it can renounce its exceptions.",
+  "agentAngle": "If a team wants your free-agent client but is short on space, look for holds it could renounce: old free agents, exceptions, roster spots. If your client is the one being renounced, he loses his team's Bird rights edge, so push for a commitment before the team decides to renounce him.",
+  "myth": ["A team can renounce a restricted free agent like any other hold.", "An RFA can't be renounced; the team must relinquish its matching right, which makes him a UFA."],
+  "keys": [
+    "First-round pick hold = 120% of scale at selection; under 12 counted spots, each empty one holds the 0-YOS minimum.",
+    "Exception holds stop teams from using cap space and an exception both.",
+    "Renouncing (in writing, from July 1) forfeits Bird rights; RFAs can't be renounced; unrenouncing within 2 days of a match keeps rights."
+  ],
+  "quiz": [
+    {"type": "mcq", "q": "When is a first-round pick's cap hold added?", "o": ["July 1", "When he signs", "October 31", "Immediately upon selection"], "a": 3, "w": "The 120%-of-scale hold is added immediately when he's drafted."},
+    {"type": "tf", "q": "Renouncing a free agent's cap hold keeps the team's Bird rights intact.", "o": ["True", "False"], "a": 1, "w": "Renouncing forfeits Bird rights. The team must use space or another exception to re-sign him."},
+    {"type": "mcq", "q": "A team has 10 counted roster spots in 2026-27. What's its total roster-spot hold?", "o": ["$1,357,763", "$2,715,526", "$4,073,289", "$0"], "a": 1, "w": "12 - 10 = 2 empty spots. 2 x $1,357,763 = $2,715,526."},
+    {"type": "mcq", "q": "What must a team do to drop its hold on a restricted free agent?", "o": ["Relinquish its matching right, making him a UFA", "Renounce him like any player", "Trade his rights", "Wait until October"], "a": 0, "w": "RFAs can't be renounced. Relinquishing the right of first refusal makes him a UFA and renounces the hold."},
+    {"type": "tf", "q": "Renouncing doesn't reset the player's Bird clock if the team re-signs him later.", "o": ["True", "False"], "a": 0, "w": "Re-signing after a renounce doesn't reset the clock, and the team keeps accruing Bird years."}
+  ],
+  "cloze": {"s": "If fewer than ___ roster spots are counted, each empty spot carries a 0-YOS minimum hold.", "a": ["12", "twelve"]},
+  "flash": [
+    {"front": "Exception hold", "back": "When a team is under the cap by less than its available exceptions, those exception amounts count toward Team Salary."},
+    {"front": "Renouncing method", "back": "Written statement to the league, effective no earlier than July 1."},
+    {"front": "Unrenouncing", "back": "Within two days of a matched offer sheet, a team that renounced for it can restore the hold and keep Bird rights (with limits)."}
+  ],
+  "interactive": {
+    "kind": "calc",
+    "q": "2026-27. A team has 7 players under Standard contracts, 2 free agent holds and 1 first-round pick hold. What is its total open roster-spot hold?",
+    "answer": 2715526,
+    "tolerance": 0,
+    "unit": "$",
+    "w": "Counted spots: 7 + 2 + 1 = 10. 12 - 10 = 2 empty spots. 2 x $1,357,763 (0-YOS minimum) = $2,715,526."
+  },
+  "related": ["free-agent-cap-holds", "bird-clock", "draft-rights-tender", "early-bird-rights", "room-mle-and-cap-space", "matching-rofr"]
+}

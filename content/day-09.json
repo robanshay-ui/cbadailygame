@@ -1,0 +1,109 @@
+{
+  "id": "contract-types-map",
+  "day": 9,
+  "week": 2,
+  "unit": "Contract Anatomy",
+  "title": "The Eight Contract Types",
+  "level": "core",
+  "sources": [
+    "https://cbaguide.com/contractanatomy/contracttypes/"
+  ],
+  "hook": "Fringe clients bounce between contract types in a single season. You need the map to plan their path onto a roster.",
+  "tldr": "Eight contract types. Every NBA contract is a Standard Contract unless it's a Two-Way.",
+  "chunks": [
+    {
+      "h": "The eight types",
+      "body": "Standard. Two-Way. Ten-Day. Rest-of-Season. Exhibit 10. Exhibit 9. Summer. Rookie Scale. Any NBA contract signed is a Standard Contract unless it's a Two-Way."
+    },
+    {
+      "h": "What each is for",
+      "body": "Two-Way: split time between the NBA team and its G League affiliate without a standard roster spot. Ten-Day: short-term depth or injury cover. Rest-of-Season: signed after the Regular Season starts. Rookie Scale: first-round picks."
+    },
+    {
+      "h": "The camp-stage deals",
+      "body": "Exhibit 10: non-guaranteed, convertible to a Two-Way, can carry a bonus tied to G League play. Exhibit 9: a training camp deal with little financial risk to the team. Summer: for camp invitees, signed in the offseason, generally not counted in Team Salary."
+    },
+    {
+      "h": "The Martin cycle",
+      "body": "Tyrese Martin, Nets: 9/20/2024 signs an Exhibit 10 as a UFA. 10/19/2024 it converts to a Two-Way. 2/20/2025 the Two-Way converts to a 2-year Rest-of-Season deal with a 2025-26 Team Option. 6/28/2025 Brooklyn exercises the option."
+    }
+  ],
+  "analogy": "Like a minor-league call-up ladder: tryout invite, then a shuttle role, then a real roster spot. Each rung has its own paperwork.",
+  "numbers": [
+    ["Number of contract types", "8", "rule"],
+    ["Martin: Exhibit 10 to Two-Way", "29 days (9/20 to 10/19/2024)", "2024-25"],
+    ["Martin: Two-Way to Rest-of-Season", "2/20/2025", "2024-25"]
+  ],
+  "example": "Trace Martin's path. September 20, 2024: Exhibit 10 (a Standard Contract). October 19: converted to a Two-Way, 29 days later. February 20, 2025: converted to a 2-year Rest-of-Season deal, now Standard again, with a Team Option. June 28, 2025: the Nets pick up the option. That's three contract types in about five months.",
+  "agentAngle": "For an undrafted or fringe client, an Exhibit 10 isn't the end goal. It's a door to a Two-Way and then a standard deal. Negotiate each step with the next conversion in mind.",
+  "myth": [
+    "Ten-Day and Rest-of-Season deals are separate from Standard Contracts.",
+    "Any NBA contract is a Standard Contract unless it's a Two-Way."
+  ],
+  "keys": [
+    "Eight types: Standard, Two-Way, Ten-Day, Rest-of-Season, Exhibit 10, Exhibit 9, Summer, Rookie Scale.",
+    "Everything except a Two-Way counts as a Standard Contract.",
+    "Martin cycle: Exhibit 10 to Two-Way to Rest-of-Season with a Team Option."
+  ],
+  "quiz": [
+    {
+      "type": "tf",
+      "q": "A Ten-Day contract is a Standard Contract.",
+      "o": ["True", "False"],
+      "a": 0,
+      "w": "Every NBA contract is Standard unless it's a Two-Way."
+    },
+    {
+      "type": "mcq",
+      "q": "Which contract can be converted to a Two-Way?",
+      "o": ["Rookie Scale", "Exhibit 10", "Rest-of-Season", "Summer"],
+      "a": 1,
+      "w": "An Exhibit 10 is non-guaranteed and convertible to a Two-Way."
+    },
+    {
+      "type": "mcq",
+      "q": "What was Martin's contract after February 20, 2025?",
+      "o": ["A Ten-Day", "An Exhibit 9", "A 2-year Rest-of-Season deal with a Team Option", "A Rookie Scale deal"],
+      "a": 2,
+      "w": "His Two-Way converted to a 2-year Rest-of-Season contract with a 2025-26 Team Option."
+    },
+    {
+      "type": "mcq",
+      "q": "Which type generally doesn't count toward Team Salary?",
+      "o": ["Rest-of-Season", "Rookie Scale", "Ten-Day", "Summer"],
+      "a": 3,
+      "w": "Summer contracts, for camp invitees, generally don't count toward Team Salary."
+    },
+    {
+      "type": "tf",
+      "q": "A Rest-of-Season contract is signed before the Regular Season begins.",
+      "o": ["True", "False"],
+      "a": 1,
+      "w": "It's signed after the Regular Season starts and covers the rest of that season, possibly more."
+    }
+  ],
+  "cloze": {
+    "s": "Every NBA contract is a Standard Contract unless it is a ___ contract.",
+    "a": ["Two-Way", "two-way", "two way"]
+  },
+  "flash": [
+    {"front": "Two-Way Contract", "back": "Splits time between NBA team and G League affiliate without taking a standard roster spot."},
+    {"front": "Exhibit 9", "back": "Training camp deal with little financial risk to the team before the Regular Season."},
+    {"front": "Rookie Scale Contract", "back": "The contract signed by first-round draft picks."}
+  ],
+  "interactive": {
+    "kind": "sort",
+    "prompt": "Is each contract a Standard Contract or a Two-Way?",
+    "buckets": ["Standard Contract", "Two-Way Contract"],
+    "items": [
+      {"t": "Martin's Exhibit 10 (9/20/2024)", "b": 0},
+      {"t": "Martin's deal after 10/19/2024", "b": 1},
+      {"t": "Martin's Rest-of-Season deal (2/20/2025)", "b": 0},
+      {"t": "A Ten-Day contract", "b": 0},
+      {"t": "A first-round pick's Rookie Scale deal", "b": 0},
+      {"t": "An Exhibit 9 camp deal", "b": 0},
+      {"t": "A deal splitting time with the G League affiliate, no standard roster spot", "b": 1}
+    ]
+  },
+  "related": ["upc-and-exhibits", "two-way-contracts", "two-way-conversion", "exhibit-10", "exhibit-9-and-summer", "ten-day-and-rest-of-season", "rookie-scale-contracts"]
+}
